@@ -1,0 +1,351 @@
+[
+  {
+    "ip": "172.16.2.0",
+    "url": "http://172.16.2.0/cgi-bin/magicBox.cgi?action=getSoftwareVersion",
+    "method": "GET",
+    "request_body": null,
+    "status": 401,
+    "headers": {
+      "WWW-Authenticate": "Digest realm=\"Login to 4a7a3fac98eb503927c8ec1c87d4cdff\", qop=\"auth\", nonce=\"5068353206\", opaque=\"\", algorithm=MD5",
+      "Connection": "close",
+      "CONTENT-LENGTH": "0"
+    },
+    "body_text": "",
+    "body_bytes": 0
+  },
+  {
+    "ip": "172.16.2.0",
+    "url": "http://172.16.2.0/cgi-bin/magicBox.cgi?action=getDeviceType",
+    "method": "GET",
+    "request_body": null,
+    "status": 401,
+    "headers": {
+      "WWW-Authenticate": "Digest realm=\"Login to 4a7a3fac98eb503927c8ec1c87d4cdff\", qop=\"auth\", nonce=\"0824387931\", opaque=\"\", algorithm=MD5",
+      "Connection": "close",
+      "CONTENT-LENGTH": "0"
+    },
+    "body_text": "",
+    "body_bytes": 0
+  },
+  {
+    "ip": "172.16.2.0",
+    "url": "http://172.16.2.0/cgi-bin/magicBox.cgi?action=getHardwareVersion",
+    "method": "GET",
+    "request_body": null,
+    "status": 401,
+    "headers": {
+      "WWW-Authenticate": "Digest realm=\"Login to 4a7a3fac98eb503927c8ec1c87d4cdff\", qop=\"auth\", nonce=\"7720853861\", opaque=\"\", algorithm=MD5",
+      "Connection": "close",
+      "CONTENT-LENGTH": "0"
+    },
+    "body_text": "",
+    "body_bytes": 0
+  },
+  {
+    "ip": "172.16.2.0",
+    "url": "http://172.16.2.0/cgi-bin/magicBox.cgi?action=getSerialNo",
+    "method": "GET",
+    "request_body": null,
+    "status": 401,
+    "headers": {
+      "WWW-Authenticate": "Digest realm=\"Login to 4a7a3fac98eb503927c8ec1c87d4cdff\", qop=\"auth\", nonce=\"5627075071\", opaque=\"\", algorithm=MD5",
+      "Connection": "close",
+      "CONTENT-LENGTH": "0"
+    },
+    "body_text": "",
+    "body_bytes": 0
+  },
+  {
+    "ip": "172.16.2.0",
+    "url": "http://172.16.2.0/onvif/device_service",
+    "method": "POST",
+    "request_body": "<?xml version=\"1.0\" encoding=\"utf-8\"?><s:Envelope xmlns:s=\"http://www.w3.org/2003/05/soap-envelope\"><s:Body><GetSystemDateAndTime xmlns=\"http://www.onvif.org/ver10/device/wsdl\"></GetSystemDateAndTime></s:Body></s:Envelope>",
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/soap+xml; charset=utf-8",
+      "Connection": "close",
+      "Content-Length": "973"
+    },
+    "body_text": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\" ?><s:Envelope xmlns:sc=\"http://www.w3.org/2003/05/soap-encoding\" xmlns:s=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:tt=\"http://www.onvif.org/ver10/schema\" xmlns:tds=\"http://www.onvif.org/ver10/device/wsdl\"><s:Header/><s:Body><tds:GetSystemDateAndTimeResponse><tds:SystemDateAndTime><tt:DateTimeType>Manual</tt:DateTimeType><tt:DaylightSavings>true</tt:DaylightSavings><tt:TimeZone><tt:TZ>GMT+01:00</tt:TZ></tt:TimeZone><tt:UTCDateTime><tt:Time><tt:Hour>13</tt:Hour><tt:Minute>3</tt:Minute><tt:Second>16</tt:Second></tt:Time><tt:Date><tt:Year>2026</tt:Year><tt:Month>12</tt:Month><tt:Day>4</tt:Day></tt:Date></tt:UTCDateTime><tt:LocalDateTime><tt:Time><tt:Hour>14</tt:Hour><tt:Minute>3</tt:Minute><tt:Second>16</tt:Second></tt:Time><tt:Date><tt:Year>2026</tt:Year><tt:Month>12</tt:Month><tt:Day>4</tt:Day></tt:Date></tt:LocalDateTime></tds:SystemDateAndTime></tds:GetSystemDateAndTimeResponse></s:Body></s:Envelope>",
+    "body_bytes": 973
+  },
+  {
+    "ip": "172.16.2.0",
+    "url": "http://172.16.2.0/onvif/device_service",
+    "method": "POST",
+    "request_body": "<?xml version=\"1.0\" encoding=\"utf-8\"?><s:Envelope xmlns:s=\"http://www.w3.org/2003/05/soap-envelope\"><s:Body><GetServices xmlns=\"http://www.onvif.org/ver10/device/wsdl\"></GetServices></s:Body></s:Envelope>",
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/soap+xml; charset=utf-8",
+      "Connection": "close",
+      "Content-Length": "2895"
+    },
+    "body_text": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\" ?><s:Envelope xmlns:sc=\"http://www.w3.org/2003/05/soap-encoding\" xmlns:s=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:tt=\"http://www.onvif.org/ver10/schema\" xmlns:tds=\"http://www.onvif.org/ver10/device/wsdl\"><s:Header/><s:Body><tds:GetServicesResponse><tds:Service><tds:Namespace>http://www.onvif.org/ver10/device/wsdl</tds:Namespace><tds:XAddr>http://172.16.2.0/onvif/device_service</tds:XAddr><tds:Version><tt:Major>23</tt:Major><tt:Minor>12</tt:Minor></tds:Version></tds:Service><tds:Service><tds:Namespace>http://www.onvif.org/ver20/analytics/wsdl</tds:Namespace><tds:XAddr>http://172.16.2.0/onvif/analytics_service</tds:XAddr><tds:Version><tt:Major>23</tt:Major><tt:Minor>12</tt:Minor></tds:Version></tds:Service><tds:Service><tds:Namespace>http://www.onvif.org/ver20/imaging/wsdl</tds:Namespace><tds:XAddr>http://172.16.2.0/onvif/imaging_service</tds:XAddr><tds:Version><tt:Major>22</tt:Major><tt:Minor>06</tt:Minor></tds:Version></tds:Service><tds:Service><tds:Namespace>http://www.onvif.org/ver10/media/wsdl</tds:Namespace><tds:XAddr>http://172.16.2.0/onvif/media_service</tds:XAddr><tds:Version><tt:Major>22</tt:Major><tt:Minor>12</tt:Minor></tds:Version></tds:Service><tds:Service><tds:Namespace>http://www.onvif.org/ver20/media/wsdl</tds:Namespace><tds:XAddr>http://172.16.2.0/onvif/media2_service</tds:XAddr><tds:Version><tt:Major>23</tt:Major><tt:Minor>06</tt:Minor></tds:Version></tds:Service><tds:Service><tds:Namespace>http://www.onvif.org/ver20/ptz/wsdl</tds:Namespace><tds:XAddr>http://172.16.2.0/onvif/ptz_service</tds:XAddr><tds:Version><tt:Major>23</tt:Major><tt:Minor>06</tt:Minor></tds:Version></tds:Service><tds:Service><tds:Namespace>http://www.onvif.org/ver10/events/wsdl</tds:Namespace><tds:XAddr>http://172.16.2.0/onvif/event_service</tds:XAddr><tds:Version><tt:Major>23</tt:Major><tt:Minor>12</tt:Minor></tds:Version></tds:Service><tds:Service><tds:Namespace>http://www.onvif.org/ver10/deviceIO/wsdl</tds:Namespace><tds:XAddr>http://172.16.2.0/onvif/deviceIO_service</tds:XAddr><tds:Version><tt:Major>22</tt:Major><tt:Minor>06</tt:Minor></tds:Version></tds:Service><tds:Service><tds:Namespace>http://www.onvif.org/ver10/recording/wsdl</tds:Namespace><tds:XAddr>http://172.16.2.0/onvif/recording_service</tds:XAddr><tds:Version><tt:Major>23</tt:Major><tt:Minor>06</tt:Minor></tds:Version></tds:Service><tds:Service><tds:Namespace>http://www.onvif.org/ver10/search/wsdl</tds:Namespace><tds:XAddr>http://172.16.2.0/onvif/search_service</tds:XAddr><tds:Version><tt:Major>22</tt:Major><tt:Minor>06</tt:Minor></tds:Version></tds:Service><tds:Service><tds:Namespace>http://www.onvif.org/ver10/replay/wsdl</tds:Namespace><tds:XAddr>http://172.16.2.0/onvif/replay_service</tds:XAddr><tds:Version><tt:Major>21</tt:Major><tt:Minor>12</tt:Minor></tds:Version></tds:Service></tds:GetServicesResponse></s:Body></s:Envelope>",
+    "body_bytes": 2895
+  },
+  {
+    "ip": "172.16.2.0",
+    "url": "http://172.16.2.0/onvif/device_service",
+    "method": "POST",
+    "request_body": "<?xml version=\"1.0\" encoding=\"utf-8\"?><s:Envelope xmlns:s=\"http://www.w3.org/2003/05/soap-envelope\"><s:Body><GetCapabilities xmlns=\"http://www.onvif.org/ver10/device/wsdl\"><Category xmlns=\"http://www.onvif.org/ver10/schema\">All</Category></GetCapabilities></s:Body></s:Envelope>",
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/soap+xml; charset=utf-8",
+      "Connection": "close",
+      "Content-Length": "5706"
+    },
+    "body_text": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\" ?><s:Envelope xmlns:sc=\"http://www.w3.org/2003/05/soap-encoding\" xmlns:s=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:tt=\"http://www.onvif.org/ver10/schema\" xmlns:tds=\"http://www.onvif.org/ver10/device/wsdl\"><s:Header/><s:Body><tds:GetCapabilitiesResponse><tds:Capabilities><tt:Analytics><tt:XAddr>http://172.16.2.0/onvif/analytics_service</tt:XAddr><tt:RuleSupport>true</tt:RuleSupport><tt:AnalyticsModuleSupport>true</tt:AnalyticsModuleSupport></tt:Analytics><tt:Device><tt:XAddr>http://172.16.2.0/onvif/device_service</tt:XAddr><tt:Network><tt:IPFilter>false</tt:IPFilter><tt:ZeroConfiguration>false</tt:ZeroConfiguration><tt:IPVersion6>false</tt:IPVersion6><tt:DynDNS>false</tt:DynDNS><tt:Extension><tt:Dot11Configuration>false</tt:Dot11Configuration></tt:Extension></tt:Network><tt:System><tt:DiscoveryResolve>false</tt:DiscoveryResolve><tt:DiscoveryBye>true</tt:DiscoveryBye><tt:RemoteDiscovery>false</tt:RemoteDiscovery><tt:SystemBackup>false</tt:SystemBackup><tt:SystemLogging>true</tt:SystemLogging><tt:FirmwareUpgrade>true</tt:FirmwareUpgrade><tt:SupportedVersions><tt:Major>2</tt:Major><tt:Minor>00</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>2</tt:Major><tt:Minor>10</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>2</tt:Major><tt:Minor>20</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>2</tt:Major><tt:Minor>30</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>2</tt:Major><tt:Minor>40</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>2</tt:Major><tt:Minor>42</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>16</tt:Major><tt:Minor>12</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>18</tt:Major><tt:Minor>06</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>18</tt:Major><tt:Minor>12</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>19</tt:Major><tt:Minor>06</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>19</tt:Major><tt:Minor>12</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>20</tt:Major><tt:Minor>06</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>20</tt:Major><tt:Minor>12</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>21</tt:Major><tt:Minor>06</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>21</tt:Major><tt:Minor>12</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>22</tt:Major><tt:Minor>06</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>22</tt:Major><tt:Minor>12</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>23</tt:Major><tt:Minor>06</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>23</tt:Major><tt:Minor>12</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>24</tt:Major><tt:Minor>06</tt:Minor></tt:SupportedVersions><tt:Extension><tt:HttpFirmwareUpgrade>true</tt:HttpFirmwareUpgrade><tt:HttpSystemBackup>false</tt:HttpSystemBackup><tt:HttpSystemLogging>false</tt:HttpSystemLogging><tt:HttpSupportInformation>false</tt:HttpSupportInformation></tt:Extension></tt:System><tt:IO><tt:InputConnectors>0</tt:InputConnectors><tt:RelayOutputs>0</tt:RelayOutputs><tt:Extension><tt:Auxiliary>false</tt:Auxiliary><tt:AuxiliaryCommands></tt:AuxiliaryCommands><tt:Extension></tt:Extension></tt:Extension></tt:IO><tt:Security><tt:TLS1.1>false</tt:TLS1.1><tt:TLS1.2>false</tt:TLS1.2><tt:OnboardKeyGeneration>false</tt:OnboardKeyGeneration><tt:AccessPolicyConfig>false</tt:AccessPolicyConfig><tt:X.509Token>false</tt:X.509Token><tt:SAMLToken>false</tt:SAMLToken><tt:KerberosToken>false</tt:KerberosToken><tt:RELToken>false</tt:RELToken><tt:Extension><tt:TLS1.0>false</tt:TLS1.0><tt:Extension><tt:Dot1X>false</tt:Dot1X><tt:SupportedEAPMethod>0</tt:SupportedEAPMethod><tt:RemoteUserHandling>false</tt:RemoteUserHandling></tt:Extension></tt:Extension></tt:Security></tt:Device><tt:Events><tt:XAddr>http://172.16.2.0/onvif/event_service</tt:XAddr><tt:WSSubscriptionPolicySupport>true</tt:WSSubscriptionPolicySupport><tt:WSPullPointSupport>true</tt:WSPullPointSupport><tt:WSPausableSubscriptionManagerInterfaceSupport>false</tt:WSPausableSubscriptionManagerInterfaceSupport></tt:Events><tt:Imaging><tt:XAddr>http://172.16.2.0/onvif/imaging_service</tt:XAddr></tt:Imaging><tt:Media><tt:XAddr>http://172.16.2.0/onvif/media_service</tt:XAddr><tt:StreamingCapabilities><tt:RTPMulticast>true</tt:RTPMulticast><tt:RTP_TCP>true</tt:RTP_TCP><tt:RTP_RTSP_TCP>true</tt:RTP_RTSP_TCP></tt:StreamingCapabilities><tt:Extension><tt:ProfileCapabilities><tt:MaximumNumberOfProfiles>384</tt:MaximumNumberOfProfiles></tt:ProfileCapabilities></tt:Extension></tt:Media><tt:PTZ><tt:XAddr>http://172.16.2.0/onvif/ptz_service</tt:XAddr></tt:PTZ><tt:Extension><tt:DeviceIO><tt:XAddr>http://172.16.2.0/onvif/deviceIO_service</tt:XAddr><tt:VideoSources>23</tt:VideoSources><tt:VideoOutputs>3</tt:VideoOutputs><tt:AudioSources>23</tt:AudioSources><tt:AudioOutputs>1</tt:AudioOutputs><tt:RelayOutputs>0</tt:RelayOutputs></tt:DeviceIO><tt:Recording><tt:XAddr>http://172.16.2.0/onvif/recording_service</tt:XAddr><tt:ReceiverSource>false</tt:ReceiverSource><tt:MediaProfileSource>true</tt:MediaProfileSource><tt:DynamicRecordings>true</tt:DynamicRecordings><tt:DynamicTracks>false</tt:DynamicTracks><tt:MaxStringLength>129</tt:MaxStringLength></tt:Recording><tt:Search><tt:XAddr>http://172.16.2.0/onvif/search_service</tt:XAddr><tt:MetadataSearch>false</tt:MetadataSearch></tt:Search><tt:Replay><tt:XAddr>http://172.16.2.0/onvif/replay_service</tt:XAddr></tt:Replay></tt:Extension></tds:Capabilities></tds:GetCapabilitiesResponse></s:Body></s:Envelope>",
+    "body_bytes": 5706
+  },
+  {
+    "ip": "172.16.2.199",
+    "url": "http://172.16.2.199/cgi-bin/magicBox.cgi?action=getSoftwareVersion",
+    "method": "GET",
+    "request_body": null,
+    "status": 401,
+    "headers": {
+      "WWW-Authenticate": "Digest realm=\"Login to 16bc66557074cc3472c07d142431ea75\", qop=\"auth\", nonce=\"2217184844\", opaque=\"\", algorithm=MD5",
+      "Connection": "close",
+      "CONTENT-LENGTH": "0"
+    },
+    "body_text": "",
+    "body_bytes": 0
+  },
+  {
+    "ip": "172.16.2.199",
+    "url": "http://172.16.2.199/cgi-bin/magicBox.cgi?action=getDeviceType",
+    "method": "GET",
+    "request_body": null,
+    "status": 401,
+    "headers": {
+      "WWW-Authenticate": "Digest realm=\"Login to 16bc66557074cc3472c07d142431ea75\", qop=\"auth\", nonce=\"9946901562\", opaque=\"\", algorithm=MD5",
+      "Connection": "close",
+      "CONTENT-LENGTH": "0"
+    },
+    "body_text": "",
+    "body_bytes": 0
+  },
+  {
+    "ip": "172.16.2.199",
+    "url": "http://172.16.2.199/cgi-bin/magicBox.cgi?action=getHardwareVersion",
+    "method": "GET",
+    "request_body": null,
+    "status": 401,
+    "headers": {
+      "WWW-Authenticate": "Digest realm=\"Login to 16bc66557074cc3472c07d142431ea75\", qop=\"auth\", nonce=\"7131071879\", opaque=\"\", algorithm=MD5",
+      "Connection": "close",
+      "CONTENT-LENGTH": "0"
+    },
+    "body_text": "",
+    "body_bytes": 0
+  },
+  {
+    "ip": "172.16.2.199",
+    "url": "http://172.16.2.199/cgi-bin/magicBox.cgi?action=getSerialNo",
+    "method": "GET",
+    "request_body": null,
+    "status": 401,
+    "headers": {
+      "WWW-Authenticate": "Digest realm=\"Login to 16bc66557074cc3472c07d142431ea75\", qop=\"auth\", nonce=\"6700521879\", opaque=\"\", algorithm=MD5",
+      "Connection": "close",
+      "CONTENT-LENGTH": "0"
+    },
+    "body_text": "",
+    "body_bytes": 0
+  },
+  {
+    "ip": "172.16.2.199",
+    "url": "http://172.16.2.199/onvif/device_service",
+    "method": "POST",
+    "request_body": "<?xml version=\"1.0\" encoding=\"utf-8\"?><s:Envelope xmlns:s=\"http://www.w3.org/2003/05/soap-envelope\"><s:Body><GetSystemDateAndTime xmlns=\"http://www.onvif.org/ver10/device/wsdl\"></GetSystemDateAndTime></s:Body></s:Envelope>",
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/soap+xml; charset=utf-8",
+      "Connection": "close",
+      "Content-Length": "971"
+    },
+    "body_text": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\" ?><s:Envelope xmlns:sc=\"http://www.w3.org/2003/05/soap-encoding\" xmlns:s=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:tt=\"http://www.onvif.org/ver10/schema\" xmlns:tds=\"http://www.onvif.org/ver10/device/wsdl\"><s:Header/><s:Body><tds:GetSystemDateAndTimeResponse><tds:SystemDateAndTime><tt:DateTimeType>Manual</tt:DateTimeType><tt:DaylightSavings>true</tt:DaylightSavings><tt:TimeZone><tt:TZ>GMT+01:00</tt:TZ></tt:TimeZone><tt:UTCDateTime><tt:Time><tt:Hour>13</tt:Hour><tt:Minute>3</tt:Minute><tt:Second>5</tt:Second></tt:Time><tt:Date><tt:Year>2026</tt:Year><tt:Month>12</tt:Month><tt:Day>4</tt:Day></tt:Date></tt:UTCDateTime><tt:LocalDateTime><tt:Time><tt:Hour>14</tt:Hour><tt:Minute>3</tt:Minute><tt:Second>5</tt:Second></tt:Time><tt:Date><tt:Year>2026</tt:Year><tt:Month>12</tt:Month><tt:Day>4</tt:Day></tt:Date></tt:LocalDateTime></tds:SystemDateAndTime></tds:GetSystemDateAndTimeResponse></s:Body></s:Envelope>",
+    "body_bytes": 971
+  },
+  {
+    "ip": "172.16.2.199",
+    "url": "http://172.16.2.199/onvif/device_service",
+    "method": "POST",
+    "request_body": "<?xml version=\"1.0\" encoding=\"utf-8\"?><s:Envelope xmlns:s=\"http://www.w3.org/2003/05/soap-envelope\"><s:Body><GetServices xmlns=\"http://www.onvif.org/ver10/device/wsdl\"></GetServices></s:Body></s:Envelope>",
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/soap+xml; charset=utf-8",
+      "Connection": "close",
+      "Content-Length": "2917"
+    },
+    "body_text": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\" ?><s:Envelope xmlns:sc=\"http://www.w3.org/2003/05/soap-encoding\" xmlns:s=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:tt=\"http://www.onvif.org/ver10/schema\" xmlns:tds=\"http://www.onvif.org/ver10/device/wsdl\"><s:Header/><s:Body><tds:GetServicesResponse><tds:Service><tds:Namespace>http://www.onvif.org/ver10/device/wsdl</tds:Namespace><tds:XAddr>http://172.16.2.199/onvif/device_service</tds:XAddr><tds:Version><tt:Major>23</tt:Major><tt:Minor>12</tt:Minor></tds:Version></tds:Service><tds:Service><tds:Namespace>http://www.onvif.org/ver20/analytics/wsdl</tds:Namespace><tds:XAddr>http://172.16.2.199/onvif/analytics_service</tds:XAddr><tds:Version><tt:Major>23</tt:Major><tt:Minor>12</tt:Minor></tds:Version></tds:Service><tds:Service><tds:Namespace>http://www.onvif.org/ver20/imaging/wsdl</tds:Namespace><tds:XAddr>http://172.16.2.199/onvif/imaging_service</tds:XAddr><tds:Version><tt:Major>22</tt:Major><tt:Minor>06</tt:Minor></tds:Version></tds:Service><tds:Service><tds:Namespace>http://www.onvif.org/ver10/media/wsdl</tds:Namespace><tds:XAddr>http://172.16.2.199/onvif/media_service</tds:XAddr><tds:Version><tt:Major>22</tt:Major><tt:Minor>12</tt:Minor></tds:Version></tds:Service><tds:Service><tds:Namespace>http://www.onvif.org/ver20/media/wsdl</tds:Namespace><tds:XAddr>http://172.16.2.199/onvif/media2_service</tds:XAddr><tds:Version><tt:Major>23</tt:Major><tt:Minor>06</tt:Minor></tds:Version></tds:Service><tds:Service><tds:Namespace>http://www.onvif.org/ver20/ptz/wsdl</tds:Namespace><tds:XAddr>http://172.16.2.199/onvif/ptz_service</tds:XAddr><tds:Version><tt:Major>23</tt:Major><tt:Minor>06</tt:Minor></tds:Version></tds:Service><tds:Service><tds:Namespace>http://www.onvif.org/ver10/events/wsdl</tds:Namespace><tds:XAddr>http://172.16.2.199/onvif/event_service</tds:XAddr><tds:Version><tt:Major>23</tt:Major><tt:Minor>12</tt:Minor></tds:Version></tds:Service><tds:Service><tds:Namespace>http://www.onvif.org/ver10/deviceIO/wsdl</tds:Namespace><tds:XAddr>http://172.16.2.199/onvif/deviceIO_service</tds:XAddr><tds:Version><tt:Major>22</tt:Major><tt:Minor>06</tt:Minor></tds:Version></tds:Service><tds:Service><tds:Namespace>http://www.onvif.org/ver10/recording/wsdl</tds:Namespace><tds:XAddr>http://172.16.2.199/onvif/recording_service</tds:XAddr><tds:Version><tt:Major>23</tt:Major><tt:Minor>06</tt:Minor></tds:Version></tds:Service><tds:Service><tds:Namespace>http://www.onvif.org/ver10/search/wsdl</tds:Namespace><tds:XAddr>http://172.16.2.199/onvif/search_service</tds:XAddr><tds:Version><tt:Major>22</tt:Major><tt:Minor>06</tt:Minor></tds:Version></tds:Service><tds:Service><tds:Namespace>http://www.onvif.org/ver10/replay/wsdl</tds:Namespace><tds:XAddr>http://172.16.2.199/onvif/replay_service</tds:XAddr><tds:Version><tt:Major>21</tt:Major><tt:Minor>12</tt:Minor></tds:Version></tds:Service></tds:GetServicesResponse></s:Body></s:Envelope>",
+    "body_bytes": 2917
+  },
+  {
+    "ip": "172.16.2.199",
+    "url": "http://172.16.2.199/onvif/device_service",
+    "method": "POST",
+    "request_body": "<?xml version=\"1.0\" encoding=\"utf-8\"?><s:Envelope xmlns:s=\"http://www.w3.org/2003/05/soap-envelope\"><s:Body><GetCapabilities xmlns=\"http://www.onvif.org/ver10/device/wsdl\"><Category xmlns=\"http://www.onvif.org/ver10/schema\">All</Category></GetCapabilities></s:Body></s:Envelope>",
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/soap+xml; charset=utf-8",
+      "Connection": "close",
+      "Content-Length": "5726"
+    },
+    "body_text": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\" ?><s:Envelope xmlns:sc=\"http://www.w3.org/2003/05/soap-encoding\" xmlns:s=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:tt=\"http://www.onvif.org/ver10/schema\" xmlns:tds=\"http://www.onvif.org/ver10/device/wsdl\"><s:Header/><s:Body><tds:GetCapabilitiesResponse><tds:Capabilities><tt:Analytics><tt:XAddr>http://172.16.2.199/onvif/analytics_service</tt:XAddr><tt:RuleSupport>true</tt:RuleSupport><tt:AnalyticsModuleSupport>true</tt:AnalyticsModuleSupport></tt:Analytics><tt:Device><tt:XAddr>http://172.16.2.199/onvif/device_service</tt:XAddr><tt:Network><tt:IPFilter>false</tt:IPFilter><tt:ZeroConfiguration>false</tt:ZeroConfiguration><tt:IPVersion6>false</tt:IPVersion6><tt:DynDNS>false</tt:DynDNS><tt:Extension><tt:Dot11Configuration>false</tt:Dot11Configuration></tt:Extension></tt:Network><tt:System><tt:DiscoveryResolve>false</tt:DiscoveryResolve><tt:DiscoveryBye>true</tt:DiscoveryBye><tt:RemoteDiscovery>false</tt:RemoteDiscovery><tt:SystemBackup>false</tt:SystemBackup><tt:SystemLogging>true</tt:SystemLogging><tt:FirmwareUpgrade>true</tt:FirmwareUpgrade><tt:SupportedVersions><tt:Major>2</tt:Major><tt:Minor>00</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>2</tt:Major><tt:Minor>10</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>2</tt:Major><tt:Minor>20</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>2</tt:Major><tt:Minor>30</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>2</tt:Major><tt:Minor>40</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>2</tt:Major><tt:Minor>42</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>16</tt:Major><tt:Minor>12</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>18</tt:Major><tt:Minor>06</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>18</tt:Major><tt:Minor>12</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>19</tt:Major><tt:Minor>06</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>19</tt:Major><tt:Minor>12</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>20</tt:Major><tt:Minor>06</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>20</tt:Major><tt:Minor>12</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>21</tt:Major><tt:Minor>06</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>21</tt:Major><tt:Minor>12</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>22</tt:Major><tt:Minor>06</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>22</tt:Major><tt:Minor>12</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>23</tt:Major><tt:Minor>06</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>23</tt:Major><tt:Minor>12</tt:Minor></tt:SupportedVersions><tt:SupportedVersions><tt:Major>24</tt:Major><tt:Minor>06</tt:Minor></tt:SupportedVersions><tt:Extension><tt:HttpFirmwareUpgrade>true</tt:HttpFirmwareUpgrade><tt:HttpSystemBackup>false</tt:HttpSystemBackup><tt:HttpSystemLogging>false</tt:HttpSystemLogging><tt:HttpSupportInformation>false</tt:HttpSupportInformation></tt:Extension></tt:System><tt:IO><tt:InputConnectors>0</tt:InputConnectors><tt:RelayOutputs>0</tt:RelayOutputs><tt:Extension><tt:Auxiliary>false</tt:Auxiliary><tt:AuxiliaryCommands></tt:AuxiliaryCommands><tt:Extension></tt:Extension></tt:Extension></tt:IO><tt:Security><tt:TLS1.1>false</tt:TLS1.1><tt:TLS1.2>false</tt:TLS1.2><tt:OnboardKeyGeneration>false</tt:OnboardKeyGeneration><tt:AccessPolicyConfig>false</tt:AccessPolicyConfig><tt:X.509Token>false</tt:X.509Token><tt:SAMLToken>false</tt:SAMLToken><tt:KerberosToken>false</tt:KerberosToken><tt:RELToken>false</tt:RELToken><tt:Extension><tt:TLS1.0>false</tt:TLS1.0><tt:Extension><tt:Dot1X>false</tt:Dot1X><tt:SupportedEAPMethod>0</tt:SupportedEAPMethod><tt:RemoteUserHandling>false</tt:RemoteUserHandling></tt:Extension></tt:Extension></tt:Security></tt:Device><tt:Events><tt:XAddr>http://172.16.2.199/onvif/event_service</tt:XAddr><tt:WSSubscriptionPolicySupport>true</tt:WSSubscriptionPolicySupport><tt:WSPullPointSupport>true</tt:WSPullPointSupport><tt:WSPausableSubscriptionManagerInterfaceSupport>false</tt:WSPausableSubscriptionManagerInterfaceSupport></tt:Events><tt:Imaging><tt:XAddr>http://172.16.2.199/onvif/imaging_service</tt:XAddr></tt:Imaging><tt:Media><tt:XAddr>http://172.16.2.199/onvif/media_service</tt:XAddr><tt:StreamingCapabilities><tt:RTPMulticast>true</tt:RTPMulticast><tt:RTP_TCP>true</tt:RTP_TCP><tt:RTP_RTSP_TCP>true</tt:RTP_RTSP_TCP></tt:StreamingCapabilities><tt:Extension><tt:ProfileCapabilities><tt:MaximumNumberOfProfiles>384</tt:MaximumNumberOfProfiles></tt:ProfileCapabilities></tt:Extension></tt:Media><tt:PTZ><tt:XAddr>http://172.16.2.199/onvif/ptz_service</tt:XAddr></tt:PTZ><tt:Extension><tt:DeviceIO><tt:XAddr>http://172.16.2.199/onvif/deviceIO_service</tt:XAddr><tt:VideoSources>28</tt:VideoSources><tt:VideoOutputs>3</tt:VideoOutputs><tt:AudioSources>28</tt:AudioSources><tt:AudioOutputs>1</tt:AudioOutputs><tt:RelayOutputs>0</tt:RelayOutputs></tt:DeviceIO><tt:Recording><tt:XAddr>http://172.16.2.199/onvif/recording_service</tt:XAddr><tt:ReceiverSource>false</tt:ReceiverSource><tt:MediaProfileSource>true</tt:MediaProfileSource><tt:DynamicRecordings>true</tt:DynamicRecordings><tt:DynamicTracks>false</tt:DynamicTracks><tt:MaxStringLength>129</tt:MaxStringLength></tt:Recording><tt:Search><tt:XAddr>http://172.16.2.199/onvif/search_service</tt:XAddr><tt:MetadataSearch>false</tt:MetadataSearch></tt:Search><tt:Replay><tt:XAddr>http://172.16.2.199/onvif/replay_service</tt:XAddr></tt:Replay></tt:Extension></tds:Capabilities></tds:GetCapabilitiesResponse></s:Body></s:Envelope>",
+    "body_bytes": 5726
+  },
+  {
+    "ip": "172.16.0.55",
+    "url": "http://172.16.0.55/ISAPI/System/capabilities",
+    "method": "GET",
+    "request_body": null,
+    "status": 401,
+    "headers": {
+      "Vary": "Accept-Encoding",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Type": "text/html",
+      "X-Content-Type-Options": "nosniff",
+      "Date": "Fri, 04 Dec 2026 18:10:34 GMT",
+      "Cache-Control": "no-cache",
+      "Content-Length": "229",
+      "X-XSS-Protection": "1; mode=block",
+      "Connection": "close",
+      "WWW-Authenticate": "Digest realm=\"4e01cf61fb8a1a462f4113d3\", domain=\"/\", qop=\"auth\", nonce=\"9bebea09d2c3b5a8:4e01cf61fb8a1a462f4113d3:1a242403904:14\", opaque=\"799d5\", algorithm=\"MD5\", stale=\"FALSE\"",
+      "Accept-Ranges": "bytes"
+    },
+    "body_text": "<!DOCTYPE html>\r\n<head>\r\n    <title>Unauthorized</title>\r\n    <link rel=\"shortcut icon\" href=\"data:image/x-icon;,\" type=\"image/x-icon\">\r\n</head>\r\n<body>\r\n<h2>Access Error: 401 -- Unauthorized</h2>\r\n<pre></pre>\r\n</body>\r\n</html>\r\n",
+    "body_bytes": 229
+  },
+  {
+    "ip": "172.16.0.55",
+    "url": "http://172.16.0.55/ISAPI/System/time",
+    "method": "GET",
+    "request_body": null,
+    "status": 401,
+    "headers": {
+      "Vary": "Accept-Encoding",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Type": "text/html",
+      "X-Content-Type-Options": "nosniff",
+      "Date": "Fri, 04 Dec 2026 18:10:34 GMT",
+      "Cache-Control": "no-cache",
+      "Content-Length": "229",
+      "X-XSS-Protection": "1; mode=block",
+      "Connection": "close",
+      "WWW-Authenticate": "Digest realm=\"4e01cf61fb8a1a462f4113d3\", domain=\"/\", qop=\"auth\", nonce=\"9bebea09d2c3b5a8:4e01cf61fb8a1a462f4113d3:1a242403907:15\", opaque=\"799d5\", algorithm=\"MD5\", stale=\"FALSE\"",
+      "Accept-Ranges": "bytes"
+    },
+    "body_text": "<!DOCTYPE html>\r\n<head>\r\n    <title>Unauthorized</title>\r\n    <link rel=\"shortcut icon\" href=\"data:image/x-icon;,\" type=\"image/x-icon\">\r\n</head>\r\n<body>\r\n<h2>Access Error: 401 -- Unauthorized</h2>\r\n<pre></pre>\r\n</body>\r\n</html>\r\n",
+    "body_bytes": 229
+  },
+  {
+    "ip": "172.16.0.55",
+    "url": "http://172.16.0.55/SDK/webLanguage",
+    "method": "GET",
+    "request_body": null,
+    "status": 401,
+    "headers": {
+      "Vary": "Accept-Encoding",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Type": "text/html",
+      "X-Content-Type-Options": "nosniff",
+      "Date": "Fri, 04 Dec 2026 18:10:34 GMT",
+      "Cache-Control": "no-cache",
+      "Content-Length": "229",
+      "X-XSS-Protection": "1; mode=block",
+      "Connection": "close",
+      "WWW-Authenticate": "Digest realm=\"4e01cf61fb8a1a462f4113d3\", domain=\"/\", qop=\"auth\", nonce=\"9bebea09d2c3b5a8:4e01cf61fb8a1a462f4113d3:1a24240390c:16\", opaque=\"799d5\", algorithm=\"MD5\", stale=\"FALSE\"",
+      "Accept-Ranges": "bytes"
+    },
+    "body_text": "<!DOCTYPE html>\r\n<head>\r\n    <title>Unauthorized</title>\r\n    <link rel=\"shortcut icon\" href=\"data:image/x-icon;,\" type=\"image/x-icon\">\r\n</head>\r\n<body>\r\n<h2>Access Error: 401 -- Unauthorized</h2>\r\n<pre></pre>\r\n</body>\r\n</html>\r\n",
+    "body_bytes": 229
+  },
+  {
+    "ip": "172.16.2.49",
+    "url": "http://172.16.2.49/ISAPI/System/capabilities",
+    "method": "GET",
+    "request_body": null,
+    "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+  },
+  {
+    "ip": "172.16.2.49",
+    "url": "http://172.16.2.49/ISAPI/System/time",
+    "method": "GET",
+    "request_body": null,
+    "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+  },
+  {
+    "ip": "172.16.2.49",
+    "url": "http://172.16.2.49/SDK/webLanguage",
+    "method": "GET",
+    "request_body": null,
+    "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+  },
+  {
+    "ip": "172.16.3.44",
+    "url": "http://172.16.3.44/ISAPI/System/capabilities",
+    "method": "GET",
+    "request_body": null,
+    "status": 401,
+    "headers": {
+      "Vary": "Accept-Encoding",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Type": "text/html",
+      "X-Content-Type-Options": "nosniff",
+      "Date": "Fri, 04 Dec 2026 14:02:31 GMT",
+      "Cache-Control": "no-cache",
+      "Content-Length": "229",
+      "X-XSS-Protection": "1; mode=block",
+      "Connection": "close",
+      "WWW-Authenticate": "Digest realm=\"fd853e8aac950157c103b3b3\", domain=\"/\", qop=\"auth\", nonce=\"a468f87bbe44afc8:fd853e8aac950157c103b3b3:1a2415d1e4c:17\", opaque=\"799d5\", algorithm=\"MD5\", stale=\"FALSE\"",
+      "Accept-Ranges": "bytes"
+    },
+    "body_text": "<!DOCTYPE html>\r\n<head>\r\n    <title>Unauthorized</title>\r\n    <link rel=\"shortcut icon\" href=\"data:image/x-icon;,\" type=\"image/x-icon\">\r\n</head>\r\n<body>\r\n<h2>Access Error: 401 -- Unauthorized</h2>\r\n<pre></pre>\r\n</body>\r\n</html>\r\n",
+    "body_bytes": 229
+  },
+  {
+    "ip": "172.16.3.44",
+    "url": "http://172.16.3.44/ISAPI/System/time",
+    "method": "GET",
+    "request_body": null,
+    "status": 401,
+    "headers": {
+      "Vary": "Accept-Encoding",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Type": "text/html",
+      "X-Content-Type-Options": "nosniff",
+      "Date": "Fri, 04 Dec 2026 14:02:31 GMT",
+      "Cache-Control": "no-cache",
+      "Content-Length": "229",
+      "X-XSS-Protection": "1; mode=block",
+      "Connection": "close",
+      "WWW-Authenticate": "Digest realm=\"fd853e8aac950157c103b3b3\", domain=\"/\", qop=\"auth\", nonce=\"a468f87bbe44afc8:fd853e8aac950157c103b3b3:1a2415d1e56:18\", opaque=\"799d5\", algorithm=\"MD5\", stale=\"FALSE\"",
+      "Accept-Ranges": "bytes"
+    },
+    "body_text": "<!DOCTYPE html>\r\n<head>\r\n    <title>Unauthorized</title>\r\n    <link rel=\"shortcut icon\" href=\"data:image/x-icon;,\" type=\"image/x-icon\">\r\n</head>\r\n<body>\r\n<h2>Access Error: 401 -- Unauthorized</h2>\r\n<pre></pre>\r\n</body>\r\n</html>\r\n",
+    "body_bytes": 229
+  },
+  {
+    "ip": "172.16.3.44",
+    "url": "http://172.16.3.44/SDK/webLanguage",
+    "method": "GET",
+    "request_body": null,
+    "status": 401,
+    "headers": {
+      "Vary": "Accept-Encoding",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Type": "text/html",
+      "X-Content-Type-Options": "nosniff",
+      "Date": "Fri, 04 Dec 2026 14:02:31 GMT",
+      "Cache-Control": "no-cache",
+      "Content-Length": "229",
+      "X-XSS-Protection": "1; mode=block",
+      "Connection": "close",
+      "WWW-Authenticate": "Digest realm=\"fd853e8aac950157c103b3b3\", domain=\"/\", qop=\"auth\", nonce=\"a468f87bbe44afc8:fd853e8aac950157c103b3b3:1a2415d1e6c:19\", opaque=\"799d5\", algorithm=\"MD5\", stale=\"FALSE\"",
+      "Accept-Ranges": "bytes"
+    },
+    "body_text": "<!DOCTYPE html>\r\n<head>\r\n    <title>Unauthorized</title>\r\n    <link rel=\"shortcut icon\" href=\"data:image/x-icon;,\" type=\"image/x-icon\">\r\n</head>\r\n<body>\r\n<h2>Access Error: 401 -- Unauthorized</h2>\r\n<pre></pre>\r\n</body>\r\n</html>\r\n",
+    "body_bytes": 229
+  }
+]

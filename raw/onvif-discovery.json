@@ -1,0 +1,62 @@
+{
+  "method": "ONVIF WS-Discovery Probe for NetworkVideoTransmitter",
+  "destination": "239.255.255.250:3702/udp",
+  "message_id": "urn:uuid:ad1e30b9-e13a-4406-b4b0-fb3b80171c4e",
+  "response_count": 2,
+  "devices": [
+    {
+      "source_ip": "172.16.2.0",
+      "source_port": 3702,
+      "parsed": {
+        "Address": [
+          "uuid:90e61a3b-ab91-38ed-825e-42cd481aab91"
+        ],
+        "Types": [
+          "dn:NetworkVideoTransmitter tds:Device"
+        ],
+        "Scopes": [
+          "onvif://www.onvif.org/location/country/China onvif://www.onvif.org/name/Dahua onvif://www.onvif.org/hardware/DH-XVR5232AN-4KL-I3 onvif://www.onvif.org/Profile/Streaming onvif://www.onvif.org/type/Network_Video_Transmitter onvif://www.onvif.org/extension/unique_identifier/1 onvif://www.onvif.org/Profile/G onvif://www.onvif.org/Profile/T onvif://www.onvif.org/macaddress/e0:2e:fe:aa:67:85"
+        ],
+        "XAddrs": [
+          "http://172.16.2.0/onvif/device_service"
+        ],
+        "MetadataVersion": [
+          "1"
+        ]
+      }
+    },
+    {
+      "source_ip": "172.16.2.199",
+      "source_port": 3702,
+      "parsed": {
+        "Address": [
+          "uuid:969156c5-8bb7-4b9b-9a5d-e50a42ad8bb7"
+        ],
+        "Types": [
+          "dn:NetworkVideoTransmitter tds:Device"
+        ],
+        "Scopes": [
+          "onvif://www.onvif.org/location/country/China onvif://www.onvif.org/name/Dahua onvif://www.onvif.org/hardware/DH-XVR5232AN-4KL-I3 onvif://www.onvif.org/Profile/Streaming onvif://www.onvif.org/type/Network_Video_Transmitter onvif://www.onvif.org/extension/unique_identifier/1 onvif://www.onvif.org/Profile/G onvif://www.onvif.org/Profile/T onvif://www.onvif.org/macaddress/e0:2e:fe:aa:67:87"
+        ],
+        "XAddrs": [
+          "http://172.16.2.199/onvif/device_service"
+        ],
+        "MetadataVersion": [
+          "1"
+        ]
+      }
+    }
+  ],
+  "raw_responses": [
+    {
+      "source_ip": "172.16.2.0",
+      "source_port": 3702,
+      "text": "<?xml version=\"1.0\" encoding=\"UTF-8\" ?><s:Envelope xmlns:s=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:sc=\"http://www.w3.org/2003/05/soap-encoding\" xmlns:d=\"http://schemas.xmlsoap.org/ws/2005/04/discovery\" xmlns:a=\"http://schemas.xmlsoap.org/ws/2004/08/addressing\" xmlns:dn=\"http://www.onvif.org/ver10/network/wsdl\" xmlns:tds=\"http://www.onvif.org/ver10/device/wsdl\"><s:Header><a:MessageID>uuid:7cfdc3cb-abb5-5dad-01a6-254d478dabb5</a:MessageID><a:To>urn:schemas-xmlsoap-org:ws:2005:04:discovery</a:To><a:Action>http://schemas.xmlsoap.org/ws/2005/04/discovery/ProbeMatches</a:Action><a:RelatesTo>urn:uuid:ad1e30b9-e13a-4406-b4b0-fb3b80171c4e</a:RelatesTo></s:Header><s:Body><d:ProbeMatches><d:ProbeMatch><a:EndpointReference><a:Address>uuid:90e61a3b-ab91-38ed-825e-42cd481aab91</a:Address></a:EndpointReference><d:Types>dn:NetworkVideoTransmitter tds:Device</d:Types><d:Scopes>onvif://www.onvif.org/location/country/China onvif://www.onvif.org/name/Dahua onvif://www.onvif.org/hardware/DH-XVR5232AN-4KL-I3 onvif://www.onvif.org/Profile/Streaming onvif://www.onvif.org/type/Network_Video_Transmitter onvif://www.onvif.org/extension/unique_identifier/1 onvif://www.onvif.org/Profile/G onvif://www.onvif.org/Profile/T onvif://www.onvif.org/macaddress/e0:2e:fe:aa:67:85</d:Scopes><d:XAddrs>http://172.16.2.0/onvif/device_service</d:XAddrs><d:MetadataVersion>1</d:MetadataVersion></d:ProbeMatch></d:ProbeMatches></s:Body></s:Envelope>"
+    },
+    {
+      "source_ip": "172.16.2.199",
+      "source_port": 3702,
+      "text": "<?xml version=\"1.0\" encoding=\"UTF-8\" ?><s:Envelope xmlns:s=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:sc=\"http://www.w3.org/2003/05/soap-encoding\" xmlns:d=\"http://schemas.xmlsoap.org/ws/2005/04/discovery\" xmlns:a=\"http://schemas.xmlsoap.org/ws/2004/08/addressing\" xmlns:dn=\"http://www.onvif.org/ver10/network/wsdl\" xmlns:tds=\"http://www.onvif.org/ver10/device/wsdl\"><s:Header><a:MessageID>uuid:1a097d1c-ad10-a524-409a-4d48493bad10</a:MessageID><a:To>urn:schemas-xmlsoap-org:ws:2005:04:discovery</a:To><a:Action>http://schemas.xmlsoap.org/ws/2005/04/discovery/ProbeMatches</a:Action><a:RelatesTo>urn:uuid:ad1e30b9-e13a-4406-b4b0-fb3b80171c4e</a:RelatesTo></s:Header><s:Body><d:ProbeMatches><d:ProbeMatch><a:EndpointReference><a:Address>uuid:969156c5-8bb7-4b9b-9a5d-e50a42ad8bb7</a:Address></a:EndpointReference><d:Types>dn:NetworkVideoTransmitter tds:Device</d:Types><d:Scopes>onvif://www.onvif.org/location/country/China onvif://www.onvif.org/name/Dahua onvif://www.onvif.org/hardware/DH-XVR5232AN-4KL-I3 onvif://www.onvif.org/Profile/Streaming onvif://www.onvif.org/type/Network_Video_Transmitter onvif://www.onvif.org/extension/unique_identifier/1 onvif://www.onvif.org/Profile/G onvif://www.onvif.org/Profile/T onvif://www.onvif.org/macaddress/e0:2e:fe:aa:67:87</d:Scopes><d:XAddrs>http://172.16.2.199/onvif/device_service</d:XAddrs><d:MetadataVersion>1</d:MetadataVersion></d:ProbeMatch></d:ProbeMatches></s:Body></s:Envelope>"
+    }
+  ]
+}

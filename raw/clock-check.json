@@ -1,0 +1,30 @@
+[
+  {
+    "ip": "172.16.0.55",
+    "status": 200,
+    "local_utc": "2026-12-04T11:35:37.054295+00:00",
+    "device_date": "Fri, 04 Dec 2026 16:43:40 GMT",
+    "skew_seconds": 18483
+  },
+  {
+    "ip": "172.16.2.0",
+    "status": 200,
+    "local_utc": "2026-12-04T11:35:37.073795+00:00",
+    "device_date": "Fri, 04 Dec 2026 12:36:21 GMT",
+    "skew_seconds": 3644
+  },
+  {
+    "ip": "172.16.2.199",
+    "status": 200,
+    "local_utc": "2026-12-04T11:35:37.096760+00:00",
+    "device_date": "Fri, 04 Dec 2026 12:36:10 GMT",
+    "skew_seconds": 3633
+  },
+  {
+    "ip": "172.16.3.44",
+    "status": 200,
+    "local_utc": "2026-12-04T11:35:37.122581+00:00",
+    "device_date": "Fri, 04 Dec 2026 12:35:37 GMT",
+    "skew_seconds": 3600
+  }
+]

@@ -1,0 +1,1792 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.92 scan initiated Fri Dec  4 10:57:41 2026 as: nmap -sn -n -e wlp1s0 -&#45;max-retries 2 -&#45;host-timeout 20s -oA camera-security-briefing/raw/network-discovery 172.16.0.0/22 -->
+<nmaprun scanner="nmap" args="nmap -sn -n -e wlp1s0 -&#45;max-retries 2 -&#45;host-timeout 20s -oA camera-security-briefing/raw/network-discovery 172.16.0.0/22" start="1796381861" startstr="Fri Dec  4 10:57:41 2026" version="7.92" xmloutputversion="1.05">
+<verbose level="0"/>
+<debugging level="0"/>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.1" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="7267" rttvar="7267" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.3" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="16652" rttvar="16652" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.4" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="16597" rttvar="16597" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.5" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="31467" rttvar="31467" to="157335"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.6" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="99834" rttvar="99834" to="499170"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.7" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="25695" rttvar="25695" to="128475"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.8" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="25609" rttvar="25609" to="128045"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.9" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="18957" rttvar="18957" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.10" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="51329" rttvar="51329" to="256645"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.11" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="136163" rttvar="136163" to="680815"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.12" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="12922" rttvar="12922" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.13" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="40694" rttvar="40694" to="203470"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.14" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="8180" rttvar="8180" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.15" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="27539" rttvar="27539" to="137695"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.16" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="126907" rttvar="126907" to="634535"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.18" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="6646" rttvar="6646" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.19" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="5552" rttvar="5552" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.21" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="1975" rttvar="5000" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.22" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="2238" rttvar="5000" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.23" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="102984" rttvar="102984" to="514920"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.24" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="32172" rttvar="32172" to="160860"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.25" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="82333" rttvar="82333" to="411665"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.26" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="6747" rttvar="9790" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.27" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="17676" rttvar="17676" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.28" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="76626" rttvar="76626" to="383130"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.29" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="901952" rttvar="901952" to="4509760"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.30" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="60455" rttvar="60455" to="302275"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.31" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="76433" rttvar="76433" to="382165"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.33" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="42085" rttvar="42085" to="210425"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.35" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="67789" rttvar="67789" to="338945"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.36" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="49372" rttvar="49372" to="246860"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.51" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="331863" rttvar="331863" to="1659315"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.54" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="17864" rttvar="17864" to="100000"/>
+</host>
+<host><status state="up" reason="syn-ack" reason_ttl="0"/>
+<address addr="172.16.0.55" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="17377" rttvar="17377" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.57" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="17214" rttvar="17214" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.59" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="161068" rttvar="161068" to="805340"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.62" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="86492" rttvar="86492" to="432460"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.63" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="277055" rttvar="265266" to="1338119"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.68" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="95634" rttvar="95634" to="478170"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.72" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="1062256" rttvar="1060592" to="5304624"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.74" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="134786" rttvar="134786" to="673930"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.78" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="4021970" rttvar="2000000" to="10000000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.79" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="11863" rttvar="11863" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.80" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="243357" rttvar="243357" to="1216785"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.81" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="497547" rttvar="497547" to="2487735"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.82" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="321223" rttvar="321223" to="1606115"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.84" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="255421" rttvar="198241" to="1048385"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.87" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="1132301" rttvar="1132301" to="5661505"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.90" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="103103" rttvar="103103" to="515515"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.94" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="174083" rttvar="174083" to="870415"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.95" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="5640" rttvar="5640" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.96" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="1107308" rttvar="1107308" to="5536540"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.97" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="81822" rttvar="81822" to="409110"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.100" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="261989" rttvar="261989" to="1309945"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.102" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="86468" rttvar="86468" to="432340"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.105" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="150375" rttvar="150375" to="751875"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.106" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="187139" rttvar="187139" to="935695"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.108" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="212065" rttvar="212065" to="1060325"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.111" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="63240" rttvar="63240" to="316200"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.113" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="420947" rttvar="453610" to="2235387"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.117" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="182099" rttvar="182099" to="910495"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.118" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="134814" rttvar="134814" to="674070"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.119" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="56291" rttvar="56291" to="281455"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.120" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="1481044" rttvar="1481044" to="7405220"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.121" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="111056" rttvar="111056" to="555280"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.122" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="28213" rttvar="28213" to="141065"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.124" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="161337" rttvar="161337" to="806685"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.125" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="79251" rttvar="79251" to="396255"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.127" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="133866" rttvar="133866" to="669330"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.130" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="59986" rttvar="59986" to="299930"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.135" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="168485" rttvar="168485" to="842425"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.136" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="203307" rttvar="203307" to="1016535"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.137" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="21886" rttvar="21886" to="109430"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.138" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="373683" rttvar="373683" to="1868415"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.139" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="35723" rttvar="35723" to="178615"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.140" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="167732" rttvar="167732" to="838660"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.141" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="63879" rttvar="63879" to="319395"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.143" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="106741" rttvar="106741" to="533705"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.144" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="226167" rttvar="226167" to="1130835"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.146" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="177202" rttvar="177202" to="886010"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.148" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="83453" rttvar="83453" to="417265"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.149" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="134227" rttvar="134227" to="671135"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.150" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="208173" rttvar="208173" to="1040865"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.152" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="15480" rttvar="15480" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.154" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="25491" rttvar="39308" to="182723"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.157" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="119732" rttvar="119732" to="598660"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.163" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="38231" rttvar="38231" to="191155"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.164" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="261922" rttvar="261922" to="1309610"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.165" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="105115" rttvar="105115" to="525575"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.166" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="69015" rttvar="69015" to="345075"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.169" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="468322" rttvar="468322" to="2341610"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.170" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="282317" rttvar="282317" to="1411585"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.171" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="1016770" rttvar="1016770" to="5083850"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.176" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="124191" rttvar="124191" to="620955"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.177" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="2520935" rttvar="2000000" to="10000000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.178" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="88116" rttvar="88116" to="440580"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.179" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="123796" rttvar="123796" to="618980"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.181" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="139924" rttvar="139924" to="699620"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.182" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="72769" rttvar="72769" to="363845"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.183" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="204824" rttvar="204824" to="1024120"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.185" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="226400" rttvar="226400" to="1132000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.187" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="87803" rttvar="87803" to="439015"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.188" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="3336030" rttvar="2000000" to="10000000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.191" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="26023" rttvar="26023" to="130115"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.193" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="2198374" rttvar="2000000" to="10000000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.199" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="171668" rttvar="171668" to="858340"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.201" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="105433" rttvar="105433" to="527165"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.203" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="189469" rttvar="189469" to="947345"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.206" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="2875509" rttvar="2000000" to="10000000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.209" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="136357" rttvar="136357" to="681785"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.217" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="587073" rttvar="587073" to="2935365"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.228" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="164745" rttvar="164745" to="823725"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.234" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="162469" rttvar="162469" to="812345"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.235" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="42049" rttvar="42049" to="210245"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.241" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="1198889" rttvar="1198889" to="5994445"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.242" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="163923" rttvar="163923" to="819615"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.248" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="144978" rttvar="144978" to="724890"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.251" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="38805" rttvar="38805" to="194025"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.253" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="211001" rttvar="211001" to="1055005"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.254" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="297072" rttvar="297072" to="1485360"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.0.255" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="363690" rttvar="363690" to="1818450"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.3" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="45976" rttvar="45976" to="229880"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.7" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="62622" rttvar="62622" to="313110"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.8" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="87851" rttvar="87851" to="439255"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.11" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="534782" rttvar="534782" to="2673910"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.12" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="90628" rttvar="90628" to="453140"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.13" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="114739" rttvar="114739" to="573695"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.14" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="78899" rttvar="78899" to="394495"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.16" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="74499" rttvar="64678" to="333211"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.18" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="87743" rttvar="87743" to="438715"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.19" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="506337" rttvar="506337" to="2531685"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.20" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="284122" rttvar="284122" to="1420610"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.21" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="205120" rttvar="205120" to="1025600"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.22" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="312455" rttvar="329707" to="1631283"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.23" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="276398" rttvar="276398" to="1381990"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.26" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="26444" rttvar="26444" to="132220"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.27" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="178757" rttvar="178757" to="893785"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.28" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="85124" rttvar="85124" to="425620"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.29" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="36813" rttvar="36813" to="184065"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.30" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="14747" rttvar="14747" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.36" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="10147" rttvar="10147" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.37" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="51972" rttvar="51972" to="259860"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.38" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="195779" rttvar="195779" to="978895"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.39" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="14753" rttvar="14753" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.44" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="80939" rttvar="80939" to="404695"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.46" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="27254" rttvar="27254" to="136270"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.48" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="47017" rttvar="40468" to="208889"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.49" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="806962" rttvar="806962" to="4034810"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.50" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="13258" rttvar="13258" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.51" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="401272" rttvar="401272" to="2006360"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.55" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="12111" rttvar="12111" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.57" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="204037" rttvar="204037" to="1020185"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.60" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="91151" rttvar="91151" to="455755"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.69" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="1527400" rttvar="1734467" to="8465268"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.70" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="122443" rttvar="122443" to="612215"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.72" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="238638" rttvar="238638" to="1193190"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.73" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="5132604" rttvar="2000000" to="10000000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.75" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="2266000" rttvar="2000000" to="10000000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.77" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="4264047" rttvar="2000000" to="10000000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.78" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="718931" rttvar="718931" to="3594655"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.79" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="243423" rttvar="243423" to="1217115"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.81" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="1028179" rttvar="1028179" to="5140895"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.82" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="243560" rttvar="243560" to="1217800"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.83" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="144301" rttvar="144301" to="721505"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.84" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="21519" rttvar="21228" to="106431"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.86" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="1110716" rttvar="1110716" to="5553580"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.88" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="87345" rttvar="87345" to="436725"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.89" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="301253" rttvar="301253" to="1506265"/>
+</host>
+<host><status state="up" reason="syn-ack" reason_ttl="0"/>
+<address addr="172.16.1.91" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="10976" rttvar="10976" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.96" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="2062412" rttvar="2000000" to="10000000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.102" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="227012" rttvar="227012" to="1135060"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.103" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="234894" rttvar="234894" to="1174470"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.104" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="165744" rttvar="165744" to="828720"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.105" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="1159583" rttvar="1159583" to="5797915"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.106" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="36387" rttvar="36387" to="181935"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.108" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="106581" rttvar="106581" to="532905"/>
+</host>
+<host><status state="up" reason="syn-ack" reason_ttl="0"/>
+<address addr="172.16.1.110" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="21297" rttvar="21297" to="106485"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.112" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="220709" rttvar="220709" to="1103545"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.113" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="177296" rttvar="177296" to="886480"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.116" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="78854" rttvar="78854" to="394270"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.118" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="226209" rttvar="226209" to="1131045"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.121" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="241513" rttvar="241513" to="1207565"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.122" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="32536" rttvar="32536" to="162680"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.126" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="122030" rttvar="93704" to="496846"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.129" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="13338" rttvar="13338" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.131" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="120894" rttvar="120894" to="604470"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.135" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="78272" rttvar="78272" to="391360"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.136" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="170513" rttvar="170513" to="852565"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.137" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="257454" rttvar="257454" to="1287270"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.138" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="134198" rttvar="134198" to="670990"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.140" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="16016" rttvar="16016" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.141" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="28377" rttvar="28377" to="141885"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.143" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="14338" rttvar="14338" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.147" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="12896" rttvar="12896" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.151" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="225857" rttvar="225857" to="1129285"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.152" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="159884" rttvar="159884" to="799420"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.154" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="277163" rttvar="277163" to="1385815"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.155" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="58919" rttvar="58919" to="294595"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.161" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="339840" rttvar="339840" to="1699200"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.164" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="38157" rttvar="38157" to="190785"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.168" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="528552" rttvar="528552" to="2642760"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.172" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="300657" rttvar="300657" to="1503285"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.173" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="745961" rttvar="745961" to="3729805"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.174" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="88943" rttvar="88943" to="444715"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.175" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="1785551" rttvar="1785551" to="8927755"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.177" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="77005" rttvar="77005" to="385025"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.178" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="115608" rttvar="115608" to="578040"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.184" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="35533" rttvar="35533" to="177665"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.191" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="126685" rttvar="126685" to="633425"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.195" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="132235" rttvar="132235" to="661175"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.196" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="246911" rttvar="246911" to="1234555"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.198" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="844621" rttvar="844621" to="4223105"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.200" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="202402" rttvar="202402" to="1012010"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.201" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="242500" rttvar="242500" to="1212500"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.202" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="320280" rttvar="320280" to="1601400"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.203" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="209928" rttvar="206315" to="1035188"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.206" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="82283" rttvar="82283" to="411415"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.208" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="373051" rttvar="373051" to="1865255"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.213" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="2255374" rttvar="2000000" to="10000000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.217" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="133594" rttvar="133594" to="667970"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.218" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="209299" rttvar="209299" to="1046495"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.221" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="117567" rttvar="117567" to="587835"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.224" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="30051" rttvar="30051" to="150255"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.225" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="125800" rttvar="125800" to="629000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.229" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="237005" rttvar="237005" to="1185025"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.232" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="196599" rttvar="196599" to="982995"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.236" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="70717" rttvar="76200" to="375517"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.238" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="19832" rttvar="19832" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.240" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="129476" rttvar="129476" to="647380"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.1.250" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="172546" rttvar="172546" to="862730"/>
+</host>
+<host><status state="up" reason="syn-ack" reason_ttl="0"/>
+<address addr="172.16.2.0" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="15650" rttvar="15650" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.9" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="35466" rttvar="35466" to="177330"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.10" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="108368" rttvar="108368" to="541840"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.16" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="11420" rttvar="11420" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.17" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="266863" rttvar="266863" to="1334315"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.22" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="18811" rttvar="18811" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.25" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="34570" rttvar="34570" to="172850"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.26" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="40437" rttvar="40437" to="202185"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.27" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="88514" rttvar="88514" to="442570"/>
+</host>
+<host><status state="up" reason="syn-ack" reason_ttl="0"/>
+<address addr="172.16.2.34" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="130752" rttvar="130752" to="653760"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.35" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="88091" rttvar="88091" to="440455"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.40" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="21859" rttvar="19843" to="101231"/>
+</host>
+<host><status state="up" reason="syn-ack" reason_ttl="0"/>
+<address addr="172.16.2.46" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="83733" rttvar="83733" to="418665"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.49" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="1049709" rttvar="1049709" to="5248545"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.50" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="13217" rttvar="13217" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.53" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="126902" rttvar="126902" to="634510"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.56" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="70982" rttvar="70982" to="354910"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.69" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="460393" rttvar="460393" to="2301965"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.70" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="92808" rttvar="92808" to="464040"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.75" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="91182" rttvar="91182" to="455910"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.77" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="73339" rttvar="73339" to="366695"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.82" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="253126" rttvar="253126" to="1265630"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.89" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="2277190" rttvar="2000000" to="10000000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.95" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="173873" rttvar="173873" to="869365"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.97" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="74160" rttvar="76612" to="380608"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.99" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="2146143" rttvar="2000000" to="10000000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.101" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="88804" rttvar="88804" to="444020"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.103" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="45504" rttvar="45504" to="227520"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.112" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="83752" rttvar="83752" to="418760"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.119" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="53741" rttvar="53741" to="268705"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.121" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="56310" rttvar="56310" to="281550"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.122" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="164196" rttvar="164196" to="820980"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.130" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="179291" rttvar="170222" to="860179"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.134" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="233242" rttvar="233242" to="1166210"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.138" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="1338784" rttvar="1338784" to="6693920"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.140" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="24771" rttvar="24771" to="123855"/>
+</host>
+<host><status state="up" reason="syn-ack" reason_ttl="0"/>
+<address addr="172.16.2.144" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="64369" rttvar="54040" to="280529"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.152" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="5280" rttvar="5280" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.153" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="180395" rttvar="180395" to="901975"/>
+</host>
+<host><status state="up" reason="syn-ack" reason_ttl="0"/>
+<address addr="172.16.2.162" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="35906" rttvar="35906" to="179530"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.170" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="114623" rttvar="114623" to="573115"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.176" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="216543" rttvar="216543" to="1082715"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.185" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="68873" rttvar="68873" to="344365"/>
+</host>
+<host><status state="up" reason="syn-ack" reason_ttl="0"/>
+<address addr="172.16.2.186" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="68851" rttvar="68851" to="344255"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.198" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="396706" rttvar="396706" to="1983530"/>
+</host>
+<host><status state="up" reason="syn-ack" reason_ttl="0"/>
+<address addr="172.16.2.199" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="106837" rttvar="106837" to="534185"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.204" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="85601" rttvar="85601" to="428005"/>
+</host>
+<host><status state="up" reason="syn-ack" reason_ttl="0"/>
+<address addr="172.16.2.205" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="7694" rttvar="7694" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.206" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="238043" rttvar="238043" to="1190215"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.209" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="2438360" rttvar="1639417" to="8996028"/>
+</host>
+<host><status state="up" reason="syn-ack" reason_ttl="0"/>
+<address addr="172.16.2.212" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="371330" rttvar="371330" to="1856650"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.213" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="1109497" rttvar="1109497" to="5547485"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.215" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="190886" rttvar="190886" to="954430"/>
+</host>
+<host><status state="up" reason="syn-ack" reason_ttl="0"/>
+<address addr="172.16.2.216" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="133750" rttvar="133750" to="668750"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.217" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="38651" rttvar="38651" to="193255"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.218" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="80695" rttvar="80695" to="403475"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.219" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="9799" rttvar="9799" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.236" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="304041" rttvar="301542" to="1510209"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.237" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="188407" rttvar="188407" to="942035"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.241" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="32139" rttvar="32139" to="160695"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.242" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="259632" rttvar="260886" to="1303176"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.2.244" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="418647" rttvar="418647" to="2093235"/>
+</host>
+<host><status state="up" reason="syn-ack" reason_ttl="0"/>
+<address addr="172.16.3.44" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="33577" rttvar="33577" to="167885"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.3.49" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="226" rttvar="5000" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.3.56" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="104060" rttvar="104060" to="520300"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.3.82" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="37390" rttvar="37390" to="186950"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="172.16.3.117" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="39250" rttvar="39250" to="196250"/>
+</host>
+<runstats><finished time="1796382109" timestr="Fri Dec  4 11:01:49 2026" summary="Nmap done at Fri Dec  4 11:01:49 2026; 1024 IP addresses (297 hosts up) scanned in 248.50 seconds" elapsed="248.50" exit="success"/><hosts up="297" down="727" total="1024"/>
+</runstats>
+</nmaprun>

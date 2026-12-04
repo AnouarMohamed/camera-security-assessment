@@ -1,0 +1,80 @@
+[
+  {
+    "ip": "172.16.0.55",
+    "method": "OPTIONS",
+    "request": "OPTIONS rtsp://172.16.0.55:554/ RTSP/1.0\r\nCSeq: 1\r\nUser-Agent: camera-assessment/1.0\r\n\r\n",
+    "response": "RTSP/1.0 404 Not Found\r\nCSeq: 1\r\n\r\n",
+    "response_file": "raw/rtsp/172.16.0.55-options.txt",
+    "status_line": "RTSP/1.0 404 Not Found"
+  },
+  {
+    "ip": "172.16.0.55",
+    "method": "DESCRIBE",
+    "request": "DESCRIBE rtsp://172.16.0.55:554/ RTSP/1.0\r\nCSeq: 1\r\nUser-Agent: camera-assessment/1.0\r\nAccept: application/sdp\r\n\r\n",
+    "response": "RTSP/1.0 404 Not Found\r\nCSeq: 1\r\n\r\n",
+    "response_file": "raw/rtsp/172.16.0.55-describe.txt",
+    "status_line": "RTSP/1.0 404 Not Found"
+  },
+  {
+    "ip": "172.16.2.0",
+    "method": "OPTIONS",
+    "request": "OPTIONS rtsp://172.16.2.0:554/ RTSP/1.0\r\nCSeq: 1\r\nUser-Agent: camera-assessment/1.0\r\n\r\n",
+    "response": "RTSP/1.0 401 Unauthorized\r\nCSeq: 1\r\nWWW-Authenticate: Digest realm=\"Login to 4a7a3fac98eb503927c8ec1c87d4cdff\", nonce=\"9a2743fee400a27f97a1989d70a25fd9\"\r\n\r\n",
+    "response_file": "raw/rtsp/172.16.2.0-options.txt",
+    "status_line": "RTSP/1.0 401 Unauthorized"
+  },
+  {
+    "ip": "172.16.2.0",
+    "method": "DESCRIBE",
+    "request": "DESCRIBE rtsp://172.16.2.0:554/ RTSP/1.0\r\nCSeq: 1\r\nUser-Agent: camera-assessment/1.0\r\nAccept: application/sdp\r\n\r\n",
+    "response": "RTSP/1.0 401 Unauthorized\r\nCSeq: 1\r\nWWW-Authenticate: Digest realm=\"Login to 4a7a3fac98eb503927c8ec1c87d4cdff\", nonce=\"9bd866df5abf663e7abf39d8e126398d\"\r\n\r\n",
+    "response_file": "raw/rtsp/172.16.2.0-describe.txt",
+    "status_line": "RTSP/1.0 401 Unauthorized"
+  },
+  {
+    "ip": "172.16.2.49",
+    "method": "OPTIONS",
+    "request": "OPTIONS rtsp://172.16.2.49:554/ RTSP/1.0\r\nCSeq: 1\r\nUser-Agent: camera-assessment/1.0\r\n\r\n",
+    "response": "",
+    "response_file": "raw/rtsp/172.16.2.49-options.txt"
+  },
+  {
+    "ip": "172.16.2.49",
+    "method": "DESCRIBE",
+    "request": "DESCRIBE rtsp://172.16.2.49:554/ RTSP/1.0\r\nCSeq: 1\r\nUser-Agent: camera-assessment/1.0\r\nAccept: application/sdp\r\n\r\n",
+    "response": "",
+    "response_file": "raw/rtsp/172.16.2.49-describe.txt"
+  },
+  {
+    "ip": "172.16.2.199",
+    "method": "OPTIONS",
+    "request": "OPTIONS rtsp://172.16.2.199:554/ RTSP/1.0\r\nCSeq: 1\r\nUser-Agent: camera-assessment/1.0\r\n\r\n",
+    "response": "RTSP/1.0 401 Unauthorized\r\nCSeq: 1\r\nWWW-Authenticate: Digest realm=\"Login to 16bc66557074cc3472c07d142431ea75\", nonce=\"f8681ae81ff2550df3f49b863268c2f2\"\r\n\r\n",
+    "response_file": "raw/rtsp/172.16.2.199-options.txt",
+    "status_line": "RTSP/1.0 401 Unauthorized"
+  },
+  {
+    "ip": "172.16.2.199",
+    "method": "DESCRIBE",
+    "request": "DESCRIBE rtsp://172.16.2.199:554/ RTSP/1.0\r\nCSeq: 1\r\nUser-Agent: camera-assessment/1.0\r\nAccept: application/sdp\r\n\r\n",
+    "response": "RTSP/1.0 401 Unauthorized\r\nCSeq: 1\r\nWWW-Authenticate: Digest realm=\"Login to 16bc66557074cc3472c07d142431ea75\", nonce=\"e8fd3d579bdd1eff6707e08bc493c75b\"\r\n\r\n",
+    "response_file": "raw/rtsp/172.16.2.199-describe.txt",
+    "status_line": "RTSP/1.0 401 Unauthorized"
+  },
+  {
+    "ip": "172.16.3.44",
+    "method": "OPTIONS",
+    "request": "OPTIONS rtsp://172.16.3.44:554/ RTSP/1.0\r\nCSeq: 1\r\nUser-Agent: camera-assessment/1.0\r\n\r\n",
+    "response": "RTSP/1.0 404 Not Found\r\nCSeq: 1\r\n\r\n",
+    "response_file": "raw/rtsp/172.16.3.44-options.txt",
+    "status_line": "RTSP/1.0 404 Not Found"
+  },
+  {
+    "ip": "172.16.3.44",
+    "method": "DESCRIBE",
+    "request": "DESCRIBE rtsp://172.16.3.44:554/ RTSP/1.0\r\nCSeq: 1\r\nUser-Agent: camera-assessment/1.0\r\nAccept: application/sdp\r\n\r\n",
+    "response": "RTSP/1.0 404 Not Found\r\nCSeq: 1\r\n\r\n",
+    "response_file": "raw/rtsp/172.16.3.44-describe.txt",
+    "status_line": "RTSP/1.0 404 Not Found"
+  }
+]

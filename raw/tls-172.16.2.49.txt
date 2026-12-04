@@ -1,0 +1,57 @@
+Connecting to 172.16.2.49
+depth=0 CN=127.0.0.1, C=CN, ST=hangzhou, L=china, O=hikvision, OU=hik
+verify error:num=18:self-signed certificate
+verify return:1
+depth=0 CN=127.0.0.1, C=CN, ST=hangzhou, L=china, O=hikvision, OU=hik
+verify return:1
+CONNECTED(00000003)
+---
+Certificate chain
+ 0 s:CN=127.0.0.1, C=CN, ST=hangzhou, L=china, O=hikvision, OU=hik
+   i:CN=127.0.0.1, C=CN, ST=hangzhou, L=china, O=hikvision, OU=hik
+   a:PKEY: RSA, 2048 (bit); sigalg: sha256WithRSAEncryption
+   v:NotBefore: Feb 22 20:31:05 2026 GMT; NotAfter: Feb 20 20:31:05 2036 GMT
+-----BEGIN CERTIFICATE-----
+MIIDUzCCAjsCFEAZVm2wLsl5s81RlGZesqOzUTQfMA0GCSqGSIb3DQEBCwUAMGYx
+EjAQBgNVBAMMCTEyNy4wLjAuMTELMAkGA1UEBhMCQ04xETAPBgNVBAgMCGhhbmd6
+aG91MQ4wDAYDVQQHDAVjaGluYTESMBAGA1UECgwJaGlrdmlzaW9uMQwwCgYDVQQL
+DANoaWswHhcNMjYwMjIyMjAzMTA1WhcNMzYwMjIwMjAzMTA1WjBmMRIwEAYDVQQD
+DAkxMjcuMC4wLjExCzAJBgNVBAYTAkNOMREwDwYDVQQIDAhoYW5nemhvdTEOMAwG
+A1UEBwwFY2hpbmExEjAQBgNVBAoMCWhpa3Zpc2lvbjEMMAoGA1UECwwDaGlrMIIB
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA27A2WVodwI4Tm/pw5q6gZxQg
+pMbbILrxKfocecACecR7gi7Z2hp8d2XyKnhJ8Zpr/M5Bz0ase9milirmiZdhq7Zc
+PlEzhrx5WUjXdAnJb/+e/edknKzggzlIkJxvYW0hHM0ptGCp2+e00hSCkb5mN0+p
+CKosSjvjU5NL+hMHA0SMpdEMcExUmrUsk8NrayVhfFR1jtzO+nrjFteUJr5yAx1n
+c268z/WkwdXXoW5UzyOOyu/Q3LMGMWZi7BQ0IkgnQmP4RTKAGvBUqLWJiq1TodQf
+Pw+Zb7NlrOly6oiS+O351ApyUdVZYIoDvL9hJXif77H3Ky6ojhtRzK69J2xERQID
+AQABMA0GCSqGSIb3DQEBCwUAA4IBAQCXqFe7ijmQwBgLJ0yGWylQcps58AEfDL7u
+VoCEd9LdhMkZo1i3CLIEOtSCjNZV+OBPKq2AmsiIeI+np2+U+uDkQOXBNEed74cK
+B+Ay0/6RZbs5wRlem9RGT4pWD2/BRn+QrK0kuIwkh0CIAOS8MAwsZnGCpui2FJt+
+aKxliN4+25349TeZnvPe+oq0/uoePDkn29DCkKU8FyqEd56cjMUbNGUciOmoF/pf
+n5m5U7m4KpQ8Wn8iAUCs46F98MeucW5op5aJxA2so6k33m4BDQ8IYe67avIeCmuf
+ndVO/xthfP8mtXOLmrQL+JMaQlQ1jbco33hliv2azu2oZXMya48D
+-----END CERTIFICATE-----
+---
+Server certificate
+subject=CN=127.0.0.1, C=CN, ST=hangzhou, L=china, O=hikvision, OU=hik
+issuer=CN=127.0.0.1, C=CN, ST=hangzhou, L=china, O=hikvision, OU=hik
+---
+No client certificate CA names sent
+Peer signing digest: SHA256
+Peer signature type: rsa_pss_rsae_sha256
+Peer Temp Key: X25519, 253 bits
+---
+SSL handshake has read 1415 bytes and written 1637 bytes
+Verification error: self-signed certificate
+---
+New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+Protocol: TLSv1.3
+Server public key is 2048 bit
+This TLS version forbids renegotiation.
+Compression: NONE
+Expansion: NONE
+No ALPN negotiated
+Early data was not sent
+Verify return code: 18 (self-signed certificate)
+---
+DONE

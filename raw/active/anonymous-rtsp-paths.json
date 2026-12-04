@@ -1,0 +1,178 @@
+[
+  {
+    "ip": "172.16.2.0",
+    "path": "/cam/realmonitor?channel=1&subtype=0",
+    "url": "rtsp://172.16.2.0:554/cam/realmonitor?channel=1&subtype=0",
+    "method": "DESCRIBE",
+    "response": "RTSP/1.0 401 Unauthorized\r\nCSeq: 1\r\nWWW-Authenticate: Digest realm=\"Login to 4a7a3fac98eb503927c8ec1c87d4cdff\", nonce=\"884809a36c5887214b8b5af1625bef9e\"\r\n\r\n",
+    "status_line": "RTSP/1.0 401 Unauthorized",
+    "has_sdp": false
+  },
+  {
+    "ip": "172.16.2.0",
+    "path": "/cam/realmonitor?channel=1&subtype=1",
+    "url": "rtsp://172.16.2.0:554/cam/realmonitor?channel=1&subtype=1",
+    "method": "DESCRIBE",
+    "response": "RTSP/1.0 401 Unauthorized\r\nCSeq: 1\r\nWWW-Authenticate: Digest realm=\"Login to 4a7a3fac98eb503927c8ec1c87d4cdff\", nonce=\"bd013074bd877aa49bad94677c8ec996\"\r\n\r\n",
+    "status_line": "RTSP/1.0 401 Unauthorized",
+    "has_sdp": false
+  },
+  {
+    "ip": "172.16.2.0",
+    "path": "/cam/realmonitor?channel=2&subtype=0",
+    "url": "rtsp://172.16.2.0:554/cam/realmonitor?channel=2&subtype=0",
+    "method": "DESCRIBE",
+    "response": "RTSP/1.0 401 Unauthorized\r\nCSeq: 1\r\nWWW-Authenticate: Digest realm=\"Login to 4a7a3fac98eb503927c8ec1c87d4cdff\", nonce=\"0461a0a27e676b4b8645014318c181df\"\r\n\r\n",
+    "status_line": "RTSP/1.0 401 Unauthorized",
+    "has_sdp": false
+  },
+  {
+    "ip": "172.16.2.0",
+    "path": "/cam/realmonitor?channel=2&subtype=1",
+    "url": "rtsp://172.16.2.0:554/cam/realmonitor?channel=2&subtype=1",
+    "method": "DESCRIBE",
+    "response": "RTSP/1.0 401 Unauthorized\r\nCSeq: 1\r\nWWW-Authenticate: Digest realm=\"Login to 4a7a3fac98eb503927c8ec1c87d4cdff\", nonce=\"330eecdfa26ea8a1ff4da4dd29be09de\"\r\n\r\n",
+    "status_line": "RTSP/1.0 401 Unauthorized",
+    "has_sdp": false
+  },
+  {
+    "ip": "172.16.2.199",
+    "path": "/cam/realmonitor?channel=1&subtype=0",
+    "url": "rtsp://172.16.2.199:554/cam/realmonitor?channel=1&subtype=0",
+    "method": "DESCRIBE",
+    "response": "RTSP/1.0 401 Unauthorized\r\nCSeq: 1\r\nWWW-Authenticate: Digest realm=\"Login to 16bc66557074cc3472c07d142431ea75\", nonce=\"8ea1de931b5d8a980ce823708701cd52\"\r\n\r\n",
+    "status_line": "RTSP/1.0 401 Unauthorized",
+    "has_sdp": false
+  },
+  {
+    "ip": "172.16.2.199",
+    "path": "/cam/realmonitor?channel=1&subtype=1",
+    "url": "rtsp://172.16.2.199:554/cam/realmonitor?channel=1&subtype=1",
+    "method": "DESCRIBE",
+    "response": "RTSP/1.0 401 Unauthorized\r\nCSeq: 1\r\nWWW-Authenticate: Digest realm=\"Login to 16bc66557074cc3472c07d142431ea75\", nonce=\"53a6848584b4767e35ba02031432281a\"\r\n\r\n",
+    "status_line": "RTSP/1.0 401 Unauthorized",
+    "has_sdp": false
+  },
+  {
+    "ip": "172.16.2.199",
+    "path": "/cam/realmonitor?channel=2&subtype=0",
+    "url": "rtsp://172.16.2.199:554/cam/realmonitor?channel=2&subtype=0",
+    "method": "DESCRIBE",
+    "response": "RTSP/1.0 401 Unauthorized\r\nCSeq: 1\r\nWWW-Authenticate: Digest realm=\"Login to 16bc66557074cc3472c07d142431ea75\", nonce=\"051b1756964da0340738d9e3b2d1a6ea\"\r\n\r\n",
+    "status_line": "RTSP/1.0 401 Unauthorized",
+    "has_sdp": false
+  },
+  {
+    "ip": "172.16.2.199",
+    "path": "/cam/realmonitor?channel=2&subtype=1",
+    "url": "rtsp://172.16.2.199:554/cam/realmonitor?channel=2&subtype=1",
+    "method": "DESCRIBE",
+    "response": "RTSP/1.0 401 Unauthorized\r\nCSeq: 1\r\nWWW-Authenticate: Digest realm=\"Login to 16bc66557074cc3472c07d142431ea75\", nonce=\"136176963a985f42bb230bee8bca4a35\"\r\n\r\n",
+    "status_line": "RTSP/1.0 401 Unauthorized",
+    "has_sdp": false
+  },
+  {
+    "ip": "172.16.0.55",
+    "path": "/Streaming/Channels/101",
+    "url": "rtsp://172.16.0.55:554/Streaming/Channels/101",
+    "method": "DESCRIBE",
+    "response": "RTSP/1.0 401 Unauthorized\r\nCSeq: 1\r\nWWW-Authenticate: Digest realm=\"4e01cf61fb8a1a462f4113d3\", nonce=\"14b5a2352\", algorithm=\"MD5\"\r\n\r\n",
+    "status_line": "RTSP/1.0 401 Unauthorized",
+    "has_sdp": false
+  },
+  {
+    "ip": "172.16.0.55",
+    "path": "/Streaming/Channels/102",
+    "url": "rtsp://172.16.0.55:554/Streaming/Channels/102",
+    "method": "DESCRIBE",
+    "response": "RTSP/1.0 401 Unauthorized\r\nCSeq: 1\r\nWWW-Authenticate: Digest realm=\"4e01cf61fb8a1a462f4113d3\", nonce=\"119f0e1e2\", algorithm=\"MD5\"\r\n\r\n",
+    "status_line": "RTSP/1.0 401 Unauthorized",
+    "has_sdp": false
+  },
+  {
+    "ip": "172.16.0.55",
+    "path": "/Streaming/Channels/201",
+    "url": "rtsp://172.16.0.55:554/Streaming/Channels/201",
+    "method": "DESCRIBE",
+    "response": "RTSP/1.0 401 Unauthorized\r\nCSeq: 1\r\nWWW-Authenticate: Digest realm=\"4e01cf61fb8a1a462f4113d3\", nonce=\"12db80c65\", algorithm=\"MD5\"\r\n\r\n",
+    "status_line": "RTSP/1.0 401 Unauthorized",
+    "has_sdp": false
+  },
+  {
+    "ip": "172.16.0.55",
+    "path": "/Streaming/Channels/202",
+    "url": "rtsp://172.16.0.55:554/Streaming/Channels/202",
+    "method": "DESCRIBE",
+    "response": "RTSP/1.0 401 Unauthorized\r\nCSeq: 1\r\nWWW-Authenticate: Digest realm=\"4e01cf61fb8a1a462f4113d3\", nonce=\"14c44290e\", algorithm=\"MD5\"\r\n\r\n",
+    "status_line": "RTSP/1.0 401 Unauthorized",
+    "has_sdp": false
+  },
+  {
+    "ip": "172.16.2.49",
+    "path": "/Streaming/Channels/101",
+    "url": "rtsp://172.16.2.49:554/Streaming/Channels/101",
+    "method": "DESCRIBE",
+    "response": "",
+    "error": "Empty response"
+  },
+  {
+    "ip": "172.16.2.49",
+    "path": "/Streaming/Channels/102",
+    "url": "rtsp://172.16.2.49:554/Streaming/Channels/102",
+    "method": "DESCRIBE",
+    "response": "",
+    "error": "Empty response"
+  },
+  {
+    "ip": "172.16.2.49",
+    "path": "/Streaming/Channels/201",
+    "url": "rtsp://172.16.2.49:554/Streaming/Channels/201",
+    "method": "DESCRIBE",
+    "response": "",
+    "error": "Empty response"
+  },
+  {
+    "ip": "172.16.2.49",
+    "path": "/Streaming/Channels/202",
+    "url": "rtsp://172.16.2.49:554/Streaming/Channels/202",
+    "method": "DESCRIBE",
+    "response": "",
+    "error": "Empty response"
+  },
+  {
+    "ip": "172.16.3.44",
+    "path": "/Streaming/Channels/101",
+    "url": "rtsp://172.16.3.44:554/Streaming/Channels/101",
+    "method": "DESCRIBE",
+    "response": "RTSP/1.0 401 Unauthorized\r\nCSeq: 1\r\nWWW-Authenticate: Digest realm=\"fd853e8aac950157c103b3b3\", nonce=\"1fb1cb54\", algorithm=\"MD5\"\r\n\r\n",
+    "status_line": "RTSP/1.0 401 Unauthorized",
+    "has_sdp": false
+  },
+  {
+    "ip": "172.16.3.44",
+    "path": "/Streaming/Channels/102",
+    "url": "rtsp://172.16.3.44:554/Streaming/Channels/102",
+    "method": "DESCRIBE",
+    "response": "RTSP/1.0 401 Unauthorized\r\nCSeq: 1\r\nWWW-Authenticate: Digest realm=\"fd853e8aac950157c103b3b3\", nonce=\"15a0a55c3\", algorithm=\"MD5\"\r\n\r\n",
+    "status_line": "RTSP/1.0 401 Unauthorized",
+    "has_sdp": false
+  },
+  {
+    "ip": "172.16.3.44",
+    "path": "/Streaming/Channels/201",
+    "url": "rtsp://172.16.3.44:554/Streaming/Channels/201",
+    "method": "DESCRIBE",
+    "response": "RTSP/1.0 401 Unauthorized\r\nCSeq: 1\r\nWWW-Authenticate: Digest realm=\"fd853e8aac950157c103b3b3\", nonce=\"1f0e56dc\", algorithm=\"MD5\"\r\n\r\n",
+    "status_line": "RTSP/1.0 401 Unauthorized",
+    "has_sdp": false
+  },
+  {
+    "ip": "172.16.3.44",
+    "path": "/Streaming/Channels/202",
+    "url": "rtsp://172.16.3.44:554/Streaming/Channels/202",
+    "method": "DESCRIBE",
+    "response": "RTSP/1.0 401 Unauthorized\r\nCSeq: 1\r\nWWW-Authenticate: Digest realm=\"fd853e8aac950157c103b3b3\", nonce=\"1225c2639\", algorithm=\"MD5\"\r\n\r\n",
+    "status_line": "RTSP/1.0 401 Unauthorized",
+    "has_sdp": false
+  }
+]

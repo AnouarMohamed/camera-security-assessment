@@ -1,0 +1,14 @@
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+enp0s31f6        DOWN           
+wlp1s0           UP             172.16.3.49/22 fe80::9d6:9640:bf8c:9788/64 
+br-14e2fab4525b  UP             172.18.0.1/16 fc00:f853:ccd:e793::1/64 fe80::9852:35ff:fe3b:e05/64 
+br-9e3af1199c5f  UP             172.21.0.1/16 fe80::6025:deff:fe69:78cb/64 
+br-b872915d9c04  DOWN           172.19.0.1/16 
+docker_gwbridge  UP             192.168.32.1/20 fe80::18f7:a3ff:fe44:222/64 
+docker0          DOWN           172.17.0.1/16 
+br-f5e2ac4521cc  DOWN           172.20.0.1/16 
+vethe065769@if2  UP             fe80::e8d9:31ff:fe73:db23/64 
+vethefd81e6@if2  UP             fe80::10c4:6eff:fe14:a782/64 
+vethf75b05b@if16 UP             fe80::5410:c1ff:fe0b:1f36/64 
+tunl0@NONE       DOWN           
+CloudflareWARP   UNKNOWN        172.16.0.2/32 2606:4700:110:8949:94fa:21b9:c077:424/128 fe80::aa37:8725:c4aa:693a/64 

@@ -1,0 +1,7 @@
+ip,vendor,model_or_role,mac,open_camera_ports,classification,notes
+172.16.2.0,Dahua,DH-XVR5232AN-4KL-I3,e0:2e:fe:aa:67:85,"80,443,554,37777",Confirmed XVR,"ONVIF identified; tested ONVIF/system-info/RTSP resource requests required authentication; certificate names 172.16.3.31; clock +3644 seconds"
+172.16.2.199,Dahua,DH-XVR5232AN-4KL-I3,e0:2e:fe:aa:67:87,"80,443,554,37777",Confirmed XVR,"ONVIF identified; tested ONVIF/system-info/RTSP resource requests required authentication; certificate names 172.16.2.173; clock +3633 seconds"
+172.16.3.44,Hikvision,DS-8632NXI-K8 NVR,dc:07:f8:51:e4:82,"80,443,554,8000,8443",Confirmed NVR,"UPnP identified model and serial; tested ISAPI and standard RTSP channel required authentication; clock +3600 seconds"
+172.16.0.55,Hikvision,Video appliance; model unconfirmed,dc:07:f8:51:e4:84,"80,443,554,8000,8443",Confirmed Hikvision video appliance,"Hikvision control service and ISAPI challenge; tested ISAPI and standard RTSP channel required authentication; clock +18483 seconds"
+172.16.2.49,Hikvision-associated,Unknown camera-like device,18:3d:2d:57:63:57,"443,554",Role unresolved,"Self-signed O=hikvision certificate for 127.0.0.1; HTTPS timed out and RTSP returned an empty response"
+172.16.0.51,Unknown,Unresolved service,82:a7:33:6f:c2:33,"8000",Not confirmed as surveillance,"Port 8000 only among tested camera ports; HTTP connection closed without a response"

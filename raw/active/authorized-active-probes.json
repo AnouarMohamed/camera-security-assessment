@@ -1,0 +1,274 @@
+[
+  {
+    "kind": "onvif-media1-get-profiles",
+    "ip": "172.16.2.0",
+    "url": "http://172.16.2.0/onvif/media_service",
+    "request_body": "<?xml version=\"1.0\" encoding=\"utf-8\"?><s:Envelope xmlns:s=\"http://www.w3.org/2003/05/soap-envelope\"><s:Body><GetProfiles xmlns=\"http://www.onvif.org/ver10/media/wsdl\"></GetProfiles></s:Body></s:Envelope>",
+    "status": 401,
+    "headers": {
+      "Content-Type": "application/soap+xml; charset=utf-8",
+      "Connection": "close",
+      "WWW-Authenticate": "Digest realm=\"Login to 288c8649176cdf15e5f5f390ce0ca8cf\",qop=\"auth\", algorithm=\"MD5\", nonce=\"b252aWYtZGlnZXN0OjMxODA1NDI4Mjk=\", opaque=\"\", stale=\"false\"",
+      "Content-Length": "0"
+    },
+    "body_text": "",
+    "body_bytes": 0
+  },
+  {
+    "kind": "onvif-media2-get-profiles",
+    "ip": "172.16.2.0",
+    "url": "http://172.16.2.0/onvif/media2_service",
+    "request_body": "<?xml version=\"1.0\" encoding=\"utf-8\"?><s:Envelope xmlns:s=\"http://www.w3.org/2003/05/soap-envelope\"><s:Body><GetProfiles xmlns=\"http://www.onvif.org/ver20/media/wsdl\"></GetProfiles></s:Body></s:Envelope>",
+    "status": 401,
+    "headers": {
+      "Content-Type": "application/soap+xml; charset=utf-8",
+      "Connection": "close",
+      "WWW-Authenticate": "Digest realm=\"Login to 288c8649176cdf15e5f5f390ce0ca8cf\",qop=\"auth\", algorithm=\"MD5\", nonce=\"b252aWYtZGlnZXN0OjMxODA1NDI4MjY=\", opaque=\"\", stale=\"false\"",
+      "Content-Length": "0"
+    },
+    "body_text": "",
+    "body_bytes": 0
+  },
+  {
+    "kind": "onvif-get-recordings",
+    "ip": "172.16.2.0",
+    "url": "http://172.16.2.0/onvif/recording_service",
+    "request_body": "<?xml version=\"1.0\" encoding=\"utf-8\"?><s:Envelope xmlns:s=\"http://www.w3.org/2003/05/soap-envelope\"><s:Body><GetRecordings xmlns=\"http://www.onvif.org/ver10/recording/wsdl\"></GetRecordings></s:Body></s:Envelope>",
+    "status": 401,
+    "headers": {
+      "Content-Type": "application/soap+xml; charset=utf-8",
+      "Connection": "close",
+      "WWW-Authenticate": "Digest realm=\"Login to 288c8649176cdf15e5f5f390ce0ca8cf\",qop=\"auth\", algorithm=\"MD5\", nonce=\"b252aWYtZGlnZXN0OjMxODA1NDI4MjY=\", opaque=\"\", stale=\"false\"",
+      "Content-Length": "0"
+    },
+    "body_text": "",
+    "body_bytes": 0
+  },
+  {
+    "kind": "onvif-get-recording-summary",
+    "ip": "172.16.2.0",
+    "url": "http://172.16.2.0/onvif/search_service",
+    "request_body": "<?xml version=\"1.0\" encoding=\"utf-8\"?><s:Envelope xmlns:s=\"http://www.w3.org/2003/05/soap-envelope\"><s:Body><GetRecordingSummary xmlns=\"http://www.onvif.org/ver10/search/wsdl\"></GetRecordingSummary></s:Body></s:Envelope>",
+    "status": 401,
+    "headers": {
+      "Content-Type": "application/soap+xml; charset=utf-8",
+      "Connection": "close",
+      "WWW-Authenticate": "Digest realm=\"Login to 288c8649176cdf15e5f5f390ce0ca8cf\",qop=\"auth\", algorithm=\"MD5\", nonce=\"b252aWYtZGlnZXN0OjMxODA1NDI4NDM=\", opaque=\"\", stale=\"false\"",
+      "Content-Length": "0"
+    },
+    "body_text": "",
+    "body_bytes": 0
+  },
+  {
+    "kind": "CVE-2021-33044-netkeyboard",
+    "ip": "172.16.2.0",
+    "url": "http://172.16.2.0/RPC2_Login",
+    "request_body": "{\"id\": 1, \"method\": \"global.login\", \"params\": {\"authorityType\": \"Default\", \"clientType\": \"NetKeyboard\", \"loginType\": \"Direct\", \"password\": \"Not Used\", \"passwordType\": \"Default\", \"userName\": \"admin\"}, \"session\": 0}",
+    "status": 200,
+    "headers": {
+      "X-XSS-Protection": "1;mode=block",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "script-src 'self' 'unsafe-inline' 'unsafe-eval'",
+      "Strict-Transport-Security": "max-age=604800; includeSubDomains",
+      "CONNECTION": "Keep-Alive",
+      "CONTENT-LENGTH": "356"
+    },
+    "body_text": "{\"error\":{\"code\":268632079,\"message\":\"Component error: login challenge!\"},\"id\":1,\"params\":{\"authorityType\":[\"Default\"],\"authorization\":\"\",\"encryption\":\"Default\",\"opaque\":\"6158857879776d77cb7ea7ae0de8e6cf\",\"qop\":[\"auth\"],\"random\":\"5220115820\",\"realm\":\"Login to 4a7a3fac98eb503927c8ec1c87d4cdff\"},\"result\":false,\"session\":\"855d509664c072b8f49cbf5b3cd3ce39\"}\n",
+    "body_bytes": 356
+  },
+  {
+    "kind": "CVE-2021-33044-direct-blank",
+    "ip": "172.16.2.0",
+    "url": "http://172.16.2.0/RPC2_Login",
+    "request_body": "{\"method\": \"global.login\", \"params\": {\"userName\": \"admin\", \"password\": \"\", \"clientType\": \"Web3.0\", \"loginType\": \"Direct\"}, \"id\": 0, \"session\": 0}",
+    "status": 200,
+    "headers": {
+      "X-XSS-Protection": "1;mode=block",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "script-src 'self' 'unsafe-inline' 'unsafe-eval'",
+      "Strict-Transport-Security": "max-age=604800; includeSubDomains",
+      "CONNECTION": "Keep-Alive",
+      "CONTENT-LENGTH": "356"
+    },
+    "body_text": "{\"error\":{\"code\":268632079,\"message\":\"Component error: login challenge!\"},\"id\":0,\"params\":{\"authorityType\":[\"Default\"],\"authorization\":\"\",\"encryption\":\"Default\",\"opaque\":\"a4bcf644c85e1c4a303a5e3d7cfe586f\",\"qop\":[\"auth\"],\"random\":\"9159792354\",\"realm\":\"Login to 4a7a3fac98eb503927c8ec1c87d4cdff\"},\"result\":false,\"session\":\"41a41485e3026f289d1fbc8d840c2970\"}\n",
+    "body_bytes": 356
+  },
+  {
+    "kind": "onvif-media1-get-profiles",
+    "ip": "172.16.2.199",
+    "url": "http://172.16.2.199/onvif/media_service",
+    "request_body": "<?xml version=\"1.0\" encoding=\"utf-8\"?><s:Envelope xmlns:s=\"http://www.w3.org/2003/05/soap-envelope\"><s:Body><GetProfiles xmlns=\"http://www.onvif.org/ver10/media/wsdl\"></GetProfiles></s:Body></s:Envelope>",
+    "status": 401,
+    "headers": {
+      "Content-Type": "application/soap+xml; charset=utf-8",
+      "Connection": "close",
+      "WWW-Authenticate": "Digest realm=\"Login to 57431c2092084927274e0215ace138cd\",qop=\"auth\", algorithm=\"MD5\", nonce=\"b252aWYtZGlnZXN0OjMxODA1NDY3Njg=\", opaque=\"\", stale=\"false\"",
+      "Content-Length": "0"
+    },
+    "body_text": "",
+    "body_bytes": 0
+  },
+  {
+    "kind": "onvif-media2-get-profiles",
+    "ip": "172.16.2.199",
+    "url": "http://172.16.2.199/onvif/media2_service",
+    "request_body": "<?xml version=\"1.0\" encoding=\"utf-8\"?><s:Envelope xmlns:s=\"http://www.w3.org/2003/05/soap-envelope\"><s:Body><GetProfiles xmlns=\"http://www.onvif.org/ver20/media/wsdl\"></GetProfiles></s:Body></s:Envelope>",
+    "status": 401,
+    "headers": {
+      "Content-Type": "application/soap+xml; charset=utf-8",
+      "Connection": "close",
+      "WWW-Authenticate": "Digest realm=\"Login to 57431c2092084927274e0215ace138cd\",qop=\"auth\", algorithm=\"MD5\", nonce=\"b252aWYtZGlnZXN0OjMxODA1NDY3Njg=\", opaque=\"\", stale=\"false\"",
+      "Content-Length": "0"
+    },
+    "body_text": "",
+    "body_bytes": 0
+  },
+  {
+    "kind": "onvif-get-recordings",
+    "ip": "172.16.2.199",
+    "url": "http://172.16.2.199/onvif/recording_service",
+    "request_body": "<?xml version=\"1.0\" encoding=\"utf-8\"?><s:Envelope xmlns:s=\"http://www.w3.org/2003/05/soap-envelope\"><s:Body><GetRecordings xmlns=\"http://www.onvif.org/ver10/recording/wsdl\"></GetRecordings></s:Body></s:Envelope>",
+    "status": 401,
+    "headers": {
+      "Content-Type": "application/soap+xml; charset=utf-8",
+      "Connection": "close",
+      "WWW-Authenticate": "Digest realm=\"Login to 57431c2092084927274e0215ace138cd\",qop=\"auth\", algorithm=\"MD5\", nonce=\"b252aWYtZGlnZXN0OjMxODA1NDY3ODY=\", opaque=\"\", stale=\"false\"",
+      "Content-Length": "0"
+    },
+    "body_text": "",
+    "body_bytes": 0
+  },
+  {
+    "kind": "onvif-get-recording-summary",
+    "ip": "172.16.2.199",
+    "url": "http://172.16.2.199/onvif/search_service",
+    "request_body": "<?xml version=\"1.0\" encoding=\"utf-8\"?><s:Envelope xmlns:s=\"http://www.w3.org/2003/05/soap-envelope\"><s:Body><GetRecordingSummary xmlns=\"http://www.onvif.org/ver10/search/wsdl\"></GetRecordingSummary></s:Body></s:Envelope>",
+    "status": 401,
+    "headers": {
+      "Content-Type": "application/soap+xml; charset=utf-8",
+      "Connection": "close",
+      "WWW-Authenticate": "Digest realm=\"Login to 57431c2092084927274e0215ace138cd\",qop=\"auth\", algorithm=\"MD5\", nonce=\"b252aWYtZGlnZXN0OjMxODA1NDY3ODM=\", opaque=\"\", stale=\"false\"",
+      "Content-Length": "0"
+    },
+    "body_text": "",
+    "body_bytes": 0
+  },
+  {
+    "kind": "CVE-2021-33044-netkeyboard",
+    "ip": "172.16.2.199",
+    "url": "http://172.16.2.199/RPC2_Login",
+    "request_body": "{\"id\": 1, \"method\": \"global.login\", \"params\": {\"authorityType\": \"Default\", \"clientType\": \"NetKeyboard\", \"loginType\": \"Direct\", \"password\": \"Not Used\", \"passwordType\": \"Default\", \"userName\": \"admin\"}, \"session\": 0}",
+    "status": 200,
+    "headers": {
+      "X-XSS-Protection": "1;mode=block",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "script-src 'self' 'unsafe-inline' 'unsafe-eval'",
+      "Strict-Transport-Security": "max-age=604800; includeSubDomains",
+      "CONNECTION": "Keep-Alive",
+      "CONTENT-LENGTH": "356"
+    },
+    "body_text": "{\"error\":{\"code\":268632079,\"message\":\"Component error: login challenge!\"},\"id\":1,\"params\":{\"authorityType\":[\"Default\"],\"authorization\":\"\",\"encryption\":\"Default\",\"opaque\":\"d5409990e91211eacf4d4d68f8aee5f4\",\"qop\":[\"auth\"],\"random\":\"7615862766\",\"realm\":\"Login to 16bc66557074cc3472c07d142431ea75\"},\"result\":false,\"session\":\"e41947e2b5715f4eb098d123eab204a3\"}\n",
+    "body_bytes": 356
+  },
+  {
+    "kind": "CVE-2021-33044-direct-blank",
+    "ip": "172.16.2.199",
+    "url": "http://172.16.2.199/RPC2_Login",
+    "request_body": "{\"method\": \"global.login\", \"params\": {\"userName\": \"admin\", \"password\": \"\", \"clientType\": \"Web3.0\", \"loginType\": \"Direct\"}, \"id\": 0, \"session\": 0}",
+    "status": 200,
+    "headers": {
+      "X-XSS-Protection": "1;mode=block",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "script-src 'self' 'unsafe-inline' 'unsafe-eval'",
+      "Strict-Transport-Security": "max-age=604800; includeSubDomains",
+      "CONNECTION": "Keep-Alive",
+      "CONTENT-LENGTH": "356"
+    },
+    "body_text": "{\"error\":{\"code\":268632079,\"message\":\"Component error: login challenge!\"},\"id\":0,\"params\":{\"authorityType\":[\"Default\"],\"authorization\":\"\",\"encryption\":\"Default\",\"opaque\":\"ec3b19ef6f494b46f226a47f1db57791\",\"qop\":[\"auth\"],\"random\":\"6187018256\",\"realm\":\"Login to 16bc66557074cc3472c07d142431ea75\"},\"result\":false,\"session\":\"d96092de5385083fe0e39c7af4995d26\"}\n",
+    "body_bytes": 356
+  },
+  {
+    "kind": "CVE-2017-7921-read-only",
+    "ip": "172.16.0.55",
+    "url": "http://172.16.0.55/Security/users?auth=YWRtaW46MTEK",
+    "request_body": null,
+    "status": 404,
+    "headers": {
+      "Vary": "Accept-Encoding",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Type": "text/html",
+      "X-Content-Type-Options": "nosniff",
+      "Date": "Fri, 04 Dec 2026 18:15:32 GMT",
+      "Cache-Control": "no-cache",
+      "Content-Length": "223",
+      "X-XSS-Protection": "1; mode=block",
+      "Connection": "close",
+      "Accept-Ranges": "bytes"
+    },
+    "body_text": "<!DOCTYPE html>\r\n<head>\r\n    <title>Not Found</title>\r\n    <link rel=\"shortcut icon\" href=\"data:image/x-icon;,\" type=\"image/x-icon\">\r\n</head>\r\n<body>\r\n<h2>Access Error: 404 -- Not Found</h2>\r\n<pre></pre>\r\n</body>\r\n</html>\r\n",
+    "body_bytes": 223
+  },
+  {
+    "kind": "CVE-2017-7921-read-only",
+    "ip": "172.16.0.55",
+    "url": "http://172.16.0.55/System/deviceInfo?auth=YWRtaW46MTEK",
+    "request_body": null,
+    "status": 404,
+    "headers": {
+      "Vary": "Accept-Encoding",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Type": "text/html",
+      "X-Content-Type-Options": "nosniff",
+      "Date": "Fri, 04 Dec 2026 18:15:32 GMT",
+      "Cache-Control": "no-cache",
+      "Content-Length": "223",
+      "X-XSS-Protection": "1; mode=block",
+      "Connection": "close",
+      "Accept-Ranges": "bytes"
+    },
+    "body_text": "<!DOCTYPE html>\r\n<head>\r\n    <title>Not Found</title>\r\n    <link rel=\"shortcut icon\" href=\"data:image/x-icon;,\" type=\"image/x-icon\">\r\n</head>\r\n<body>\r\n<h2>Access Error: 404 -- Not Found</h2>\r\n<pre></pre>\r\n</body>\r\n</html>\r\n",
+    "body_bytes": 223
+  },
+  {
+    "kind": "CVE-2017-7921-read-only",
+    "ip": "172.16.3.44",
+    "url": "http://172.16.3.44/Security/users?auth=YWRtaW46MTEK",
+    "request_body": null,
+    "status": 404,
+    "headers": {
+      "Vary": "Accept-Encoding",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Type": "text/html",
+      "X-Content-Type-Options": "nosniff",
+      "Date": "Fri, 04 Dec 2026 14:07:28 GMT",
+      "Cache-Control": "no-cache",
+      "Content-Length": "223",
+      "X-XSS-Protection": "1; mode=block",
+      "Connection": "close",
+      "Accept-Ranges": "bytes"
+    },
+    "body_text": "<!DOCTYPE html>\r\n<head>\r\n    <title>Not Found</title>\r\n    <link rel=\"shortcut icon\" href=\"data:image/x-icon;,\" type=\"image/x-icon\">\r\n</head>\r\n<body>\r\n<h2>Access Error: 404 -- Not Found</h2>\r\n<pre></pre>\r\n</body>\r\n</html>\r\n",
+    "body_bytes": 223
+  },
+  {
+    "kind": "CVE-2017-7921-read-only",
+    "ip": "172.16.3.44",
+    "url": "http://172.16.3.44/System/deviceInfo?auth=YWRtaW46MTEK",
+    "request_body": null,
+    "status": 404,
+    "headers": {
+      "Vary": "Accept-Encoding",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Type": "text/html",
+      "X-Content-Type-Options": "nosniff",
+      "Date": "Fri, 04 Dec 2026 14:07:28 GMT",
+      "Cache-Control": "no-cache",
+      "Content-Length": "223",
+      "X-XSS-Protection": "1; mode=block",
+      "Connection": "close",
+      "Accept-Ranges": "bytes"
+    },
+    "body_text": "<!DOCTYPE html>\r\n<head>\r\n    <title>Not Found</title>\r\n    <link rel=\"shortcut icon\" href=\"data:image/x-icon;,\" type=\"image/x-icon\">\r\n</head>\r\n<body>\r\n<h2>Access Error: 404 -- Not Found</h2>\r\n<pre></pre>\r\n</body>\r\n</html>\r\n",
+    "body_bytes": 223
+  }
+]

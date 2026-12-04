@@ -1,0 +1,8 @@
+default via 172.16.3.254 dev wlp1s0 proto dhcp src 172.16.3.49 metric 20600 
+172.16.0.0/22 dev wlp1s0 proto kernel scope link src 172.16.3.49 metric 600 
+172.17.0.0/16 dev docker0 proto kernel scope link src 172.17.0.1 linkdown 
+172.18.0.0/16 dev br-14e2fab4525b proto kernel scope link src 172.18.0.1 
+172.19.0.0/16 dev br-b872915d9c04 proto kernel scope link src 172.19.0.1 linkdown 
+172.20.0.0/16 dev br-f5e2ac4521cc proto kernel scope link src 172.20.0.1 linkdown 
+172.21.0.0/16 dev br-9e3af1199c5f proto kernel scope link src 172.21.0.1 
+192.168.32.0/20 dev docker_gwbridge proto kernel scope link src 192.168.32.1 

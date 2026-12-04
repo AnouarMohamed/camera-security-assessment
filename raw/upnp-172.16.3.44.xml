@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<root xmlns="urn:schemas-upnp-org:device-1-0">
+  <specVersion>
+    <major>1</major>
+    <minor>0</minor>
+  </specVersion>
+  <device>
+    <deviceType>urn:schemas-upnp-org:device:EmbeddedNetDevice:1</deviceType>
+    <friendlyName>DS-8632NXI-K8 172.16.3.44</friendlyName>
+    <manufacturer>hikvision</manufacturer>
+    <manufacturerURL>http://www.hikvision.com</manufacturerURL>
+    <modelDescription>Digital Video Recorder</modelDescription>
+    <modelName>DS-8632NXI-K8</modelName>
+    <modelNumber>DS-8632NXI-K8</modelNumber>
+    <modelURL>http://www.hikvision.com</modelURL>
+    <serialNumber>1620240619CCRRFG1372219WCVU</serialNumber>
+    <UDN>uuid:48464731-3337-3232-3139-DC07F851E481</UDN>
+    <serviceList>
+      <service>
+        <serviceType>urn:schemas-upnp-org:service:EmbeddedNetDeviceControl:1</serviceType>
+        <serviceId>urn:upnp-org:serviceId:EmbeddedNetDeviceControl</serviceId>
+        <controlURL>/</controlURL>
+        <eventSubURL>/</eventSubURL>
+        <SCPDURL>/</SCPDURL>
+      </service>
+    </serviceList>
+   <presentationURL>/</presentationURL>
+</device>
+</root>

@@ -1,0 +1,388 @@
+# Nmap 7.92 scan initiated Fri Dec  4 11:03:45 2026 as: nmap -Pn -n -sT --open -T4 --max-retries 1 --host-timeout 20s -p 21,22,23,53,80,81,82,88,443,554,631,1883,5000,5001,8000,8001,8080,8081,8443,8554,8888,9000,9100,34567,37777 -iL camera-security-briefing/raw/live-hosts.txt -oA camera-security-briefing/raw/camera-ports
+Nmap scan report for 172.16.0.1
+Host is up (0.0098s latency).
+Not shown: 23 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+8080/tcp open  http-proxy
+
+Nmap scan report for 172.16.0.3
+Host is up (0.0071s latency).
+Not shown: 23 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+8080/tcp open  http-proxy
+
+Nmap scan report for 172.16.0.4
+Host is up (0.0073s latency).
+Not shown: 23 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+8080/tcp open  http-proxy
+
+Nmap scan report for 172.16.0.5
+Host is up (0.0057s latency).
+Not shown: 23 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+8080/tcp open  http-proxy
+
+Nmap scan report for 172.16.0.6
+Host is up (0.0064s latency).
+Not shown: 23 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+8080/tcp open  http-proxy
+
+Nmap scan report for 172.16.0.7
+Host is up (0.0069s latency).
+Not shown: 23 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+8080/tcp open  http-proxy
+
+Nmap scan report for 172.16.0.8
+Host is up (0.0072s latency).
+Not shown: 23 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+8080/tcp open  http-proxy
+
+Nmap scan report for 172.16.0.9
+Host is up (0.0098s latency).
+Not shown: 23 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+8080/tcp open  http-proxy
+
+Nmap scan report for 172.16.0.10
+Host is up (0.0062s latency).
+Not shown: 24 closed tcp ports (conn-refused)
+PORT   STATE SERVICE
+22/tcp open  ssh
+
+Nmap scan report for 172.16.0.11
+Host is up (0.013s latency).
+Not shown: 23 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+8080/tcp open  http-proxy
+
+Nmap scan report for 172.16.0.12
+Host is up (0.0080s latency).
+Not shown: 23 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+8080/tcp open  http-proxy
+
+Nmap scan report for 172.16.0.13
+Host is up (0.0064s latency).
+Not shown: 23 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+8080/tcp open  http-proxy
+
+Nmap scan report for 172.16.0.14
+Host is up (0.0061s latency).
+Not shown: 23 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+8080/tcp open  http-proxy
+
+Nmap scan report for 172.16.0.15
+Host is up (0.0078s latency).
+Not shown: 23 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+8080/tcp open  http-proxy
+
+Nmap scan report for 172.16.0.16
+Host is up (0.0071s latency).
+Not shown: 24 closed tcp ports (conn-refused)
+PORT   STATE SERVICE
+22/tcp open  ssh
+
+Nmap scan report for 172.16.0.18
+Host is up (0.0070s latency).
+Not shown: 23 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+8080/tcp open  http-proxy
+
+Nmap scan report for 172.16.0.19
+Host is up (0.0078s latency).
+Not shown: 23 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+8080/tcp open  http-proxy
+
+Nmap scan report for 172.16.0.21
+Host is up (0.0099s latency).
+Not shown: 24 closed tcp ports (conn-refused)
+PORT   STATE SERVICE
+22/tcp open  ssh
+
+Nmap scan report for 172.16.0.22
+Host is up (0.010s latency).
+Not shown: 23 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+8080/tcp open  http-proxy
+
+Nmap scan report for 172.16.0.23
+Host is up (0.0047s latency).
+Not shown: 24 closed tcp ports (conn-refused)
+PORT   STATE SERVICE
+22/tcp open  ssh
+
+Nmap scan report for 172.16.0.24
+Host is up (0.0066s latency).
+Not shown: 24 closed tcp ports (conn-refused)
+PORT   STATE SERVICE
+22/tcp open  ssh
+
+Nmap scan report for 172.16.0.25
+Host is up (0.020s latency).
+Not shown: 24 closed tcp ports (conn-refused)
+PORT   STATE SERVICE
+22/tcp open  ssh
+
+Nmap scan report for 172.16.0.26
+Host is up (0.0074s latency).
+Not shown: 24 closed tcp ports (conn-refused)
+PORT   STATE SERVICE
+22/tcp open  ssh
+
+Nmap scan report for 172.16.0.27
+Host is up (0.0062s latency).
+Not shown: 24 closed tcp ports (conn-refused)
+PORT   STATE SERVICE
+22/tcp open  ssh
+
+Nmap scan report for 172.16.0.28
+Host is up (0.011s latency).
+Not shown: 24 closed tcp ports (conn-refused)
+PORT   STATE SERVICE
+22/tcp open  ssh
+
+Nmap scan report for 172.16.0.29
+Host is up (0.0081s latency).
+Not shown: 24 closed tcp ports (conn-refused)
+PORT   STATE SERVICE
+22/tcp open  ssh
+
+Nmap scan report for 172.16.0.30
+Host is up (0.0082s latency).
+Not shown: 24 closed tcp ports (conn-refused)
+PORT   STATE SERVICE
+22/tcp open  ssh
+
+Nmap scan report for 172.16.0.31
+Host is up (0.012s latency).
+Not shown: 24 closed tcp ports (conn-refused)
+PORT   STATE SERVICE
+22/tcp open  ssh
+
+Nmap scan report for 172.16.0.33
+Host is up (0.0065s latency).
+Not shown: 24 closed tcp ports (conn-refused)
+PORT   STATE SERVICE
+22/tcp open  ssh
+
+Nmap scan report for 172.16.0.35
+Host is up (0.017s latency).
+Not shown: 24 closed tcp ports (conn-refused)
+PORT   STATE SERVICE
+22/tcp open  ssh
+
+Nmap scan report for 172.16.0.36
+Host is up (0.0066s latency).
+Not shown: 24 closed tcp ports (conn-refused)
+PORT   STATE SERVICE
+22/tcp open  ssh
+
+Nmap scan report for 172.16.0.51
+Host is up (0.0090s latency).
+Not shown: 24 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+8000/tcp open  http-alt
+
+Nmap scan report for 172.16.0.55
+Host is up (0.0096s latency).
+Not shown: 20 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+80/tcp   open  http
+443/tcp  open  https
+554/tcp  open  rtsp
+8000/tcp open  http-alt
+8443/tcp open  https-alt
+
+Nmap scan report for 172.16.0.166
+Host is up (0.081s latency).
+Not shown: 24 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+5000/tcp open  upnp
+
+Nmap scan report for 172.16.1.26
+Host is up (0.028s latency).
+Not shown: 24 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+5000/tcp open  upnp
+
+Nmap scan report for 172.16.1.48
+Host is up (0.022s latency).
+Not shown: 24 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+5000/tcp open  upnp
+
+Nmap scan report for 172.16.1.89
+Host is up (0.022s latency).
+Not shown: 24 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+5000/tcp open  upnp
+
+Nmap scan report for 172.16.1.91
+Host is up (0.0092s latency).
+Not shown: 24 filtered tcp ports (no-response)
+Some closed ports may be reported as filtered due to --defeat-rst-ratelimit
+PORT   STATE SERVICE
+80/tcp open  http
+
+Nmap scan report for 172.16.1.110
+Host is up (0.075s latency).
+Not shown: 23 filtered tcp ports (no-response)
+Some closed ports may be reported as filtered due to --defeat-rst-ratelimit
+PORT    STATE SERVICE
+80/tcp  open  http
+443/tcp open  https
+
+Warning: 172.16.2.34 giving up on port because retransmission cap hit (1).
+Nmap scan report for 172.16.1.154
+Host is up (0.042s latency).
+Not shown: 24 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+5000/tcp open  upnp
+
+Nmap scan report for 172.16.1.240
+Host is up (0.012s latency).
+Not shown: 24 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+5000/tcp open  upnp
+
+Nmap scan report for 172.16.2.0
+Host is up (0.0069s latency).
+Not shown: 21 closed tcp ports (conn-refused)
+PORT      STATE SERVICE
+80/tcp    open  http
+443/tcp   open  https
+554/tcp   open  rtsp
+37777/tcp open  unknown
+
+Nmap scan report for 172.16.2.34
+Host is up (0.051s latency).
+Not shown: 24 filtered tcp ports (no-response)
+Some closed ports may be reported as filtered due to --defeat-rst-ratelimit
+PORT    STATE SERVICE
+443/tcp open  https
+
+Nmap scan report for 172.16.2.46
+Host is up (0.013s latency).
+Not shown: 23 filtered tcp ports (no-response)
+Some closed ports may be reported as filtered due to --defeat-rst-ratelimit
+PORT    STATE SERVICE
+80/tcp  open  http
+443/tcp open  https
+
+Nmap scan report for 172.16.2.49
+Host is up (0.0094s latency).
+Not shown: 23 closed tcp ports (conn-refused)
+PORT    STATE SERVICE
+443/tcp open  https
+554/tcp open  rtsp
+
+Nmap scan report for 172.16.2.97
+Host is up (0.016s latency).
+Not shown: 23 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+8443/tcp open  https-alt
+9000/tcp open  cslistener
+
+Warning: 172.16.2.212 giving up on port because retransmission cap hit (1).
+Warning: 172.16.2.186 giving up on port because retransmission cap hit (1).
+Nmap scan report for 172.16.2.103
+Host is up (0.039s latency).
+Not shown: 24 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+5000/tcp open  upnp
+
+Nmap scan report for 172.16.2.144
+Host is up (0.023s latency).
+Not shown: 23 closed tcp ports (conn-refused)
+PORT    STATE SERVICE
+80/tcp  open  http
+443/tcp open  https
+
+Nmap scan report for 172.16.2.162
+Host is up (0.023s latency).
+Not shown: 22 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+80/tcp   open  http
+443/tcp  open  https
+8080/tcp open  http-proxy
+
+Nmap scan report for 172.16.2.186
+Host is up (0.090s latency).
+Not shown: 24 filtered tcp ports (no-response)
+Some closed ports may be reported as filtered due to --defeat-rst-ratelimit
+PORT   STATE SERVICE
+80/tcp open  http
+
+Nmap scan report for 172.16.2.199
+Host is up (0.023s latency).
+Not shown: 21 closed tcp ports (conn-refused)
+PORT      STATE SERVICE
+80/tcp    open  http
+443/tcp   open  https
+554/tcp   open  rtsp
+37777/tcp open  unknown
+
+Nmap scan report for 172.16.2.205
+Host is up (0.045s latency).
+Not shown: 21 closed tcp ports (conn-refused)
+PORT    STATE SERVICE
+22/tcp  open  ssh
+23/tcp  open  telnet
+80/tcp  open  http
+443/tcp open  https
+
+Nmap scan report for 172.16.2.212
+Host is up (0.049s latency).
+Not shown: 23 filtered tcp ports (no-response)
+Some closed ports may be reported as filtered due to --defeat-rst-ratelimit
+PORT    STATE SERVICE
+80/tcp  open  http
+443/tcp open  https
+
+Nmap scan report for 172.16.2.216
+Host is up (0.028s latency).
+Not shown: 24 closed tcp ports (conn-refused)
+PORT   STATE SERVICE
+80/tcp open  http
+
+Nmap scan report for 172.16.3.44
+Host is up (0.028s latency).
+Not shown: 20 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+80/tcp   open  http
+443/tcp  open  https
+554/tcp  open  rtsp
+8000/tcp open  http-alt
+8443/tcp open  https-alt
+
+Nmap scan report for 172.16.3.82
+Host is up (0.024s latency).
+Not shown: 24 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+5000/tcp open  upnp
+
+# Nmap done at Fri Dec  4 11:04:00 2026 -- 297 IP addresses (297 hosts up) scanned in 15.63 seconds

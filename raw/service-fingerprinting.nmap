@@ -1,0 +1,2628 @@
+# Nmap 7.92 scan initiated Fri Dec  4 11:05:00 2026 as: nmap -Pn -n -sT -sV --version-all -T4 --max-retries 2 -p 21,22,23,80,81,82,88,443,554,5000,5001,8000,8001,8080,8081,8443,8554,8888,9000,34567,37777 --script=http-title,http-headers,rtsp-methods,ssl-cert -iL camera-security-briefing/raw/service-candidates.txt -oA camera-security-briefing/raw/service-fingerprinting
+Warning: 172.16.2.49 giving up on port because retransmission cap hit (2).
+Nmap scan report for 172.16.0.1
+Host is up (0.021s latency).
+
+PORT      STATE  SERVICE         VERSION
+21/tcp    closed ftp
+22/tcp    open   ssh             Dropbear sshd 2024.86 (protocol 2.0)
+23/tcp    closed telnet
+80/tcp    closed http
+81/tcp    closed hosts2-ns
+82/tcp    closed xfer
+88/tcp    closed kerberos-sec
+443/tcp   closed https
+554/tcp   closed rtsp
+5000/tcp  closed upnp
+5001/tcp  closed commplex-link
+8000/tcp  closed http-alt
+8001/tcp  closed vcom-tunnel
+8080/tcp  open   ssl/http-proxy
+| ssl-cert: Subject: commonName=localhost
+| Issuer: commonName=localhost
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2024-08-13T03:46:00
+| Not valid after:  2034-08-11T03:46:00
+| MD5:   74ea b04e 3391 3b9b 4f59 39e3 97f1 b0dd
+|_SHA-1: 0756 2487 2d5e bc5c ad12 b7ab 914a 4d02 967b 3290
+|_http-title: Site doesn't have a title.
+| http-headers: 
+|   Content-Length: 0
+|   
+|_  (Request type: GET)
+| fingerprint-strings: 
+|   OfficeScan, apple-iphoto, docker: 
+|     HTTP/1.1 404 Not Found
+|_    Content-Length: 0
+8081/tcp  closed blackice-icecap
+8443/tcp  closed https-alt
+8554/tcp  closed rtsp-alt
+8888/tcp  closed sun-answerbook
+9000/tcp  closed cslistener
+34567/tcp closed dhanalakshmi
+37777/tcp closed unknown
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port8080-TCP:V=7.92%T=SSL%I=9%D=12/4%Time=6B129F19%P=x86_64-redhat-linu
+SF:x-gnu%r(OfficeScan,2D,"HTTP/1\.1\x20404\x20Not\x20Found\r\nContent-Leng
+SF:th:\x200\r\n\r\n")%r(apple-iphoto,2D,"HTTP/1\.1\x20404\x20Not\x20Found\
+SF:r\nContent-Length:\x200\r\n\r\n")%r(docker,2D,"HTTP/1\.1\x20404\x20Not\
+SF:x20Found\r\nContent-Length:\x200\r\n\r\n");
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for 172.16.0.3
+Host is up (0.017s latency).
+
+PORT      STATE  SERVICE         VERSION
+21/tcp    closed ftp
+22/tcp    open   ssh             Dropbear sshd 2024.86 (protocol 2.0)
+23/tcp    closed telnet
+80/tcp    closed http
+81/tcp    closed hosts2-ns
+82/tcp    closed xfer
+88/tcp    closed kerberos-sec
+443/tcp   closed https
+554/tcp   closed rtsp
+5000/tcp  closed upnp
+5001/tcp  closed commplex-link
+8000/tcp  closed http-alt
+8001/tcp  closed vcom-tunnel
+8080/tcp  open   ssl/http-proxy
+| ssl-cert: Subject: commonName=localhost
+| Issuer: commonName=localhost
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2024-08-13T07:13:23
+| Not valid after:  2034-08-11T07:13:23
+| MD5:   4789 d092 4bc0 a59e 78e5 0294 8b3e 0772
+|_SHA-1: 60b8 4cab 734f da05 869b df59 aab8 dce2 8733 7e03
+| fingerprint-strings: 
+|   OfficeScan, apple-iphoto, docker: 
+|     HTTP/1.1 404 Not Found
+|_    Content-Length: 0
+|_http-title: Site doesn't have a title.
+| http-headers: 
+|   Content-Length: 0
+|   
+|_  (Request type: GET)
+8081/tcp  closed blackice-icecap
+8443/tcp  closed https-alt
+8554/tcp  closed rtsp-alt
+8888/tcp  closed sun-answerbook
+9000/tcp  closed cslistener
+34567/tcp closed dhanalakshmi
+37777/tcp closed unknown
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port8080-TCP:V=7.92%T=SSL%I=9%D=12/4%Time=6B129F1B%P=x86_64-redhat-linu
+SF:x-gnu%r(OfficeScan,2D,"HTTP/1\.1\x20404\x20Not\x20Found\r\nContent-Leng
+SF:th:\x200\r\n\r\n")%r(apple-iphoto,2D,"HTTP/1\.1\x20404\x20Not\x20Found\
+SF:r\nContent-Length:\x200\r\n\r\n")%r(docker,2D,"HTTP/1\.1\x20404\x20Not\
+SF:x20Found\r\nContent-Length:\x200\r\n\r\n");
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for 172.16.0.4
+Host is up (0.012s latency).
+
+PORT      STATE  SERVICE         VERSION
+21/tcp    closed ftp
+22/tcp    open   ssh             Dropbear sshd 2025.89 (protocol 2.0)
+23/tcp    closed telnet
+80/tcp    closed http
+81/tcp    closed hosts2-ns
+82/tcp    closed xfer
+88/tcp    closed kerberos-sec
+443/tcp   closed https
+554/tcp   closed rtsp
+5000/tcp  closed upnp
+5001/tcp  closed commplex-link
+8000/tcp  closed http-alt
+8001/tcp  closed vcom-tunnel
+8080/tcp  open   ssl/http-proxy
+|_http-title: Site doesn't have a title.
+| ssl-cert: Subject: commonName=localhost
+| Issuer: commonName=localhost
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2023-11-27T11:16:21
+| Not valid after:  2033-11-24T11:16:21
+| MD5:   fa87 8eae 6de9 fa19 7342 37e0 1ff4 26fd
+|_SHA-1: 6eee ae1a f89c f01b 6a44 ec2e c809 4ded 9d61 3ec3
+| http-headers: 
+|   Content-Length: 0
+|   
+|_  (Request type: GET)
+| fingerprint-strings: 
+|   OfficeScan, apple-iphoto, docker: 
+|     HTTP/1.1 404 Not Found
+|_    Content-Length: 0
+8081/tcp  closed blackice-icecap
+8443/tcp  closed https-alt
+8554/tcp  closed rtsp-alt
+8888/tcp  closed sun-answerbook
+9000/tcp  closed cslistener
+34567/tcp closed dhanalakshmi
+37777/tcp closed unknown
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port8080-TCP:V=7.92%T=SSL%I=9%D=12/4%Time=6B129F18%P=x86_64-redhat-linu
+SF:x-gnu%r(OfficeScan,2D,"HTTP/1\.1\x20404\x20Not\x20Found\r\nContent-Leng
+SF:th:\x200\r\n\r\n")%r(apple-iphoto,2D,"HTTP/1\.1\x20404\x20Not\x20Found\
+SF:r\nContent-Length:\x200\r\n\r\n")%r(docker,2D,"HTTP/1\.1\x20404\x20Not\
+SF:x20Found\r\nContent-Length:\x200\r\n\r\n");
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for 172.16.0.5
+Host is up (0.021s latency).
+
+PORT      STATE  SERVICE         VERSION
+21/tcp    closed ftp
+22/tcp    open   ssh             Dropbear sshd 2024.86 (protocol 2.0)
+23/tcp    closed telnet
+80/tcp    closed http
+81/tcp    closed hosts2-ns
+82/tcp    closed xfer
+88/tcp    closed kerberos-sec
+443/tcp   closed https
+554/tcp   closed rtsp
+5000/tcp  closed upnp
+5001/tcp  closed commplex-link
+8000/tcp  closed http-alt
+8001/tcp  closed vcom-tunnel
+8080/tcp  open   ssl/http-proxy?
+| ssl-cert: Subject: commonName=localhost
+| Issuer: commonName=localhost
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2024-10-11T11:44:05
+| Not valid after:  2034-10-09T11:44:05
+| MD5:   7f94 e36c a133 023d 899e 1599 3445 1fb3
+|_SHA-1: 371d 2734 2a41 b593 2d87 fc12 71bd e841 7fbe c3e9
+| http-headers: 
+|   Content-Length: 0
+|   
+|_  (Request type: GET)
+|_http-title: Site doesn't have a title.
+8081/tcp  closed blackice-icecap
+8443/tcp  closed https-alt
+8554/tcp  closed rtsp-alt
+8888/tcp  closed sun-answerbook
+9000/tcp  closed cslistener
+34567/tcp closed dhanalakshmi
+37777/tcp closed unknown
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for 172.16.0.6
+Host is up (0.015s latency).
+
+PORT      STATE  SERVICE         VERSION
+21/tcp    closed ftp
+22/tcp    open   ssh             Dropbear sshd 2024.86 (protocol 2.0)
+23/tcp    closed telnet
+80/tcp    closed http
+81/tcp    closed hosts2-ns
+82/tcp    closed xfer
+88/tcp    closed kerberos-sec
+443/tcp   closed https
+554/tcp   closed rtsp
+5000/tcp  closed upnp
+5001/tcp  closed commplex-link
+8000/tcp  closed http-alt
+8001/tcp  closed vcom-tunnel
+8080/tcp  open   ssl/http-proxy
+| http-headers: 
+|   Content-Length: 0
+|   
+|_  (Request type: GET)
+| ssl-cert: Subject: commonName=localhost
+| Issuer: commonName=localhost
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2024-10-11T10:37:48
+| Not valid after:  2034-10-09T10:37:48
+| MD5:   4610 cc74 ac83 c313 c228 2cdf 7942 abef
+|_SHA-1: 0687 43cf dc37 7975 5519 06ea bc44 f25d 0554 96a3
+|_http-title: Site doesn't have a title.
+| fingerprint-strings: 
+|   OfficeScan, apple-iphoto, docker: 
+|     HTTP/1.1 404 Not Found
+|_    Content-Length: 0
+8081/tcp  closed blackice-icecap
+8443/tcp  closed https-alt
+8554/tcp  closed rtsp-alt
+8888/tcp  closed sun-answerbook
+9000/tcp  closed cslistener
+34567/tcp closed dhanalakshmi
+37777/tcp closed unknown
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port8080-TCP:V=7.92%T=SSL%I=9%D=12/4%Time=6B129F1C%P=x86_64-redhat-linu
+SF:x-gnu%r(OfficeScan,2D,"HTTP/1\.1\x20404\x20Not\x20Found\r\nContent-Leng
+SF:th:\x200\r\n\r\n")%r(apple-iphoto,2D,"HTTP/1\.1\x20404\x20Not\x20Found\
+SF:r\nContent-Length:\x200\r\n\r\n")%r(docker,2D,"HTTP/1\.1\x20404\x20Not\
+SF:x20Found\r\nContent-Length:\x200\r\n\r\n");
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for 172.16.0.7
+Host is up (0.013s latency).
+
+PORT      STATE  SERVICE         VERSION
+21/tcp    closed ftp
+22/tcp    open   ssh             Dropbear sshd 2024.86 (protocol 2.0)
+23/tcp    closed telnet
+80/tcp    closed http
+81/tcp    closed hosts2-ns
+82/tcp    closed xfer
+88/tcp    closed kerberos-sec
+443/tcp   closed https
+554/tcp   closed rtsp
+5000/tcp  closed upnp
+5001/tcp  closed commplex-link
+8000/tcp  closed http-alt
+8001/tcp  closed vcom-tunnel
+8080/tcp  open   ssl/http-proxy
+| http-headers: 
+|   Content-Length: 0
+|   
+|_  (Request type: GET)
+| fingerprint-strings: 
+|   OfficeScan, apple-iphoto, docker: 
+|     HTTP/1.1 404 Not Found
+|_    Content-Length: 0
+|_http-title: Site doesn't have a title.
+| ssl-cert: Subject: commonName=localhost
+| Issuer: commonName=localhost
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2024-08-13T03:46:07
+| Not valid after:  2034-08-11T03:46:07
+| MD5:   f9a1 d684 1769 5dd3 6c39 ce53 680e ce01
+|_SHA-1: 87d9 b22d 96f2 921a 939c 6eb7 dec5 d8c5 b144 561e
+8081/tcp  closed blackice-icecap
+8443/tcp  closed https-alt
+8554/tcp  closed rtsp-alt
+8888/tcp  closed sun-answerbook
+9000/tcp  closed cslistener
+34567/tcp closed dhanalakshmi
+37777/tcp closed unknown
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port8080-TCP:V=7.92%T=SSL%I=9%D=12/4%Time=6B129F1A%P=x86_64-redhat-linu
+SF:x-gnu%r(OfficeScan,2D,"HTTP/1\.1\x20404\x20Not\x20Found\r\nContent-Leng
+SF:th:\x200\r\n\r\n")%r(apple-iphoto,2D,"HTTP/1\.1\x20404\x20Not\x20Found\
+SF:r\nContent-Length:\x200\r\n\r\n")%r(docker,2D,"HTTP/1\.1\x20404\x20Not\
+SF:x20Found\r\nContent-Length:\x200\r\n\r\n");
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for 172.16.0.8
+Host is up (0.0099s latency).
+
+PORT      STATE  SERVICE         VERSION
+21/tcp    closed ftp
+22/tcp    open   ssh             Dropbear sshd 2024.86 (protocol 2.0)
+23/tcp    closed telnet
+80/tcp    closed http
+81/tcp    closed hosts2-ns
+82/tcp    closed xfer
+88/tcp    closed kerberos-sec
+443/tcp   closed https
+554/tcp   closed rtsp
+5000/tcp  closed upnp
+5001/tcp  closed commplex-link
+8000/tcp  closed http-alt
+8001/tcp  closed vcom-tunnel
+8080/tcp  open   ssl/http-proxy
+|_http-title: Site doesn't have a title.
+| ssl-cert: Subject: commonName=localhost
+| Issuer: commonName=localhost
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2024-08-13T03:45:59
+| Not valid after:  2034-08-11T03:45:59
+| MD5:   fe3f fb09 4d68 3b05 589a 192e 891d 881a
+|_SHA-1: 9668 eb6b f19a e548 d01e e8b5 e19c 7f54 669b 206a
+| fingerprint-strings: 
+|   OfficeScan, apple-iphoto, docker: 
+|     HTTP/1.1 404 Not Found
+|_    Content-Length: 0
+| http-headers: 
+|   Content-Length: 0
+|   
+|_  (Request type: GET)
+8081/tcp  closed blackice-icecap
+8443/tcp  closed https-alt
+8554/tcp  closed rtsp-alt
+8888/tcp  closed sun-answerbook
+9000/tcp  closed cslistener
+34567/tcp closed dhanalakshmi
+37777/tcp closed unknown
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port8080-TCP:V=7.92%T=SSL%I=9%D=12/4%Time=6B129F19%P=x86_64-redhat-linu
+SF:x-gnu%r(OfficeScan,2D,"HTTP/1\.1\x20404\x20Not\x20Found\r\nContent-Leng
+SF:th:\x200\r\n\r\n")%r(apple-iphoto,2D,"HTTP/1\.1\x20404\x20Not\x20Found\
+SF:r\nContent-Length:\x200\r\n\r\n")%r(docker,2D,"HTTP/1\.1\x20404\x20Not\
+SF:x20Found\r\nContent-Length:\x200\r\n\r\n");
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for 172.16.0.9
+Host is up (0.016s latency).
+
+PORT      STATE  SERVICE         VERSION
+21/tcp    closed ftp
+22/tcp    open   ssh             Dropbear sshd 2025.89 (protocol 2.0)
+23/tcp    closed telnet
+80/tcp    closed http
+81/tcp    closed hosts2-ns
+82/tcp    closed xfer
+88/tcp    closed kerberos-sec
+443/tcp   closed https
+554/tcp   closed rtsp
+5000/tcp  closed upnp
+5001/tcp  closed commplex-link
+8000/tcp  closed http-alt
+8001/tcp  closed vcom-tunnel
+8080/tcp  open   ssl/http-proxy
+| ssl-cert: Subject: commonName=localhost
+| Issuer: commonName=localhost
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2023-11-27T11:04:16
+| Not valid after:  2033-11-24T11:04:16
+| MD5:   65a4 5813 b6cf d233 e23f d54b 0e27 e854
+|_SHA-1: 42b5 2967 9019 1e05 cd75 bcd0 1dc5 5081 7678 3d14
+| http-headers: 
+|   Content-Length: 0
+|   
+|_  (Request type: GET)
+|_http-title: Site doesn't have a title.
+| fingerprint-strings: 
+|   OfficeScan, apple-iphoto, docker: 
+|     HTTP/1.1 404 Not Found
+|_    Content-Length: 0
+8081/tcp  closed blackice-icecap
+8443/tcp  closed https-alt
+8554/tcp  closed rtsp-alt
+8888/tcp  closed sun-answerbook
+9000/tcp  closed cslistener
+34567/tcp closed dhanalakshmi
+37777/tcp closed unknown
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port8080-TCP:V=7.92%T=SSL%I=9%D=12/4%Time=6B129F18%P=x86_64-redhat-linu
+SF:x-gnu%r(OfficeScan,2D,"HTTP/1\.1\x20404\x20Not\x20Found\r\nContent-Leng
+SF:th:\x200\r\n\r\n")%r(apple-iphoto,2D,"HTTP/1\.1\x20404\x20Not\x20Found\
+SF:r\nContent-Length:\x200\r\n\r\n")%r(docker,2D,"HTTP/1\.1\x20404\x20Not\
+SF:x20Found\r\nContent-Length:\x200\r\n\r\n");
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for 172.16.0.11
+Host is up (0.019s latency).
+
+PORT      STATE  SERVICE         VERSION
+21/tcp    closed ftp
+22/tcp    open   ssh             Dropbear sshd 2024.86 (protocol 2.0)
+23/tcp    closed telnet
+80/tcp    closed http
+81/tcp    closed hosts2-ns
+82/tcp    closed xfer
+88/tcp    closed kerberos-sec
+443/tcp   closed https
+554/tcp   closed rtsp
+5000/tcp  closed upnp
+5001/tcp  closed commplex-link
+8000/tcp  closed http-alt
+8001/tcp  closed vcom-tunnel
+8080/tcp  open   ssl/http-proxy
+| fingerprint-strings: 
+|   OfficeScan, apple-iphoto, docker: 
+|     HTTP/1.1 404 Not Found
+|_    Content-Length: 0
+| ssl-cert: Subject: commonName=localhost
+| Issuer: commonName=localhost
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2024-10-11T11:52:45
+| Not valid after:  2034-10-09T11:52:45
+| MD5:   d20b 607c 135e 46da 2e02 7749 6241 6578
+|_SHA-1: a16c 646c e481 aa0f 4380 5864 1281 53cb 018e 6514
+|_http-title: Site doesn't have a title.
+| http-headers: 
+|   Content-Length: 0
+|   
+|_  (Request type: GET)
+8081/tcp  closed blackice-icecap
+8443/tcp  closed https-alt
+8554/tcp  closed rtsp-alt
+8888/tcp  closed sun-answerbook
+9000/tcp  closed cslistener
+34567/tcp closed dhanalakshmi
+37777/tcp closed unknown
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port8080-TCP:V=7.92%T=SSL%I=9%D=12/4%Time=6B129F19%P=x86_64-redhat-linu
+SF:x-gnu%r(OfficeScan,2D,"HTTP/1\.1\x20404\x20Not\x20Found\r\nContent-Leng
+SF:th:\x200\r\n\r\n")%r(apple-iphoto,2D,"HTTP/1\.1\x20404\x20Not\x20Found\
+SF:r\nContent-Length:\x200\r\n\r\n")%r(docker,2D,"HTTP/1\.1\x20404\x20Not\
+SF:x20Found\r\nContent-Length:\x200\r\n\r\n");
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for 172.16.0.12
+Host is up (0.022s latency).
+
+PORT      STATE  SERVICE         VERSION
+21/tcp    closed ftp
+22/tcp    open   ssh             Dropbear sshd 2024.86 (protocol 2.0)
+23/tcp    closed telnet
+80/tcp    closed http
+81/tcp    closed hosts2-ns
+82/tcp    closed xfer
+88/tcp    closed kerberos-sec
+443/tcp   closed https
+554/tcp   closed rtsp
+5000/tcp  closed upnp
+5001/tcp  closed commplex-link
+8000/tcp  closed http-alt
+8001/tcp  closed vcom-tunnel
+8080/tcp  open   ssl/http-proxy
+| ssl-cert: Subject: commonName=localhost
+| Issuer: commonName=localhost
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2024-08-13T04:03:09
+| Not valid after:  2034-08-11T04:03:09
+| MD5:   85bf fb67 a596 977a 04a7 793d ab50 6055
+|_SHA-1: 55b6 2b7d 7917 d467 d991 34d3 b6d1 302a 39cd 5aae
+| fingerprint-strings: 
+|   OfficeScan, apple-iphoto, docker: 
+|     HTTP/1.1 404 Not Found
+|_    Content-Length: 0
+| http-headers: 
+|   Content-Length: 0
+|   
+|_  (Request type: GET)
+8081/tcp  closed blackice-icecap
+8443/tcp  closed https-alt
+8554/tcp  closed rtsp-alt
+8888/tcp  closed sun-answerbook
+9000/tcp  closed cslistener
+34567/tcp closed dhanalakshmi
+37777/tcp closed unknown
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port8080-TCP:V=7.92%T=SSL%I=9%D=12/4%Time=6B129F1A%P=x86_64-redhat-linu
+SF:x-gnu%r(OfficeScan,2D,"HTTP/1\.1\x20404\x20Not\x20Found\r\nContent-Leng
+SF:th:\x200\r\n\r\n")%r(apple-iphoto,2D,"HTTP/1\.1\x20404\x20Not\x20Found\
+SF:r\nContent-Length:\x200\r\n\r\n")%r(docker,2D,"HTTP/1\.1\x20404\x20Not\
+SF:x20Found\r\nContent-Length:\x200\r\n\r\n");
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for 172.16.0.13
+Host is up (0.021s latency).
+
+PORT      STATE  SERVICE         VERSION
+21/tcp    closed ftp
+22/tcp    open   ssh             Dropbear sshd 2024.86 (protocol 2.0)
+23/tcp    closed telnet
+80/tcp    closed http
+81/tcp    closed hosts2-ns
+82/tcp    closed xfer
+88/tcp    closed kerberos-sec
+443/tcp   closed https
+554/tcp   closed rtsp
+5000/tcp  closed upnp
+5001/tcp  closed commplex-link
+8000/tcp  closed http-alt
+8001/tcp  closed vcom-tunnel
+8080/tcp  open   ssl/http-proxy
+|_http-title: Site doesn't have a title.
+| http-headers: 
+|   Content-Length: 0
+|   
+|_  (Request type: GET)
+| fingerprint-strings: 
+|   OfficeScan, apple-iphoto, docker: 
+|     HTTP/1.1 404 Not Found
+|_    Content-Length: 0
+| ssl-cert: Subject: commonName=localhost
+| Issuer: commonName=localhost
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2024-08-13T03:46:01
+| Not valid after:  2034-08-11T03:46:01
+| MD5:   e5e4 b06d 33d2 8135 553a 61b4 19a9 6ec8
+|_SHA-1: 2772 b124 a879 9709 6af4 356c 7ab6 e954 e7f1 306b
+8081/tcp  closed blackice-icecap
+8443/tcp  closed https-alt
+8554/tcp  closed rtsp-alt
+8888/tcp  closed sun-answerbook
+9000/tcp  closed cslistener
+34567/tcp closed dhanalakshmi
+37777/tcp closed unknown
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port8080-TCP:V=7.92%T=SSL%I=9%D=12/4%Time=6B129F1A%P=x86_64-redhat-linu
+SF:x-gnu%r(OfficeScan,2D,"HTTP/1\.1\x20404\x20Not\x20Found\r\nContent-Leng
+SF:th:\x200\r\n\r\n")%r(apple-iphoto,2D,"HTTP/1\.1\x20404\x20Not\x20Found\
+SF:r\nContent-Length:\x200\r\n\r\n")%r(docker,2D,"HTTP/1\.1\x20404\x20Not\
+SF:x20Found\r\nContent-Length:\x200\r\n\r\n");
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for 172.16.0.14
+Host is up (0.020s latency).
+
+PORT      STATE  SERVICE         VERSION
+21/tcp    closed ftp
+22/tcp    open   ssh             Dropbear sshd 2024.86 (protocol 2.0)
+23/tcp    closed telnet
+80/tcp    closed http
+81/tcp    closed hosts2-ns
+82/tcp    closed xfer
+88/tcp    closed kerberos-sec
+443/tcp   closed https
+554/tcp   closed rtsp
+5000/tcp  closed upnp
+5001/tcp  closed commplex-link
+8000/tcp  closed http-alt
+8001/tcp  closed vcom-tunnel
+8080/tcp  open   ssl/http-proxy
+| ssl-cert: Subject: commonName=localhost
+| Issuer: commonName=localhost
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2024-08-13T03:46:01
+| Not valid after:  2034-08-11T03:46:01
+| MD5:   fbb1 4d26 b853 1af9 1956 a10c 399a 2874
+|_SHA-1: d1bc f361 0b9f 5723 845e 1fa0 c280 61fe 0885 e160
+| http-headers: 
+|   Content-Length: 0
+|   
+|_  (Request type: GET)
+|_http-title: Site doesn't have a title.
+| fingerprint-strings: 
+|   OfficeScan, apple-iphoto, docker: 
+|     HTTP/1.1 404 Not Found
+|_    Content-Length: 0
+8081/tcp  closed blackice-icecap
+8443/tcp  closed https-alt
+8554/tcp  closed rtsp-alt
+8888/tcp  closed sun-answerbook
+9000/tcp  closed cslistener
+34567/tcp closed dhanalakshmi
+37777/tcp closed unknown
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port8080-TCP:V=7.92%T=SSL%I=9%D=12/4%Time=6B129F19%P=x86_64-redhat-linu
+SF:x-gnu%r(OfficeScan,2D,"HTTP/1\.1\x20404\x20Not\x20Found\r\nContent-Leng
+SF:th:\x200\r\n\r\n")%r(apple-iphoto,2D,"HTTP/1\.1\x20404\x20Not\x20Found\
+SF:r\nContent-Length:\x200\r\n\r\n")%r(docker,2D,"HTTP/1\.1\x20404\x20Not\
+SF:x20Found\r\nContent-Length:\x200\r\n\r\n");
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for 172.16.0.15
+Host is up (0.019s latency).
+
+PORT      STATE  SERVICE         VERSION
+21/tcp    closed ftp
+22/tcp    open   ssh             Dropbear sshd 2024.86 (protocol 2.0)
+23/tcp    closed telnet
+80/tcp    closed http
+81/tcp    closed hosts2-ns
+82/tcp    closed xfer
+88/tcp    closed kerberos-sec
+443/tcp   closed https
+554/tcp   closed rtsp
+5000/tcp  closed upnp
+5001/tcp  closed commplex-link
+8000/tcp  closed http-alt
+8001/tcp  closed vcom-tunnel
+8080/tcp  open   ssl/http-proxy
+|_http-title: Site doesn't have a title.
+| fingerprint-strings: 
+|   OfficeScan, apple-iphoto, docker: 
+|     HTTP/1.1 404 Not Found
+|_    Content-Length: 0
+| http-headers: 
+|   Content-Length: 0
+|   
+|_  (Request type: GET)
+| ssl-cert: Subject: commonName=localhost
+| Issuer: commonName=localhost
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2024-10-11T12:28:06
+| Not valid after:  2034-10-09T12:28:06
+| MD5:   9947 fada 41e3 5e2a 55bb 6c37 1922 5d8f
+|_SHA-1: 2275 95a1 cd76 1076 e90f cce2 e45e dd2d 5c63 8f9b
+8081/tcp  closed blackice-icecap
+8443/tcp  closed https-alt
+8554/tcp  closed rtsp-alt
+8888/tcp  closed sun-answerbook
+9000/tcp  closed cslistener
+34567/tcp closed dhanalakshmi
+37777/tcp closed unknown
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port8080-TCP:V=7.92%T=SSL%I=9%D=12/4%Time=6B129F19%P=x86_64-redhat-linu
+SF:x-gnu%r(OfficeScan,2D,"HTTP/1\.1\x20404\x20Not\x20Found\r\nContent-Leng
+SF:th:\x200\r\n\r\n")%r(apple-iphoto,2D,"HTTP/1\.1\x20404\x20Not\x20Found\
+SF:r\nContent-Length:\x200\r\n\r\n")%r(docker,2D,"HTTP/1\.1\x20404\x20Not\
+SF:x20Found\r\nContent-Length:\x200\r\n\r\n");
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for 172.16.0.18
+Host is up (0.016s latency).
+
+PORT      STATE  SERVICE         VERSION
+21/tcp    closed ftp
+22/tcp    open   ssh             Dropbear sshd 2024.86 (protocol 2.0)
+23/tcp    closed telnet
+80/tcp    closed http
+81/tcp    closed hosts2-ns
+82/tcp    closed xfer
+88/tcp    closed kerberos-sec
+443/tcp   closed https
+554/tcp   closed rtsp
+5000/tcp  closed upnp
+5001/tcp  closed commplex-link
+8000/tcp  closed http-alt
+8001/tcp  closed vcom-tunnel
+8080/tcp  open   ssl/http-proxy
+| ssl-cert: Subject: commonName=localhost
+| Issuer: commonName=localhost
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2024-11-05T16:16:27
+| Not valid after:  2034-11-03T16:16:27
+| MD5:   7d41 b2a6 1efd 53aa 61f1 6252 ed8e a37d
+|_SHA-1: a350 3d23 f8e4 ac9f 4414 6ce6 7087 ce27 9dbf beab
+|_http-title: Site doesn't have a title.
+| http-headers: 
+|   Content-Length: 0
+|   
+|_  (Request type: GET)
+| fingerprint-strings: 
+|   OfficeScan, apple-iphoto, docker: 
+|     HTTP/1.1 404 Not Found
+|_    Content-Length: 0
+8081/tcp  closed blackice-icecap
+8443/tcp  closed https-alt
+8554/tcp  closed rtsp-alt
+8888/tcp  closed sun-answerbook
+9000/tcp  closed cslistener
+34567/tcp closed dhanalakshmi
+37777/tcp closed unknown
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port8080-TCP:V=7.92%T=SSL%I=9%D=12/4%Time=6B129F1A%P=x86_64-redhat-linu
+SF:x-gnu%r(OfficeScan,2D,"HTTP/1\.1\x20404\x20Not\x20Found\r\nContent-Leng
+SF:th:\x200\r\n\r\n")%r(apple-iphoto,2D,"HTTP/1\.1\x20404\x20Not\x20Found\
+SF:r\nContent-Length:\x200\r\n\r\n")%r(docker,2D,"HTTP/1\.1\x20404\x20Not\
+SF:x20Found\r\nContent-Length:\x200\r\n\r\n");
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for 172.16.0.19
+Host is up (0.021s latency).
+
+PORT      STATE  SERVICE         VERSION
+21/tcp    closed ftp
+22/tcp    open   ssh             Dropbear sshd 2025.89 (protocol 2.0)
+23/tcp    closed telnet
+80/tcp    closed http
+81/tcp    closed hosts2-ns
+82/tcp    closed xfer
+88/tcp    closed kerberos-sec
+443/tcp   closed https
+554/tcp   closed rtsp
+5000/tcp  closed upnp
+5001/tcp  closed commplex-link
+8000/tcp  closed http-alt
+8001/tcp  closed vcom-tunnel
+8080/tcp  open   ssl/http-proxy
+|_http-title: Site doesn't have a title.
+| http-headers: 
+|   Content-Length: 0
+|   
+|_  (Request type: GET)
+| fingerprint-strings: 
+|   OfficeScan, apple-iphoto, docker: 
+|     HTTP/1.1 404 Not Found
+|_    Content-Length: 0
+| ssl-cert: Subject: commonName=localhost
+| Issuer: commonName=localhost
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2024-01-30T16:40:03
+| Not valid after:  2034-01-27T16:40:03
+| MD5:   e71d 45e9 31cc 9d9b a53d 5905 0a7b c914
+|_SHA-1: fafd 4b9f 35dd 608f 3ce4 237d a2d1 5c6f b720 26e8
+8081/tcp  closed blackice-icecap
+8443/tcp  closed https-alt
+8554/tcp  closed rtsp-alt
+8888/tcp  closed sun-answerbook
+9000/tcp  closed cslistener
+34567/tcp closed dhanalakshmi
+37777/tcp closed unknown
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port8080-TCP:V=7.92%T=SSL%I=9%D=12/4%Time=6B129F18%P=x86_64-redhat-linu
+SF:x-gnu%r(OfficeScan,2D,"HTTP/1\.1\x20404\x20Not\x20Found\r\nContent-Leng
+SF:th:\x200\r\n\r\n")%r(apple-iphoto,2D,"HTTP/1\.1\x20404\x20Not\x20Found\
+SF:r\nContent-Length:\x200\r\n\r\n")%r(docker,2D,"HTTP/1\.1\x20404\x20Not\
+SF:x20Found\r\nContent-Length:\x200\r\n\r\n");
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for 172.16.0.22
+Host is up (0.017s latency).
+
+PORT      STATE  SERVICE         VERSION
+21/tcp    closed ftp
+22/tcp    open   ssh             Dropbear sshd 2025.89 (protocol 2.0)
+23/tcp    closed telnet
+80/tcp    closed http
+81/tcp    closed hosts2-ns
+82/tcp    closed xfer
+88/tcp    closed kerberos-sec
+443/tcp   closed https
+554/tcp   closed rtsp
+5000/tcp  closed upnp
+5001/tcp  closed commplex-link
+8000/tcp  closed http-alt
+8001/tcp  closed vcom-tunnel
+8080/tcp  open   ssl/http-proxy
+| ssl-cert: Subject: commonName=localhost
+| Issuer: commonName=localhost
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2025-04-18T04:28:39
+| Not valid after:  2035-04-16T04:28:39
+| MD5:   81d1 f55e eb03 2e88 2634 193c ec7a d288
+|_SHA-1: 6963 a67e 6364 d9b9 f3fb 5895 315e ae0b d317 4ffa
+| http-headers: 
+|   Content-Length: 0
+|   
+|_  (Request type: GET)
+|_http-title: Site doesn't have a title.
+| fingerprint-strings: 
+|   OfficeScan, apple-iphoto, docker: 
+|     HTTP/1.1 404 Not Found
+|_    Content-Length: 0
+8081/tcp  closed blackice-icecap
+8443/tcp  closed https-alt
+8554/tcp  closed rtsp-alt
+8888/tcp  closed sun-answerbook
+9000/tcp  closed cslistener
+34567/tcp closed dhanalakshmi
+37777/tcp closed unknown
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port8080-TCP:V=7.92%T=SSL%I=9%D=12/4%Time=6B129F18%P=x86_64-redhat-linu
+SF:x-gnu%r(OfficeScan,2D,"HTTP/1\.1\x20404\x20Not\x20Found\r\nContent-Leng
+SF:th:\x200\r\n\r\n")%r(apple-iphoto,2D,"HTTP/1\.1\x20404\x20Not\x20Found\
+SF:r\nContent-Length:\x200\r\n\r\n")%r(docker,2D,"HTTP/1\.1\x20404\x20Not\
+SF:x20Found\r\nContent-Length:\x200\r\n\r\n");
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for 172.16.0.51
+Host is up (0.027s latency).
+
+PORT      STATE  SERVICE         VERSION
+21/tcp    closed ftp
+22/tcp    closed ssh
+23/tcp    closed telnet
+80/tcp    closed http
+81/tcp    closed hosts2-ns
+82/tcp    closed xfer
+88/tcp    closed kerberos-sec
+443/tcp   closed https
+554/tcp   closed rtsp
+5000/tcp  closed upnp
+5001/tcp  closed commplex-link
+8000/tcp  open   http-alt?
+8001/tcp  closed vcom-tunnel
+8080/tcp  closed http-proxy
+8081/tcp  closed blackice-icecap
+8443/tcp  closed https-alt
+8554/tcp  closed rtsp-alt
+8888/tcp  closed sun-answerbook
+9000/tcp  closed cslistener
+34567/tcp closed dhanalakshmi
+37777/tcp closed unknown
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port8000-TCP:V=7.92%I=9%D=12/4%Time=6B129E6C%P=x86_64-redhat-linux-gnu%
+SF:r(GenericLines,2,"\r\n");
+
+Nmap scan report for 172.16.0.55
+Host is up (0.024s latency).
+
+PORT      STATE  SERVICE         VERSION
+21/tcp    closed ftp
+22/tcp    closed ssh
+23/tcp    closed telnet
+80/tcp    open   http
+|_http-title: Site doesn't have a title (text/html).
+| http-headers: 
+|   Vary: Accept-Encoding
+|   X-Frame-Options: SAMEORIGIN
+|   Content-Type: text/html
+|   X-Content-Type-Options: nosniff
+|   Date: Fri, 04 Dec 2026 16:26:43 GMT
+|   ETag: 1778768532
+|   Content-Length: 334
+|   X-XSS-Protection: 1; mode=block
+|   Last-Modified: Tue, 14 May 2024 12:30:13 GMT
+|   Connection: close
+|   Accept-Ranges: bytes
+|   
+|_  (Request type: HEAD)
+| fingerprint-strings: 
+|   FourOhFourRequest: 
+|     HTTP/1.0 404 Not Found
+|     Vary: Accept-Encoding
+|     X-Frame-Options: SAMEORIGIN
+|     Content-Type: text/html
+|     X-Content-Type-Options: nosniff
+|     Date: Fri, 04 Dec 2026 16:13:19 GMT
+|     Cache-Control: no-cache
+|     Content-Length: 223
+|     X-XSS-Protection: 1; mode=block
+|     Connection: close
+|     Accept-Ranges: bytes
+|     <!DOCTYPE html>
+|     <head>
+|     <title>Not Found</title>
+|     <link rel="shortcut icon" href="data:image/x-icon;," type="image/x-icon">
+|     </head>
+|     <body>
+|     <h2>Access Error: 404 -- Not Found</h2>
+|     <pre></pre>
+|     </body>
+|     </html>
+|   GetRequest: 
+|     HTTP/1.0 200 OK
+|     Vary: Accept-Encoding
+|     X-Frame-Options: SAMEORIGIN
+|     Content-Type: text/html
+|     X-Content-Type-Options: nosniff
+|     Date: Fri, 04 Dec 2026 16:13:13 GMT
+|     ETag: 1778768532
+|     Content-Length: 334
+|     X-XSS-Protection: 1; mode=block
+|     Last-Modified: Tue, 14 May 2024 12:30:13 GMT
+|     Connection: close
+|     Accept-Ranges: bytes
+|     <!doctype html><html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><meta http-equiv="pragma" content="no-cache"><meta http-equiv="cache-control" content="no-cache, must-revalidate"><meta http-equiv="expires" content="0"></head><body></body><script>document.location.href = "/doc/index.html";</script></html>
+|   HTTPOptions: 
+|     HTTP/1.0 405 Method Not Allowed
+|     Vary: Accept-Encoding
+|     X-Frame-Options: SAMEORIGIN
+|     Content-Type: text/html
+|     X-Content-Type-Options: nosniff
+|     Date: Fri, 04 Dec 2026 16:13:14 GMT
+|     Cache-Control: no-cache
+|     Content-Length: 241
+|     X-XSS-Protection: 1; mode=block
+|     Connection: close
+|     Accept-Ranges: bytes
+|     <!DOCTYPE html>
+|     <head>
+|     <title>Method Not Allowed</title>
+|     <link rel="shortcut icon" href="data:image/x-icon;," type="image/x-icon">
+|     </head>
+|     <body>
+|     <h2>Access Error: 405 -- Method Not Allowed</h2>
+|     <pre></pre>
+|     </body>
+|_    </html>
+81/tcp    closed hosts2-ns
+82/tcp    closed xfer
+88/tcp    closed kerberos-sec
+443/tcp   open   ssl/https
+| http-headers: 
+|   Vary: Accept-Encoding
+|   X-Frame-Options: SAMEORIGIN
+|   Content-Type: text/html
+|   X-Content-Type-Options: nosniff
+|   Date: Fri, 04 Dec 2026 16:26:31 GMT
+|   ETag: 1778768532
+|   Content-Length: 334
+|   X-XSS-Protection: 1; mode=block
+|   Last-Modified: Tue, 14 May 2024 12:30:13 GMT
+|   Connection: close
+|   Accept-Ranges: bytes
+|   
+|_  (Request type: HEAD)
+| ssl-cert: Subject: commonName=1470e649c6693198ea72d35acdffcc08052bdde5b18b5bbc8b6f1b45/countryName=CN
+| Issuer: commonName=1470e649c6693198ea72d35acdffcc08052bdde5b18b5bbc8b6f1b45/countryName=CN
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2024-12-19T04:33:09
+| Not valid after:  2034-12-17T04:33:09
+| MD5:   2e48 4769 31e2 dc59 486d 593c 1f7e 8155
+|_SHA-1: 6f08 7347 6b11 0ca9 06d4 57c6 0853 313a 37e2 3625
+|_http-title: Site doesn't have a title (text/html).
+| fingerprint-strings: 
+|   FourOhFourRequest: 
+|     HTTP/1.0 404 Not Found
+|     Vary: Accept-Encoding
+|     X-Frame-Options: SAMEORIGIN
+|     Content-Type: text/html
+|     X-Content-Type-Options: nosniff
+|     Date: Fri, 04 Dec 2026 16:13:21 GMT
+|     Cache-Control: no-cache
+|     Content-Length: 223
+|     X-XSS-Protection: 1; mode=block
+|     Connection: close
+|     Accept-Ranges: bytes
+|     <!DOCTYPE html>
+|     <head>
+|     <title>Not Found</title>
+|     <link rel="shortcut icon" href="data:image/x-icon;," type="image/x-icon">
+|     </head>
+|     <body>
+|     <h2>Access Error: 404 -- Not Found</h2>
+|     <pre></pre>
+|     </body>
+|     </html>
+|   GetRequest: 
+|     HTTP/1.0 200 OK
+|     Vary: Accept-Encoding
+|     X-Frame-Options: SAMEORIGIN
+|     Content-Type: text/html
+|     X-Content-Type-Options: nosniff
+|     Date: Fri, 04 Dec 2026 16:13:20 GMT
+|     ETag: 1778768532
+|     Content-Length: 334
+|     X-XSS-Protection: 1; mode=block
+|     Last-Modified: Tue, 14 May 2024 12:30:13 GMT
+|     Connection: close
+|     Accept-Ranges: bytes
+|     <!doctype html><html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><meta http-equiv="pragma" content="no-cache"><meta http-equiv="cache-control" content="no-cache, must-revalidate"><meta http-equiv="expires" content="0"></head><body></body><script>document.location.href = "/doc/index.html";</script></html>
+|   HTTPOptions: 
+|     HTTP/1.0 405 Method Not Allowed
+|     Vary: Accept-Encoding
+|     X-Frame-Options: SAMEORIGIN
+|     Content-Type: text/html
+|     X-Content-Type-Options: nosniff
+|     Date: Fri, 04 Dec 2026 16:13:21 GMT
+|     Cache-Control: no-cache
+|     Content-Length: 241
+|     X-XSS-Protection: 1; mode=block
+|     Connection: close
+|     Accept-Ranges: bytes
+|     <!DOCTYPE html>
+|     <head>
+|     <title>Method Not Allowed</title>
+|     <link rel="shortcut icon" href="data:image/x-icon;," type="image/x-icon">
+|     </head>
+|     <body>
+|     <h2>Access Error: 405 -- Method Not Allowed</h2>
+|     <pre></pre>
+|     </body>
+|_    </html>
+554/tcp   open   rtsp            Apple AirTunes rtspd
+|_rtsp-methods: ERROR: Script execution failed (use -d to debug)
+5000/tcp  closed upnp
+5001/tcp  closed commplex-link
+8000/tcp  open   ipcam           Hikvision IPCam control port
+8001/tcp  closed vcom-tunnel
+8080/tcp  closed http-proxy
+8081/tcp  closed blackice-icecap
+8443/tcp  open   ssl/ipcam       Hikvision IPCam control port
+| ssl-cert: Subject: commonName=1470e649c6693198ea72d35acdffcc08052bdde5b18b5bbc8b6f1b45/countryName=CN
+| Issuer: commonName=1470e649c6693198ea72d35acdffcc08052bdde5b18b5bbc8b6f1b45/countryName=CN
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2024-12-19T04:33:09
+| Not valid after:  2034-12-17T04:33:09
+| MD5:   2e48 4769 31e2 dc59 486d 593c 1f7e 8155
+|_SHA-1: 6f08 7347 6b11 0ca9 06d4 57c6 0853 313a 37e2 3625
+8554/tcp  closed rtsp-alt
+8888/tcp  closed sun-answerbook
+9000/tcp  closed cslistener
+34567/tcp closed dhanalakshmi
+37777/tcp closed unknown
+2 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port80-TCP:V=7.92%I=9%D=12/4%Time=6B129E67%P=x86_64-redhat-linux-gnu%r(
+SF:GetRequest,293,"HTTP/1\.0\x20200\x20OK\r\nVary:\x20Accept-Encoding\r\nX
+SF:-Frame-Options:\x20SAMEORIGIN\r\nContent-Type:\x20text/html\r\nX-Conten
+SF:t-Type-Options:\x20nosniff\r\nDate:\x20Fri,\x2004\x20Dec\x202026\x2016:
+SF:13:13\x20GMT\r\nETag:\x201778768532\r\nContent-Length:\x20334\r\nX-XSS-
+SF:Protection:\x201;\x20mode=block\r\nLast-Modified:\x20Tue,\x2014\x20May\
+SF:x202024\x2012:30:13\x20GMT\r\nConnection:\x20close\r\nAccept-Ranges:\x2
+SF:0bytes\r\n\r\n<!doctype\x20html><html><head><meta\x20http-equiv=\"Conte
+SF:nt-Type\"\x20content=\"text/html;\x20charset=utf-8\"><meta\x20http-equi
+SF:v=\"pragma\"\x20content=\"no-cache\"><meta\x20http-equiv=\"cache-contro
+SF:l\"\x20content=\"no-cache,\x20must-revalidate\"><meta\x20http-equiv=\"e
+SF:xpires\"\x20content=\"0\"></head><body></body><script>document\.locatio
+SF:n\.href\x20=\x20\"/doc/index\.html\";</script></html>")%r(HTTPOptions,2
+SF:1F,"HTTP/1\.0\x20405\x20Method\x20Not\x20Allowed\r\nVary:\x20Accept-Enc
+SF:oding\r\nX-Frame-Options:\x20SAMEORIGIN\r\nContent-Type:\x20text/html\r
+SF:\nX-Content-Type-Options:\x20nosniff\r\nDate:\x20Fri,\x2004\x20Dec\x202
+SF:026\x2016:13:14\x20GMT\r\nCache-Control:\x20no-cache\r\nContent-Length:
+SF:\x20241\r\nX-XSS-Protection:\x201;\x20mode=block\r\nConnection:\x20clos
+SF:e\r\nAccept-Ranges:\x20bytes\r\n\r\n<!DOCTYPE\x20html>\r\n<head>\r\n\x2
+SF:0\x20\x20\x20<title>Method\x20Not\x20Allowed</title>\r\n\x20\x20\x20\x2
+SF:0<link\x20rel=\"shortcut\x20icon\"\x20href=\"data:image/x-icon;,\"\x20t
+SF:ype=\"image/x-icon\">\r\n</head>\r\n<body>\r\n<h2>Access\x20Error:\x204
+SF:05\x20--\x20Method\x20Not\x20Allowed</h2>\r\n<pre></pre>\r\n</body>\r\n
+SF:</html>\r\n")%r(FourOhFourRequest,204,"HTTP/1\.0\x20404\x20Not\x20Found
+SF:\r\nVary:\x20Accept-Encoding\r\nX-Frame-Options:\x20SAMEORIGIN\r\nConte
+SF:nt-Type:\x20text/html\r\nX-Content-Type-Options:\x20nosniff\r\nDate:\x2
+SF:0Fri,\x2004\x20Dec\x202026\x2016:13:19\x20GMT\r\nCache-Control:\x20no-c
+SF:ache\r\nContent-Length:\x20223\r\nX-XSS-Protection:\x201;\x20mode=block
+SF:\r\nConnection:\x20close\r\nAccept-Ranges:\x20bytes\r\n\r\n<!DOCTYPE\x2
+SF:0html>\r\n<head>\r\n\x20\x20\x20\x20<title>Not\x20Found</title>\r\n\x20
+SF:\x20\x20\x20<link\x20rel=\"shortcut\x20icon\"\x20href=\"data:image/x-ic
+SF:on;,\"\x20type=\"image/x-icon\">\r\n</head>\r\n<body>\r\n<h2>Access\x20
+SF:Error:\x20404\x20--\x20Not\x20Found</h2>\r\n<pre></pre>\r\n</body>\r\n<
+SF:/html>\r\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port443-TCP:V=7.92%T=SSL%I=9%D=12/4%Time=6B129E6D%P=x86_64-redhat-linux
+SF:-gnu%r(GetRequest,293,"HTTP/1\.0\x20200\x20OK\r\nVary:\x20Accept-Encodi
+SF:ng\r\nX-Frame-Options:\x20SAMEORIGIN\r\nContent-Type:\x20text/html\r\nX
+SF:-Content-Type-Options:\x20nosniff\r\nDate:\x20Fri,\x2004\x20Dec\x202026
+SF:\x2016:13:20\x20GMT\r\nETag:\x201778768532\r\nContent-Length:\x20334\r\
+SF:nX-XSS-Protection:\x201;\x20mode=block\r\nLast-Modified:\x20Tue,\x2014\
+SF:x20May\x202024\x2012:30:13\x20GMT\r\nConnection:\x20close\r\nAccept-Ran
+SF:ges:\x20bytes\r\n\r\n<!doctype\x20html><html><head><meta\x20http-equiv=
+SF:\"Content-Type\"\x20content=\"text/html;\x20charset=utf-8\"><meta\x20ht
+SF:tp-equiv=\"pragma\"\x20content=\"no-cache\"><meta\x20http-equiv=\"cache
+SF:-control\"\x20content=\"no-cache,\x20must-revalidate\"><meta\x20http-eq
+SF:uiv=\"expires\"\x20content=\"0\"></head><body></body><script>document\.
+SF:location\.href\x20=\x20\"/doc/index\.html\";</script></html>")%r(HTTPOp
+SF:tions,21F,"HTTP/1\.0\x20405\x20Method\x20Not\x20Allowed\r\nVary:\x20Acc
+SF:ept-Encoding\r\nX-Frame-Options:\x20SAMEORIGIN\r\nContent-Type:\x20text
+SF:/html\r\nX-Content-Type-Options:\x20nosniff\r\nDate:\x20Fri,\x2004\x20D
+SF:ec\x202026\x2016:13:21\x20GMT\r\nCache-Control:\x20no-cache\r\nContent-
+SF:Length:\x20241\r\nX-XSS-Protection:\x201;\x20mode=block\r\nConnection:\
+SF:x20close\r\nAccept-Ranges:\x20bytes\r\n\r\n<!DOCTYPE\x20html>\r\n<head>
+SF:\r\n\x20\x20\x20\x20<title>Method\x20Not\x20Allowed</title>\r\n\x20\x20
+SF:\x20\x20<link\x20rel=\"shortcut\x20icon\"\x20href=\"data:image/x-icon;,
+SF:\"\x20type=\"image/x-icon\">\r\n</head>\r\n<body>\r\n<h2>Access\x20Erro
+SF:r:\x20405\x20--\x20Method\x20Not\x20Allowed</h2>\r\n<pre></pre>\r\n</bo
+SF:dy>\r\n</html>\r\n")%r(FourOhFourRequest,204,"HTTP/1\.0\x20404\x20Not\x
+SF:20Found\r\nVary:\x20Accept-Encoding\r\nX-Frame-Options:\x20SAMEORIGIN\r
+SF:\nContent-Type:\x20text/html\r\nX-Content-Type-Options:\x20nosniff\r\nD
+SF:ate:\x20Fri,\x2004\x20Dec\x202026\x2016:13:21\x20GMT\r\nCache-Control:\
+SF:x20no-cache\r\nContent-Length:\x20223\r\nX-XSS-Protection:\x201;\x20mod
+SF:e=block\r\nConnection:\x20close\r\nAccept-Ranges:\x20bytes\r\n\r\n<!DOC
+SF:TYPE\x20html>\r\n<head>\r\n\x20\x20\x20\x20<title>Not\x20Found</title>\
+SF:r\n\x20\x20\x20\x20<link\x20rel=\"shortcut\x20icon\"\x20href=\"data:ima
+SF:ge/x-icon;,\"\x20type=\"image/x-icon\">\r\n</head>\r\n<body>\r\n<h2>Acc
+SF:ess\x20Error:\x20404\x20--\x20Not\x20Found</h2>\r\n<pre></pre>\r\n</bod
+SF:y>\r\n</html>\r\n");
+Service Info: OS: Mac OS X; CPE: cpe:/o:apple:mac_os_x
+
+Nmap scan report for 172.16.1.91
+Host is up (0.016s latency).
+
+PORT      STATE    SERVICE         VERSION
+21/tcp    filtered ftp
+22/tcp    filtered ssh
+23/tcp    filtered telnet
+80/tcp    open     http
+|_http-trane-info: Problem with XML parsing of /evox/about
+|_http-title: Ruijie Easy-Smart Switch
+| http-headers: 
+|   Connection: close
+|   X-Frame-Options: SAMEORIGIN
+|   X-Content-Type-Options: nosniff
+|   Content-Type: text/html
+|   
+|_  (Request type: GET)
+| fingerprint-strings: 
+|   FourOhFourRequest, GetRequest: 
+|     HTTP/1.0 200 OK
+|     Connection: close
+|     X-Frame-Options: SAMEORIGIN
+|     X-Content-Type-Options: nosniff
+|     Content-Type: text/html
+|     <!DOCTYPE html><html><head><meta charset="UTF-8"><link rel="shortcut icon" href="favicon.png"><title>Ruijie Easy-Smart Switch</title><link type="text/css" rel="stylesheet" href="sw-login.css"></head><body><div class="lg-lang"> <select id="lang" class="lang" onchange="onLangChange(this)"><option value="1" >
+|_    </option><option value="2" >English</option></select></div><div class="lg-middle"> <div><div class="lg-top tc"> <div class="header-logo"><img src="login_logo.png" class="auto-size"></div> <div class="lg-font lg-subhead"><div class="switch-logo"><img src="device.png" class="auto-size"></div><p>RG-ES206GS-P</p></div> <div class="lg-font lg-subhead lg-title"><b>Switch</b></div></div> <div class="lg-form">
+81/tcp    filtered hosts2-ns
+82/tcp    filtered xfer
+88/tcp    filtered kerberos-sec
+443/tcp   filtered https
+554/tcp   filtered rtsp
+5000/tcp  filtered upnp
+5001/tcp  filtered commplex-link
+8000/tcp  filtered http-alt
+8001/tcp  filtered vcom-tunnel
+8080/tcp  filtered http-proxy
+8081/tcp  filtered blackice-icecap
+8443/tcp  filtered https-alt
+8554/tcp  filtered rtsp-alt
+8888/tcp  filtered sun-answerbook
+9000/tcp  filtered cslistener
+34567/tcp filtered dhanalakshmi
+37777/tcp filtered unknown
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port80-TCP:V=7.92%I=9%D=12/4%Time=6B129E67%P=x86_64-redhat-linux-gnu%r(
+SF:GetRequest,111C,"HTTP/1\.0\x20200\x20OK\r\nConnection:\x20close\r\nX-Fr
+SF:ame-Options:\x20SAMEORIGIN\r\nX-Content-Type-Options:\x20nosniff\r\nCon
+SF:tent-Type:\x20text/html\r\n\r\n<!DOCTYPE\x20html><html><head><meta\x20c
+SF:harset=\"UTF-8\"><link\x20rel=\"shortcut\x20icon\"\x20href=\"favicon\.p
+SF:ng\"><title>Ruijie\x20Easy-Smart\x20Switch</title><link\x20type=\"text/
+SF:css\"\x20rel=\"stylesheet\"\x20href=\"sw-login\.css\"></head><body><div
+SF:\x20class=\"lg-lang\">\x20\x20\x20\x20<select\x20id=\"lang\"\x20class=\
+SF:"lang\"\x20onchange=\"onLangChange\(this\)\"><option\x20value=\"1\"\x20
+SF:>\xe7\xae\x80\xe4\xbd\x93\xe4\xb8\xad\xe6\x96\x87</option><option\x20va
+SF:lue=\"2\"\x20>English</option></select></div><div\x20class=\"lg-middle\
+SF:">\x20\x20\x20\x20<div><div\x20class=\"lg-top\x20tc\">\x20\x20\x20\x20\
+SF:x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\"header-logo\"><img\x20sr
+SF:c=\"login_logo\.png\"\x20class=\"auto-size\"></div>\x20\x20\x20\x20\x20
+SF:\x20\x20\x20\x20\x20\x20\x20<div\x20class=\"lg-font\x20lg-subhead\"><di
+SF:v\x20class=\"switch-logo\"><img\x20src=\"device\.png\"\x20class=\"auto-
+SF:size\"></div><p>RG-ES206GS-P</p></div>\x20\x20\x20\x20\x20\x20\x20\x20\
+SF:x20\x20\x20\x20<div\x20class=\"lg-font\x20lg-subhead\x20lg-title\"><b>S
+SF:witch</b></div></div>\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\"lg
+SF:-form\">\x20\x20\x20\x20\x20")%r(FourOhFourRequest,16D0,"HTTP/1\.0\x202
+SF:00\x20OK\r\nConnection:\x20close\r\nX-Frame-Options:\x20SAMEORIGIN\r\nX
+SF:-Content-Type-Options:\x20nosniff\r\nContent-Type:\x20text/html\r\n\r\n
+SF:<!DOCTYPE\x20html><html><head><meta\x20charset=\"UTF-8\"><link\x20rel=\
+SF:"shortcut\x20icon\"\x20href=\"favicon\.png\"><title>Ruijie\x20Easy-Smar
+SF:t\x20Switch</title><link\x20type=\"text/css\"\x20rel=\"stylesheet\"\x20
+SF:href=\"sw-login\.css\"></head><body><div\x20class=\"lg-lang\">\x20\x20\
+SF:x20\x20<select\x20id=\"lang\"\x20class=\"lang\"\x20onchange=\"onLangCha
+SF:nge\(this\)\"><option\x20value=\"1\"\x20>\xe7\xae\x80\xe4\xbd\x93\xe4\x
+SF:b8\xad\xe6\x96\x87</option><option\x20value=\"2\"\x20>English</option><
+SF:/select></div><div\x20class=\"lg-middle\">\x20\x20\x20\x20<div><div\x20
+SF:class=\"lg-top\x20tc\">\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20
+SF:<div\x20class=\"header-logo\"><img\x20src=\"login_logo\.png\"\x20class=
+SF:\"auto-size\"></div>\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<di
+SF:v\x20class=\"lg-font\x20lg-subhead\"><div\x20class=\"switch-logo\"><img
+SF:\x20src=\"device\.png\"\x20class=\"auto-size\"></div><p>RG-ES206GS-P</p
+SF:></div>\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\"
+SF:lg-font\x20lg-subhead\x20lg-title\"><b>Switch</b></div></div>\x20\x20\x
+SF:20\x20\x20\x20\x20\x20<div\x20class=\"lg-form\">\x20\x20\x20\x20\x20");
+
+Nmap scan report for 172.16.1.110
+Host is up.
+
+PORT      STATE    SERVICE         VERSION
+21/tcp    filtered ftp
+22/tcp    filtered ssh
+23/tcp    filtered telnet
+80/tcp    filtered http
+81/tcp    filtered hosts2-ns
+82/tcp    filtered xfer
+88/tcp    filtered kerberos-sec
+443/tcp   filtered https
+554/tcp   filtered rtsp
+5000/tcp  filtered upnp
+5001/tcp  filtered commplex-link
+8000/tcp  filtered http-alt
+8001/tcp  filtered vcom-tunnel
+8080/tcp  filtered http-proxy
+8081/tcp  filtered blackice-icecap
+8443/tcp  filtered https-alt
+8554/tcp  filtered rtsp-alt
+8888/tcp  filtered sun-answerbook
+9000/tcp  filtered cslistener
+34567/tcp filtered dhanalakshmi
+37777/tcp filtered unknown
+
+Nmap scan report for 172.16.2.0
+Host is up (0.019s latency).
+
+PORT      STATE  SERVICE         VERSION
+21/tcp    closed ftp
+22/tcp    closed ssh
+23/tcp    closed telnet
+80/tcp    open   http
+|_http-title: WEB
+| fingerprint-strings: 
+|   GetRequest: 
+|     HTTP/1.1 200 OK
+|     CONNECTION: keep-alive
+|     Date: Fri, 04 Dec 2026 12:05:58 GMT
+|     Last-Modified: Thu, 23 Jan 2025 10:34:23 GMT
+|     Etag: "1737628463:25bc"
+|     CONTENT-LENGTH: 9660
+|     CACHE-CONTROL: max-age=0
+|     P3P: CP=CAO PSA OUR
+|     X-Frame-Options: SAMEORIGIN
+|     Strict-Transport-Security: max-age=604800; includeSubDomains
+|     X-XSS-Protection: 1;mode=block
+|     Content-Security-Policy: script-src 'self' 'unsafe-inline' 'unsafe-eval'
+|     X-Content-Type-Options: nosniff
+|     CONTENT-TYPE: text/html
+|     <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no"><meta name="theme-color" content="#000000"><meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta name="format-detection" content="telephone=no"><title>WEB</title></head><body><script>function _clearTheme_(){for(key in localStorage)/color.(.*)less/gi.test(key)&&localStorage.re
+|   HTTPOptions: 
+|     HTTP/1.1 200 OK
+|     CONNECTION: keep-alive
+|     Date: Fri, 04 Dec 2026 12:06:01 GMT
+|     Last-Modified: Thu, 23 Jan 2025 10:34:23 GMT
+|     Etag: "1737628463:25bc"
+|     CONTENT-LENGTH: 9660
+|     CACHE-CONTROL: max-age=0
+|     P3P: CP=CAO PSA OUR
+|     X-Frame-Options: SAMEORIGIN
+|     Strict-Transport-Security: max-age=604800; includeSubDomains
+|     X-XSS-Protection: 1;mode=block
+|     Content-Security-Policy: script-src 'self' 'unsafe-inline' 'unsafe-eval'
+|     X-Content-Type-Options: nosniff
+|     CONTENT-TYPE: text/html
+|_    <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no"><meta name="theme-color" content="#000000"><meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta name="format-detection" content="telephone=no"><title>WEB</title></head><body><script>function _clearTheme_(){for(key in localStorage)/color.(.*)less/gi.test(key)&&localStorage.re
+| http-headers: 
+|   CONNECTION: keep-alive
+|   Date: Fri, 04 Dec 2026 12:19:31 GMT
+|   Last-Modified: Thu, 23 Jan 2025 10:34:23 GMT
+|   Etag: "1737628463:25bc"
+|   CONTENT-LENGTH: 9660
+|   CACHE-CONTROL: max-age=0
+|   P3P: CP=CAO PSA OUR
+|   X-Frame-Options: SAMEORIGIN
+|   Strict-Transport-Security: max-age=604800; includeSubDomains
+|   X-XSS-Protection: 1;mode=block
+|   Content-Security-Policy: script-src 'self' 'unsafe-inline' 'unsafe-eval'
+|   X-Content-Type-Options: nosniff
+|   CONTENT-TYPE: text/html
+|   
+|_  (Request type: HEAD)
+81/tcp    closed hosts2-ns
+82/tcp    closed xfer
+88/tcp    closed kerberos-sec
+443/tcp   open   ssl/https
+| http-headers: 
+|   CONNECTION: keep-alive
+|   Date: Fri, 04 Dec 2026 12:19:17 GMT
+|   Last-Modified: Thu, 23 Jan 2025 10:34:23 GMT
+|   Etag: "1737628463:25bc"
+|   CONTENT-LENGTH: 9660
+|   CACHE-CONTROL: max-age=0
+|   P3P: CP=CAO PSA OUR
+|   X-Frame-Options: SAMEORIGIN
+|   Strict-Transport-Security: max-age=604800; includeSubDomains
+|   X-XSS-Protection: 1;mode=block
+|   Content-Security-Policy: script-src 'self' 'unsafe-inline' 'unsafe-eval'
+|   X-Content-Type-Options: nosniff
+|   CONTENT-TYPE: text/html
+|   
+|_  (Request type: GET)
+| ssl-cert: Subject: commonName=172.16.3.31/countryName=CN
+| Subject Alternative Name: DNS:172.16.3.31, IP Address:172.16.3.31, DNS:127.0.0.1, IP Address:127.0.0.1, DNS:[::1], IP Address:0:0:0:0:0:0:0:1
+| Issuer: commonName=Dahua\xC2\xA0Device\xC2\xA0XVR\xC2\xA0CA/organizationName=Zhejiang\xC2\xA0Dahua\xC2\xA0Technology\xC2\xA0Co.,Ltd./stateOrProvinceName=Zhejiang/countryName=CN
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2026-11-02T11:44:18
+| Not valid after:  2056-10-26T11:44:18
+| MD5:   5436 50b9 50bb 0cad afb4 f34f 5488 5678
+|_SHA-1: a694 8b64 6110 45a2 2fa2 c51b 1314 595c d800 ae09
+| fingerprint-strings: 
+|   FourOhFourRequest: 
+|     HTTP/1.1 404 Not Found
+|     CONNECTION: close
+|     CONTENT-LENGTH: 48
+|     Strict-Transport-Security: max-age=604800; includeSubDomains
+|     X-XSS-Protection: 1;mode=block
+|     Content-Security-Policy: script-src 'self' 'unsafe-inline' 'unsafe-eval'
+|     X-Content-Type-Options: nosniff
+|     CONTENT-TYPE: text/html
+|     <html><body><h1>404 Not Found</h1></body></html>
+|   HTTPOptions: 
+|     HTTP/1.1 200 OK
+|     CONNECTION: keep-alive
+|     Date: Fri, 04 Dec 2026 12:06:08 GMT
+|     Last-Modified: Thu, 23 Jan 2025 10:34:23 GMT
+|     Etag: "1737628463:25bc"
+|     CONTENT-LENGTH: 9660
+|     CACHE-CONTROL: max-age=0
+|     P3P: CP=CAO PSA OUR
+|     X-Frame-Options: SAMEORIGIN
+|     Strict-Transport-Security: max-age=604800; includeSubDomains
+|     X-XSS-Protection: 1;mode=block
+|     Content-Security-Policy: script-src 'self' 'unsafe-inline' 'unsafe-eval'
+|     X-Content-Type-Options: nosniff
+|     CONTENT-TYPE: text/html
+|     <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no"><meta name="theme-color" content="#000000"><meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta name="format-detection" content="telephone=no"><title>WEB</title></head><body><script>function _clearTheme_(){for(key in localStorage)/color.(.*)less/gi.test(key)&&localStorage.re
+|   OfficeScan: 
+|     HTTP/1.1 200 OK
+|     CONNECTION: keep-alive
+|     Date: Fri, 04 Dec 2026 12:09:31 GMT
+|     Last-Modified: Thu, 23 Jan 2025 10:34:23 GMT
+|     Etag: "1737628463:25bc"
+|     CONTENT-LENGTH: 9660
+|     CACHE-CONTROL: max-age=0
+|     P3P: CP=CAO PSA OUR
+|     X-Frame-Options: SAMEORIGIN
+|     Strict-Transport-Security: max-age=604800; includeSubDomains
+|     X-XSS-Protection: 1;mode=block
+|     Content-Security-Policy: script-src 'self' 'unsafe-inline' 'unsafe-eval'
+|     X-Content-Type-Options: nosniff
+|     CONTENT-TYPE: text/html
+|_    <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no"><meta name="theme-color" content="#000000"><meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta name="format-detection" content="telephone=no"><title>WEB</title></head><body><script>function _clearTheme_(){for(key in localStorage)/color.(.*)less/gi.test(key)&&localStorage.re
+|_http-title: WEB
+554/tcp   open   rtsp
+|_rtsp-methods: OPTIONS, DESCRIBE, ANNOUNCE, SETUP, PLAY, RECORD, PAUSE, TEARDOWN, SET_PARAMETER, GET_PARAMETER
+| fingerprint-strings: 
+|   HTTPOptions, RTSPRequest: 
+|     RTSP/1.0 200 OK
+|     CSeq: 0
+|     Server: Rtsp Server/3.0
+|     Public: OPTIONS, DESCRIBE, ANNOUNCE, SETUP, PLAY, RECORD, PAUSE, TEARDOWN, SET_PARAMETER, GET_PARAMETER
+|   SIPOptions: 
+|     RTSP/1.0 200 OK
+|     CSeq: 42
+|     Server: Rtsp Server/3.0
+|_    Public: OPTIONS, DESCRIBE, ANNOUNCE, SETUP, PLAY, RECORD, PAUSE, TEARDOWN, SET_PARAMETER, GET_PARAMETER
+5000/tcp  closed upnp
+5001/tcp  closed commplex-link
+8000/tcp  closed http-alt
+8001/tcp  closed vcom-tunnel
+8080/tcp  closed http-proxy
+8081/tcp  closed blackice-icecap
+8443/tcp  closed https-alt
+8554/tcp  closed rtsp-alt
+8888/tcp  closed sun-answerbook
+9000/tcp  closed cslistener
+34567/tcp closed dhanalakshmi
+37777/tcp open   unknown
+3 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port80-TCP:V=7.92%I=9%D=12/4%Time=6B129E6A%P=x86_64-redhat-linux-gnu%r(
+SF:GetRequest,2797,"HTTP/1\.1\x20200\x20OK\r\nCONNECTION:\x20keep-alive\r\
+SF:nDate:\x20Fri,\x2004\x20Dec\x202026\x2012:05:58\x20GMT\r\nLast-Modified
+SF::\x20Thu,\x2023\x20Jan\x202025\x2010:34:23\x20GMT\r\nEtag:\x20\"1737628
+SF:463:25bc\"\r\nCONTENT-LENGTH:\x209660\r\nCACHE-CONTROL:\x20max-age=0\r\
+SF:nP3P:\x20CP=CAO\x20PSA\x20OUR\r\nX-Frame-Options:\x20SAMEORIGIN\r\nStri
+SF:ct-Transport-Security:\x20max-age=604800;\x20includeSubDomains\r\nX-XSS
+SF:-Protection:\x201;mode=block\r\nContent-Security-Policy:\x20script-src\
+SF:x20'self'\x20'unsafe-inline'\x20'unsafe-eval'\r\nX-Content-Type-Options
+SF::\x20nosniff\r\nCONTENT-TYPE:\x20text/html\r\n\r\n<!doctype\x20html><ht
+SF:ml\x20lang=\"en\"><head><meta\x20charset=\"utf-8\"><meta\x20name=\"view
+SF:port\"\x20content=\"width=device-width,initial-scale=1,shrink-to-fit=no
+SF:\"><meta\x20name=\"theme-color\"\x20content=\"#000000\"><meta\x20http-e
+SF:quiv=\"X-UA-Compatible\"\x20content=\"IE=edge\"/><meta\x20name=\"format
+SF:-detection\"\x20content=\"telephone=no\"><title>WEB</title></head><body
+SF:><script>function\x20_clearTheme_\(\){for\(key\x20in\x20localStorage\)/
+SF:color\.\(\.\*\)less/gi\.test\(key\)&&localStorage\.re")%r(HTTPOptions,2
+SF:797,"HTTP/1\.1\x20200\x20OK\r\nCONNECTION:\x20keep-alive\r\nDate:\x20Fr
+SF:i,\x2004\x20Dec\x202026\x2012:06:01\x20GMT\r\nLast-Modified:\x20Thu,\x2
+SF:023\x20Jan\x202025\x2010:34:23\x20GMT\r\nEtag:\x20\"1737628463:25bc\"\r
+SF:\nCONTENT-LENGTH:\x209660\r\nCACHE-CONTROL:\x20max-age=0\r\nP3P:\x20CP=
+SF:CAO\x20PSA\x20OUR\r\nX-Frame-Options:\x20SAMEORIGIN\r\nStrict-Transport
+SF:-Security:\x20max-age=604800;\x20includeSubDomains\r\nX-XSS-Protection:
+SF:\x201;mode=block\r\nContent-Security-Policy:\x20script-src\x20'self'\x2
+SF:0'unsafe-inline'\x20'unsafe-eval'\r\nX-Content-Type-Options:\x20nosniff
+SF:\r\nCONTENT-TYPE:\x20text/html\r\n\r\n<!doctype\x20html><html\x20lang=\
+SF:"en\"><head><meta\x20charset=\"utf-8\"><meta\x20name=\"viewport\"\x20co
+SF:ntent=\"width=device-width,initial-scale=1,shrink-to-fit=no\"><meta\x20
+SF:name=\"theme-color\"\x20content=\"#000000\"><meta\x20http-equiv=\"X-UA-
+SF:Compatible\"\x20content=\"IE=edge\"/><meta\x20name=\"format-detection\"
+SF:\x20content=\"telephone=no\"><title>WEB</title></head><body><script>fun
+SF:ction\x20_clearTheme_\(\){for\(key\x20in\x20localStorage\)/color\.\(\.\
+SF:*\)less/gi\.test\(key\)&&localStorage\.re");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port443-TCP:V=7.92%T=SSL%I=9%D=12/4%Time=6B129E73%P=x86_64-redhat-linux
+SF:-gnu%r(HTTPOptions,2797,"HTTP/1\.1\x20200\x20OK\r\nCONNECTION:\x20keep-
+SF:alive\r\nDate:\x20Fri,\x2004\x20Dec\x202026\x2012:06:08\x20GMT\r\nLast-
+SF:Modified:\x20Thu,\x2023\x20Jan\x202025\x2010:34:23\x20GMT\r\nEtag:\x20\
+SF:"1737628463:25bc\"\r\nCONTENT-LENGTH:\x209660\r\nCACHE-CONTROL:\x20max-
+SF:age=0\r\nP3P:\x20CP=CAO\x20PSA\x20OUR\r\nX-Frame-Options:\x20SAMEORIGIN
+SF:\r\nStrict-Transport-Security:\x20max-age=604800;\x20includeSubDomains\
+SF:r\nX-XSS-Protection:\x201;mode=block\r\nContent-Security-Policy:\x20scr
+SF:ipt-src\x20'self'\x20'unsafe-inline'\x20'unsafe-eval'\r\nX-Content-Type
+SF:-Options:\x20nosniff\r\nCONTENT-TYPE:\x20text/html\r\n\r\n<!doctype\x20
+SF:html><html\x20lang=\"en\"><head><meta\x20charset=\"utf-8\"><meta\x20nam
+SF:e=\"viewport\"\x20content=\"width=device-width,initial-scale=1,shrink-t
+SF:o-fit=no\"><meta\x20name=\"theme-color\"\x20content=\"#000000\"><meta\x
+SF:20http-equiv=\"X-UA-Compatible\"\x20content=\"IE=edge\"/><meta\x20name=
+SF:\"format-detection\"\x20content=\"telephone=no\"><title>WEB</title></he
+SF:ad><body><script>function\x20_clearTheme_\(\){for\(key\x20in\x20localSt
+SF:orage\)/color\.\(\.\*\)less/gi\.test\(key\)&&localStorage\.re")%r(FourO
+SF:hFourRequest,153,"HTTP/1\.1\x20404\x20Not\x20Found\r\nCONNECTION:\x20cl
+SF:ose\r\nCONTENT-LENGTH:\x2048\r\nStrict-Transport-Security:\x20max-age=6
+SF:04800;\x20includeSubDomains\r\nX-XSS-Protection:\x201;mode=block\r\nCon
+SF:tent-Security-Policy:\x20script-src\x20'self'\x20'unsafe-inline'\x20'un
+SF:safe-eval'\r\nX-Content-Type-Options:\x20nosniff\r\nCONTENT-TYPE:\x20te
+SF:xt/html\r\n\r\n<html><body><h1>404\x20Not\x20Found</h1></body></html>")
+SF:%r(OfficeScan,2797,"HTTP/1\.1\x20200\x20OK\r\nCONNECTION:\x20keep-alive
+SF:\r\nDate:\x20Fri,\x2004\x20Dec\x202026\x2012:09:31\x20GMT\r\nLast-Modif
+SF:ied:\x20Thu,\x2023\x20Jan\x202025\x2010:34:23\x20GMT\r\nEtag:\x20\"1737
+SF:628463:25bc\"\r\nCONTENT-LENGTH:\x209660\r\nCACHE-CONTROL:\x20max-age=0
+SF:\r\nP3P:\x20CP=CAO\x20PSA\x20OUR\r\nX-Frame-Options:\x20SAMEORIGIN\r\nS
+SF:trict-Transport-Security:\x20max-age=604800;\x20includeSubDomains\r\nX-
+SF:XSS-Protection:\x201;mode=block\r\nContent-Security-Policy:\x20script-s
+SF:rc\x20'self'\x20'unsafe-inline'\x20'unsafe-eval'\r\nX-Content-Type-Opti
+SF:ons:\x20nosniff\r\nCONTENT-TYPE:\x20text/html\r\n\r\n<!doctype\x20html>
+SF:<html\x20lang=\"en\"><head><meta\x20charset=\"utf-8\"><meta\x20name=\"v
+SF:iewport\"\x20content=\"width=device-width,initial-scale=1,shrink-to-fit
+SF:=no\"><meta\x20name=\"theme-color\"\x20content=\"#000000\"><meta\x20htt
+SF:p-equiv=\"X-UA-Compatible\"\x20content=\"IE=edge\"/><meta\x20name=\"for
+SF:mat-detection\"\x20content=\"telephone=no\"><title>WEB</title></head><b
+SF:ody><script>function\x20_clearTheme_\(\){for\(key\x20in\x20localStorage
+SF:\)/color\.\(\.\*\)less/gi\.test\(key\)&&localStorage\.re");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port554-TCP:V=7.92%I=9%D=12/4%Time=6B129E6D%P=x86_64-redhat-linux-gnu%r
+SF:(RTSPRequest,9E,"RTSP/1\.0\x20200\x20OK\r\nCSeq:\x200\r\nServer:\x20Rts
+SF:p\x20Server/3\.0\r\nPublic:\x20OPTIONS,\x20DESCRIBE,\x20ANNOUNCE,\x20SE
+SF:TUP,\x20PLAY,\x20RECORD,\x20PAUSE,\x20TEARDOWN,\x20SET_PARAMETER,\x20GE
+SF:T_PARAMETER\r\n\r\n")%r(HTTPOptions,9E,"RTSP/1\.0\x20200\x20OK\r\nCSeq:
+SF:\x200\r\nServer:\x20Rtsp\x20Server/3\.0\r\nPublic:\x20OPTIONS,\x20DESCR
+SF:IBE,\x20ANNOUNCE,\x20SETUP,\x20PLAY,\x20RECORD,\x20PAUSE,\x20TEARDOWN,\
+SF:x20SET_PARAMETER,\x20GET_PARAMETER\r\n\r\n")%r(SIPOptions,9F,"RTSP/1\.0
+SF:\x20200\x20OK\r\nCSeq:\x2042\r\nServer:\x20Rtsp\x20Server/3\.0\r\nPubli
+SF:c:\x20OPTIONS,\x20DESCRIBE,\x20ANNOUNCE,\x20SETUP,\x20PLAY,\x20RECORD,\
+SF:x20PAUSE,\x20TEARDOWN,\x20SET_PARAMETER,\x20GET_PARAMETER\r\n\r\n");
+
+Nmap scan report for 172.16.2.34
+Host is up (0.026s latency).
+
+PORT      STATE    SERVICE         VERSION
+21/tcp    filtered ftp
+22/tcp    filtered ssh
+23/tcp    filtered telnet
+80/tcp    open     http            Apache httpd 2.4.65 ((Win64) OpenSSL/3.5.1 PHP/8.5.12)
+|_http-server-header: Apache/2.4.65 (Win64) OpenSSL/3.5.1 PHP/8.5.12
+| http-headers: 
+|   Date: Fri, 04 Dec 2026 11:18:31 GMT
+|   Server: Apache/2.4.65 (Win64) OpenSSL/3.5.1 PHP/8.5.12
+|   Last-Modified: Fri, 23 Oct 2026 09:32:07 GMT
+|   ETag: "1406-65e7ea75c53c0"
+|   Accept-Ranges: bytes
+|   Content-Length: 5126
+|   Connection: close
+|   Content-Type: text/html
+|   
+|_  (Request type: HEAD)
+| http-title: Welcome to XAMPP
+|_Requested resource was http://172.16.2.34/dashboard/
+81/tcp    filtered hosts2-ns
+82/tcp    filtered xfer
+88/tcp    filtered kerberos-sec
+443/tcp   open     ssl/http        Apache httpd 2.4.65 ((Win64) OpenSSL/3.5.1 PHP/8.5.12)
+| ssl-cert: Subject: commonName=localhost
+| Issuer: commonName=localhost
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2026-04-13T13:14:52
+| Not valid after:  2036-04-10T13:14:52
+| MD5:   362c 2bfe e02a 4289 c7e6 5a89 158a 8d06
+|_SHA-1: 8150 d587 8616 8b40 ecf6 f5a9 2f19 a948 f685 6c3a
+|_http-server-header: Apache/2.4.65 (Win64) OpenSSL/3.5.1 PHP/8.5.12
+| http-headers: 
+|   Date: Fri, 04 Dec 2026 11:18:33 GMT
+|   Server: Apache/2.4.65 (Win64) OpenSSL/3.5.1 PHP/8.5.12
+|   Last-Modified: Fri, 23 Oct 2026 09:32:07 GMT
+|   ETag: "1406-65e7ea75c53c0"
+|   Accept-Ranges: bytes
+|   Content-Length: 5126
+|   Connection: close
+|   Content-Type: text/html
+|   
+|_  (Request type: HEAD)
+554/tcp   filtered rtsp
+5000/tcp  filtered upnp
+5001/tcp  filtered commplex-link
+8000/tcp  filtered http-alt
+8001/tcp  filtered vcom-tunnel
+8080/tcp  filtered http-proxy
+8081/tcp  filtered blackice-icecap
+8443/tcp  filtered https-alt
+8554/tcp  filtered rtsp-alt
+8888/tcp  filtered sun-answerbook
+9000/tcp  filtered cslistener
+34567/tcp filtered dhanalakshmi
+37777/tcp filtered unknown
+
+Nmap scan report for 172.16.2.46
+Host is up (0.023s latency).
+
+PORT      STATE    SERVICE         VERSION
+21/tcp    filtered ftp
+22/tcp    filtered ssh
+23/tcp    filtered telnet
+80/tcp    open     http            Apache httpd 2.4.71 ((Win64) OpenSSL/3.5.9 PHP/8.5.13)
+| http-title: Welcome to XAMPP
+|_Requested resource was http://172.16.2.46/dashboard/
+| http-headers: 
+|   Date: Fri, 04 Dec 2026 11:18:33 GMT
+|   Server: Apache/2.4.71 (Win64) OpenSSL/3.5.9 PHP/8.5.13
+|   Last-Modified: Thu, 19 Nov 2026 20:05:14 GMT
+|   ETag: "1406-660a6a5471280"
+|   Accept-Ranges: bytes
+|   Content-Length: 5126
+|   Connection: close
+|   Content-Type: text/html
+|   
+|_  (Request type: HEAD)
+|_http-server-header: Apache/2.4.71 (Win64) OpenSSL/3.5.9 PHP/8.5.13
+81/tcp    filtered hosts2-ns
+82/tcp    filtered xfer
+88/tcp    filtered kerberos-sec
+443/tcp   open     ssl/http        Apache httpd 2.4.71 ((Win64) OpenSSL/3.5.9 PHP/8.5.13)
+| ssl-cert: Subject: commonName=localhost
+| Issuer: commonName=localhost
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2026-04-13T13:14:52
+| Not valid after:  2036-04-10T13:14:52
+| MD5:   362c 2bfe e02a 4289 c7e6 5a89 158a 8d06
+|_SHA-1: 8150 d587 8616 8b40 ecf6 f5a9 2f19 a948 f685 6c3a
+|_http-server-header: Apache/2.4.71 (Win64) OpenSSL/3.5.9 PHP/8.5.13
+| http-headers: 
+|   Date: Fri, 04 Dec 2026 11:18:26 GMT
+|   Server: Apache/2.4.71 (Win64) OpenSSL/3.5.9 PHP/8.5.13
+|   Last-Modified: Thu, 19 Nov 2026 20:05:14 GMT
+|   ETag: "1406-660a6a5471280"
+|   Accept-Ranges: bytes
+|   Content-Length: 5126
+|   Connection: close
+|   Content-Type: text/html
+|   
+|_  (Request type: HEAD)
+| http-title: Welcome to XAMPP
+|_Requested resource was https://172.16.2.46/dashboard/
+554/tcp   filtered rtsp
+5000/tcp  filtered upnp
+5001/tcp  filtered commplex-link
+8000/tcp  filtered http-alt
+8001/tcp  filtered vcom-tunnel
+8080/tcp  filtered http-proxy
+8081/tcp  filtered blackice-icecap
+8443/tcp  filtered https-alt
+8554/tcp  filtered rtsp-alt
+8888/tcp  filtered sun-answerbook
+9000/tcp  filtered cslistener
+34567/tcp filtered dhanalakshmi
+37777/tcp filtered unknown
+
+Nmap scan report for 172.16.2.49
+Host is up (0.022s latency).
+
+PORT      STATE    SERVICE         VERSION
+21/tcp    filtered ftp
+22/tcp    closed   ssh
+23/tcp    closed   telnet
+80/tcp    closed   http
+81/tcp    closed   hosts2-ns
+82/tcp    closed   xfer
+88/tcp    closed   kerberos-sec
+443/tcp   open     ssl/http        nginx
+554/tcp   open     rtsp?
+5000/tcp  closed   upnp
+5001/tcp  closed   commplex-link
+8000/tcp  closed   http-alt
+8001/tcp  closed   vcom-tunnel
+8080/tcp  closed   http-proxy
+8081/tcp  closed   blackice-icecap
+8443/tcp  closed   https-alt
+8554/tcp  closed   rtsp-alt
+8888/tcp  closed   sun-answerbook
+9000/tcp  closed   cslistener
+34567/tcp closed   dhanalakshmi
+37777/tcp closed   unknown
+
+Nmap scan report for 172.16.2.97
+Host is up (0.023s latency).
+
+PORT      STATE  SERVICE         VERSION
+21/tcp    closed ftp
+22/tcp    closed ssh
+23/tcp    closed telnet
+80/tcp    closed http
+81/tcp    closed hosts2-ns
+82/tcp    closed xfer
+88/tcp    closed kerberos-sec
+443/tcp   closed https
+554/tcp   closed rtsp
+5000/tcp  closed upnp
+5001/tcp  closed commplex-link
+8000/tcp  closed http-alt
+8001/tcp  closed vcom-tunnel
+8080/tcp  closed http-proxy
+8081/tcp  closed blackice-icecap
+8443/tcp  open   ssl/http        Google Chromecast httpd
+| ssl-cert: Subject: commonName=4595441721015322563/organizationName=Google Inc/stateOrProvinceName=Washington/countryName=US
+| Issuer: commonName=Xiaomi river Mediatek MT9676 Cast ICA/organizationName=Google Inc/stateOrProvinceName=Washington/countryName=US
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2026-10-18T10:45:10
+| Not valid after:  2046-10-19T10:45:10
+| MD5:   6b0b 73da 5938 38fd 4f97 a6bb 5da7 565c
+|_SHA-1: 7da8 3000 01ab 5cad 0de1 c1a2 257b 945b 0c35 0a00
+|_http-title: Site doesn't have a title (text/html).
+8554/tcp  closed rtsp-alt
+8888/tcp  closed sun-answerbook
+9000/tcp  open   ssl/cslistener?
+34567/tcp closed dhanalakshmi
+37777/tcp closed unknown
+Service Info: Device: media device
+
+Nmap scan report for 172.16.2.144
+Host is up (0.027s latency).
+
+PORT      STATE  SERVICE         VERSION
+21/tcp    closed ftp
+22/tcp    closed ssh
+23/tcp    closed telnet
+80/tcp    open   http            Apache httpd 2.4.58 ((Win64) OpenSSL/3.1.3 PHP/8.2.12)
+| http-title: Welcome to XAMPP
+|_Requested resource was http://172.16.2.144/dashboard/
+|_http-server-header: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+| http-headers: 
+|   Date: Fri, 04 Dec 2026 11:18:25 GMT
+|   Server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+|   Last-Modified: Sun, 19 Nov 2023 11:10:25 GMT
+|   ETag: "1443-60a7f6a8cca40"
+|   Accept-Ranges: bytes
+|   Content-Length: 5187
+|   Connection: close
+|   Content-Type: text/html
+|   
+|_  (Request type: HEAD)
+81/tcp    closed hosts2-ns
+82/tcp    closed xfer
+88/tcp    closed kerberos-sec
+443/tcp   open   ssl/http        Apache httpd 2.4.58 ((Win64) OpenSSL/3.1.3 PHP/8.2.12)
+| ssl-cert: Subject: commonName=localhost
+| Issuer: commonName=localhost
+| Public Key type: rsa
+| Public Key bits: 1024
+| Signature Algorithm: sha1WithRSAEncryption
+| Not valid before: 2009-11-10T23:48:47
+| Not valid after:  2019-11-08T23:48:47
+| MD5:   a0a4 4cc9 9e84 b26f 9e63 9f9e d229 dee0
+|_SHA-1: b023 8c54 7a90 5bfa 119c 4e8b acca eacf 3649 1ff6
+| http-headers: 
+|   Date: Fri, 04 Dec 2026 11:18:32 GMT
+|   Server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+|   Last-Modified: Sun, 19 Nov 2023 11:10:25 GMT
+|   ETag: "1443-60a7f6a8cca40"
+|   Accept-Ranges: bytes
+|   Content-Length: 5187
+|   Connection: close
+|   Content-Type: text/html
+|   
+|_  (Request type: HEAD)
+| http-title: Welcome to XAMPP
+|_Requested resource was https://172.16.2.144/dashboard/
+|_http-server-header: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+554/tcp   closed rtsp
+5000/tcp  closed upnp
+5001/tcp  closed commplex-link
+8000/tcp  closed http-alt
+8001/tcp  closed vcom-tunnel
+8080/tcp  closed http-proxy
+8081/tcp  closed blackice-icecap
+8443/tcp  closed https-alt
+8554/tcp  closed rtsp-alt
+8888/tcp  closed sun-answerbook
+9000/tcp  closed cslistener
+34567/tcp closed dhanalakshmi
+37777/tcp closed unknown
+
+Nmap scan report for 172.16.2.162
+Host is up (0.016s latency).
+
+PORT      STATE  SERVICE         VERSION
+21/tcp    closed ftp
+22/tcp    closed ssh
+23/tcp    closed telnet
+80/tcp    open   http            GoAhead WebServer
+| http-headers: 
+|   Server: GoAhead-Webs
+|   Date: Fri Dec 04 11:18:32 2026
+|   Connection: close
+|   Pragma: no-cache
+|   Cache-Control: no-cache
+|   Content-Type: text/html; charset=utf-8
+|   X-Content-Type-Options: nosniff
+|   X-Frame-Options: SAMEORIGIN
+|   X-XSS-Protection: 1; mode=block
+|   Content-Security-Policy: frame-ancestors 'self'
+|   Location: http://172.16.2.162:8080/
+|   
+|_  (Request type: GET)
+|_http-title: Did not follow redirect to http://172.16.2.162:8080/
+|_http-server-header: GoAhead-Webs
+81/tcp    closed hosts2-ns
+82/tcp    closed xfer
+88/tcp    closed kerberos-sec
+443/tcp   open   ssl/http        GoAhead WebServer
+|_http-server-header: GoAhead-Webs
+| ssl-cert: Subject: commonName=0.0.0.0/organizationName= /stateOrProvinceName= /countryName=  
+| Issuer: commonName=0.0.0.0/organizationName= /stateOrProvinceName= /countryName=  
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2022-01-20T03:13:01
+| Not valid after:  2023-01-20T03:13:01
+| MD5:   5570 f1ed df4a 8508 4c65 17bf 640a ef93
+|_SHA-1: 033c 3358 d7cb e4eb f09d 911b 52dd 8053 512e a2cf
+|_http-title: Did not follow redirect to https://172.16.2.162:4443/
+| http-headers: 
+|   Server: GoAhead-Webs
+|   Date: Fri Dec 04 11:18:28 2026
+|   Connection: close
+|   Pragma: no-cache
+|   Cache-Control: no-cache
+|   Content-Type: text/html; charset=utf-8
+|   X-Content-Type-Options: nosniff
+|   X-Frame-Options: SAMEORIGIN
+|   X-XSS-Protection: 1; mode=block
+|   Content-Security-Policy: frame-ancestors 'self'
+|   Strict-Transport-Security: max-age=31536000; includeSubDomains
+|   Location: https://172.16.2.162:4443/
+|   
+|_  (Request type: GET)
+554/tcp   closed rtsp
+5000/tcp  closed upnp
+5001/tcp  closed commplex-link
+8000/tcp  closed http-alt
+8001/tcp  closed vcom-tunnel
+8080/tcp  open   http-proxy
+| fingerprint-strings: 
+|   GetRequest, HTTPOptions: 
+|     HTTP/1.0 200 OK
+|     Connection: close
+|     ETag: "2510-92e-6ab73725"
+|     Last-Modified: Sat, 26 Sep 2026 03:08:21 GMT
+|     Date: Fri, 04 Dec 2026 11:06:07 GMT
+|     Content-Type: text/html
+|     Content-Length: 2350
+|     <!doctype html>
+|     <html lang="en" dir="ltr">
+|     <head><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+|     <meta http-equiv="X-UA-Compatible" content="IE=9; IE=8; IE=7; IE=EDGE"/>
+|     <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+|     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/>
+|     <meta http-equiv="Pragma" content="no-cache"/>
+|     <meta http-equiv="Expires" content="0"/>
+|     <meta charset="utf-8">
+|     <title>Instant On - Hewlett Packard Enterprise</title>
+|     <base href="/">
+|     <meta name="viewport" content="width=device-width, initial-scale=1">
+|_    <meta content="Instant On Portal simplifies the bring-up of Wi-Fi network
+| http-headers: 
+|   Connection: close
+|   Location: https://172.16.2.162:4443/
+|   
+|_  (Request type: GET)
+|_http-title: Did not follow redirect to https://172.16.2.162:4443/
+8081/tcp  closed blackice-icecap
+8443/tcp  closed https-alt
+8554/tcp  closed rtsp-alt
+8888/tcp  closed sun-answerbook
+9000/tcp  closed cslistener
+34567/tcp closed dhanalakshmi
+37777/tcp closed unknown
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port8080-TCP:V=7.92%I=9%D=12/4%Time=6B129EA1%P=x86_64-redhat-linux-gnu%
+SF:r(GetRequest,9F1,"HTTP/1\.0\x20200\x20OK\r\nConnection:\x20close\r\nETa
+SF:g:\x20\"2510-92e-6ab73725\"\r\nLast-Modified:\x20Sat,\x2026\x20Sep\x202
+SF:026\x2003:08:21\x20GMT\r\nDate:\x20Fri,\x2004\x20Dec\x202026\x2011:06:0
+SF:7\x20GMT\r\nContent-Type:\x20text/html\r\nContent-Length:\x202350\r\n\r
+SF:\n<!doctype\x20html>\n<html\x20lang=\"en\"\x20dir=\"ltr\">\n<head><link
+SF:\x20rel=\"preconnect\"\x20href=\"https://fonts\.gstatic\.com\"\x20cross
+SF:origin>\n\x20\x20\x20\x20<meta\x20http-equiv=\"X-UA-Compatible\"\x20con
+SF:tent=\"IE=9;\x20IE=8;\x20IE=7;\x20IE=EDGE\"/>\n\x20\x20\x20\x20<meta\x2
+SF:0http-equiv=\"Content-Type\"\x20content=\"text/html;\x20charset=utf-8\"
+SF:/>\n\x20\x20\x20\x20<meta\x20http-equiv=\"Cache-Control\"\x20content=\"
+SF:no-cache,\x20no-store,\x20must-revalidate\"/>\n\x20\x20\x20\x20<meta\x2
+SF:0http-equiv=\"Pragma\"\x20content=\"no-cache\"/>\n\x20\x20\x20\x20<meta
+SF:\x20http-equiv=\"Expires\"\x20content=\"0\"/>\n\x20\x20\x20\x20<meta\x2
+SF:0charset=\"utf-8\">\n\x20\x20\x20\x20<title>Instant\x20On\x20-\x20Hewle
+SF:tt\x20Packard\x20Enterprise</title>\n\x20\x20\x20\x20<base\x20href=\"/\
+SF:">\n\x20\x20\x20\x20<meta\x20name=\"viewport\"\x20content=\"width=devic
+SF:e-width,\x20initial-scale=1\">\n\x20\x20\x20\x20<meta\x20content=\"Inst
+SF:ant\x20On\x20Portal\x20simplifies\x20the\x20bring-up\x20of\x20Wi-Fi\x20
+SF:network")%r(HTTPOptions,9F1,"HTTP/1\.0\x20200\x20OK\r\nConnection:\x20c
+SF:lose\r\nETag:\x20\"2510-92e-6ab73725\"\r\nLast-Modified:\x20Sat,\x2026\
+SF:x20Sep\x202026\x2003:08:21\x20GMT\r\nDate:\x20Fri,\x2004\x20Dec\x202026
+SF:\x2011:06:07\x20GMT\r\nContent-Type:\x20text/html\r\nContent-Length:\x2
+SF:02350\r\n\r\n<!doctype\x20html>\n<html\x20lang=\"en\"\x20dir=\"ltr\">\n
+SF:<head><link\x20rel=\"preconnect\"\x20href=\"https://fonts\.gstatic\.com
+SF:\"\x20crossorigin>\n\x20\x20\x20\x20<meta\x20http-equiv=\"X-UA-Compatib
+SF:le\"\x20content=\"IE=9;\x20IE=8;\x20IE=7;\x20IE=EDGE\"/>\n\x20\x20\x20\
+SF:x20<meta\x20http-equiv=\"Content-Type\"\x20content=\"text/html;\x20char
+SF:set=utf-8\"/>\n\x20\x20\x20\x20<meta\x20http-equiv=\"Cache-Control\"\x2
+SF:0content=\"no-cache,\x20no-store,\x20must-revalidate\"/>\n\x20\x20\x20\
+SF:x20<meta\x20http-equiv=\"Pragma\"\x20content=\"no-cache\"/>\n\x20\x20\x
+SF:20\x20<meta\x20http-equiv=\"Expires\"\x20content=\"0\"/>\n\x20\x20\x20\
+SF:x20<meta\x20charset=\"utf-8\">\n\x20\x20\x20\x20<title>Instant\x20On\x2
+SF:0-\x20Hewlett\x20Packard\x20Enterprise</title>\n\x20\x20\x20\x20<base\x
+SF:20href=\"/\">\n\x20\x20\x20\x20<meta\x20name=\"viewport\"\x20content=\"
+SF:width=device-width,\x20initial-scale=1\">\n\x20\x20\x20\x20<meta\x20con
+SF:tent=\"Instant\x20On\x20Portal\x20simplifies\x20the\x20bring-up\x20of\x
+SF:20Wi-Fi\x20network");
+
+Nmap scan report for 172.16.2.186
+Host is up (0.036s latency).
+
+PORT      STATE    SERVICE         VERSION
+21/tcp    filtered ftp
+22/tcp    filtered ssh
+23/tcp    filtered telnet
+80/tcp    open     tcpwrapped
+|_http-server-header: Microsoft-IIS/10.0
+| http-headers: 
+|   Server: Microsoft-IIS/10.0
+|   Date: Fri, 04 Dec 2026 11:18:29 GMT
+|   Connection: close
+|   Content-Length: 0
+|   
+|_  (Request type: GET)
+81/tcp    filtered hosts2-ns
+82/tcp    filtered xfer
+88/tcp    filtered kerberos-sec
+443/tcp   filtered https
+554/tcp   filtered rtsp
+5000/tcp  filtered upnp
+5001/tcp  filtered commplex-link
+8000/tcp  filtered http-alt
+8001/tcp  filtered vcom-tunnel
+8080/tcp  filtered http-proxy
+8081/tcp  filtered blackice-icecap
+8443/tcp  filtered https-alt
+8554/tcp  filtered rtsp-alt
+8888/tcp  filtered sun-answerbook
+9000/tcp  filtered cslistener
+34567/tcp filtered dhanalakshmi
+37777/tcp filtered unknown
+
+Nmap scan report for 172.16.2.199
+Host is up (0.016s latency).
+
+PORT      STATE  SERVICE         VERSION
+21/tcp    closed ftp
+22/tcp    closed ssh
+23/tcp    closed telnet
+80/tcp    open   http
+| http-headers: 
+|   CONNECTION: keep-alive
+|   Date: Fri, 04 Dec 2026 12:19:14 GMT
+|   Last-Modified: Thu, 23 Jan 2025 10:34:23 GMT
+|   Etag: "1737628463:25bc"
+|   CONTENT-LENGTH: 9660
+|   CACHE-CONTROL: max-age=0
+|   P3P: CP=CAO PSA OUR
+|   X-Frame-Options: SAMEORIGIN
+|   Strict-Transport-Security: max-age=604800; includeSubDomains
+|   X-XSS-Protection: 1;mode=block
+|   Content-Security-Policy: script-src 'self' 'unsafe-inline' 'unsafe-eval'
+|   X-Content-Type-Options: nosniff
+|   CONTENT-TYPE: text/html
+|   
+|_  (Request type: HEAD)
+| fingerprint-strings: 
+|   GetRequest: 
+|     HTTP/1.1 200 OK
+|     CONNECTION: keep-alive
+|     Date: Fri, 04 Dec 2026 12:06:48 GMT
+|     Last-Modified: Thu, 23 Jan 2025 10:34:23 GMT
+|     Etag: "1737628463:25bc"
+|     CONTENT-LENGTH: 9660
+|     CACHE-CONTROL: max-age=0
+|     P3P: CP=CAO PSA OUR
+|     X-Frame-Options: SAMEORIGIN
+|     Strict-Transport-Security: max-age=604800; includeSubDomains
+|     X-XSS-Protection: 1;mode=block
+|     Content-Security-Policy: script-src 'self' 'unsafe-inline' 'unsafe-eval'
+|     X-Content-Type-Options: nosniff
+|     CONTENT-TYPE: text/html
+|     <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no"><meta name="theme-color" content="#000000"><meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta name="format-detection" content="telephone=no"><title>WEB</title></head><body><script>function _clearTheme_(){for(key in localStorage)/color.(.*)less/gi.test(key)&&localStorage.re
+|   HTTPOptions: 
+|     HTTP/1.1 200 OK
+|     CONNECTION: keep-alive
+|     Date: Fri, 04 Dec 2026 12:06:50 GMT
+|     Last-Modified: Thu, 23 Jan 2025 10:34:23 GMT
+|     Etag: "1737628463:25bc"
+|     CONTENT-LENGTH: 9660
+|     CACHE-CONTROL: max-age=0
+|     P3P: CP=CAO PSA OUR
+|     X-Frame-Options: SAMEORIGIN
+|     Strict-Transport-Security: max-age=604800; includeSubDomains
+|     X-XSS-Protection: 1;mode=block
+|     Content-Security-Policy: script-src 'self' 'unsafe-inline' 'unsafe-eval'
+|     X-Content-Type-Options: nosniff
+|     CONTENT-TYPE: text/html
+|_    <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no"><meta name="theme-color" content="#000000"><meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta name="format-detection" content="telephone=no"><title>WEB</title></head><body><script>function _clearTheme_(){for(key in localStorage)/color.(.*)less/gi.test(key)&&localStorage.re
+|_http-title: WEB
+81/tcp    closed hosts2-ns
+82/tcp    closed xfer
+88/tcp    closed kerberos-sec
+443/tcp   open   ssl/https
+| ssl-cert: Subject: commonName=172.16.2.173/countryName=CN
+| Subject Alternative Name: DNS:172.16.2.173, IP Address:172.16.2.173, DNS:127.0.0.1, IP Address:127.0.0.1, DNS:[::1], IP Address:0:0:0:0:0:0:0:1
+| Issuer: commonName=Dahua\xC2\xA0Device\xC2\xA0XVR\xC2\xA0CA/organizationName=Zhejiang\xC2\xA0Dahua\xC2\xA0Technology\xC2\xA0Co.,Ltd./stateOrProvinceName=Zhejiang/countryName=CN
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2026-11-09T11:43:05
+| Not valid after:  2056-11-02T11:43:05
+| MD5:   4b7c 16c0 7667 cd6f b1cf 29e6 7995 26b5
+|_SHA-1: b5a8 5ed5 efa4 af82 bd00 b14e fc15 3c2d f2d9 0bc0
+| http-headers: 
+|   CONNECTION: keep-alive
+|   Date: Fri, 04 Dec 2026 12:19:05 GMT
+|   Last-Modified: Thu, 23 Jan 2025 10:34:23 GMT
+|   Etag: "1737628463:25bc"
+|   CONTENT-LENGTH: 9660
+|   CACHE-CONTROL: max-age=0
+|   P3P: CP=CAO PSA OUR
+|   X-Frame-Options: SAMEORIGIN
+|   Strict-Transport-Security: max-age=604800; includeSubDomains
+|   X-XSS-Protection: 1;mode=block
+|   Content-Security-Policy: script-src 'self' 'unsafe-inline' 'unsafe-eval'
+|   X-Content-Type-Options: nosniff
+|   CONTENT-TYPE: text/html
+|   
+|_  (Request type: GET)
+| fingerprint-strings: 
+|   GetRequest: 
+|     HTTP/1.1 200 OK
+|     CONNECTION: keep-alive
+|     Date: Fri, 04 Dec 2026 12:06:56 GMT
+|     Last-Modified: Thu, 23 Jan 2025 10:34:23 GMT
+|     Etag: "1737628463:25bc"
+|     CONTENT-LENGTH: 9660
+|     CACHE-CONTROL: max-age=0
+|     P3P: CP=CAO PSA OUR
+|     X-Frame-Options: SAMEORIGIN
+|     Strict-Transport-Security: max-age=604800; includeSubDomains
+|     X-XSS-Protection: 1;mode=block
+|     Content-Security-Policy: script-src 'self' 'unsafe-inline' 'unsafe-eval'
+|     X-Content-Type-Options: nosniff
+|     CONTENT-TYPE: text/html
+|     <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no"><meta name="theme-color" content="#000000"><meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta name="format-detection" content="telephone=no"><title>WEB</title></head><body><script>function _clearTheme_(){for(key in localStorage)/color.(.*)less/gi.test(key)&&localStorage.re
+|   HTTPOptions: 
+|     HTTP/1.1 200 OK
+|     CONNECTION: keep-alive
+|     Date: Fri, 04 Dec 2026 12:07:00 GMT
+|     Last-Modified: Thu, 23 Jan 2025 10:34:23 GMT
+|     Etag: "1737628463:25bc"
+|     CONTENT-LENGTH: 9660
+|     CACHE-CONTROL: max-age=0
+|     P3P: CP=CAO PSA OUR
+|     X-Frame-Options: SAMEORIGIN
+|     Strict-Transport-Security: max-age=604800; includeSubDomains
+|     X-XSS-Protection: 1;mode=block
+|     Content-Security-Policy: script-src 'self' 'unsafe-inline' 'unsafe-eval'
+|     X-Content-Type-Options: nosniff
+|     CONTENT-TYPE: text/html
+|_    <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no"><meta name="theme-color" content="#000000"><meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta name="format-detection" content="telephone=no"><title>WEB</title></head><body><script>function _clearTheme_(){for(key in localStorage)/color.(.*)less/gi.test(key)&&localStorage.re
+554/tcp   open   rtsp
+|_rtsp-methods: OPTIONS, DESCRIBE, ANNOUNCE, SETUP, PLAY, RECORD, PAUSE, TEARDOWN, SET_PARAMETER, GET_PARAMETER
+| fingerprint-strings: 
+|   HTTPOptions, RTSPRequest: 
+|     RTSP/1.0 200 OK
+|     CSeq: 0
+|     Server: Rtsp Server/3.0
+|     Public: OPTIONS, DESCRIBE, ANNOUNCE, SETUP, PLAY, RECORD, PAUSE, TEARDOWN, SET_PARAMETER, GET_PARAMETER
+|   SIPOptions: 
+|     RTSP/1.0 200 OK
+|     CSeq: 42
+|     Server: Rtsp Server/3.0
+|_    Public: OPTIONS, DESCRIBE, ANNOUNCE, SETUP, PLAY, RECORD, PAUSE, TEARDOWN, SET_PARAMETER, GET_PARAMETER
+5000/tcp  closed upnp
+5001/tcp  closed commplex-link
+8000/tcp  closed http-alt
+8001/tcp  closed vcom-tunnel
+8080/tcp  closed http-proxy
+8081/tcp  closed blackice-icecap
+8443/tcp  closed https-alt
+8554/tcp  closed rtsp-alt
+8888/tcp  closed sun-answerbook
+9000/tcp  closed cslistener
+34567/tcp closed dhanalakshmi
+37777/tcp open   unknown
+3 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port80-TCP:V=7.92%I=9%D=12/4%Time=6B129EA6%P=x86_64-redhat-linux-gnu%r(
+SF:GetRequest,2797,"HTTP/1\.1\x20200\x20OK\r\nCONNECTION:\x20keep-alive\r\
+SF:nDate:\x20Fri,\x2004\x20Dec\x202026\x2012:06:48\x20GMT\r\nLast-Modified
+SF::\x20Thu,\x2023\x20Jan\x202025\x2010:34:23\x20GMT\r\nEtag:\x20\"1737628
+SF:463:25bc\"\r\nCONTENT-LENGTH:\x209660\r\nCACHE-CONTROL:\x20max-age=0\r\
+SF:nP3P:\x20CP=CAO\x20PSA\x20OUR\r\nX-Frame-Options:\x20SAMEORIGIN\r\nStri
+SF:ct-Transport-Security:\x20max-age=604800;\x20includeSubDomains\r\nX-XSS
+SF:-Protection:\x201;mode=block\r\nContent-Security-Policy:\x20script-src\
+SF:x20'self'\x20'unsafe-inline'\x20'unsafe-eval'\r\nX-Content-Type-Options
+SF::\x20nosniff\r\nCONTENT-TYPE:\x20text/html\r\n\r\n<!doctype\x20html><ht
+SF:ml\x20lang=\"en\"><head><meta\x20charset=\"utf-8\"><meta\x20name=\"view
+SF:port\"\x20content=\"width=device-width,initial-scale=1,shrink-to-fit=no
+SF:\"><meta\x20name=\"theme-color\"\x20content=\"#000000\"><meta\x20http-e
+SF:quiv=\"X-UA-Compatible\"\x20content=\"IE=edge\"/><meta\x20name=\"format
+SF:-detection\"\x20content=\"telephone=no\"><title>WEB</title></head><body
+SF:><script>function\x20_clearTheme_\(\){for\(key\x20in\x20localStorage\)/
+SF:color\.\(\.\*\)less/gi\.test\(key\)&&localStorage\.re")%r(HTTPOptions,2
+SF:797,"HTTP/1\.1\x20200\x20OK\r\nCONNECTION:\x20keep-alive\r\nDate:\x20Fr
+SF:i,\x2004\x20Dec\x202026\x2012:06:50\x20GMT\r\nLast-Modified:\x20Thu,\x2
+SF:023\x20Jan\x202025\x2010:34:23\x20GMT\r\nEtag:\x20\"1737628463:25bc\"\r
+SF:\nCONTENT-LENGTH:\x209660\r\nCACHE-CONTROL:\x20max-age=0\r\nP3P:\x20CP=
+SF:CAO\x20PSA\x20OUR\r\nX-Frame-Options:\x20SAMEORIGIN\r\nStrict-Transport
+SF:-Security:\x20max-age=604800;\x20includeSubDomains\r\nX-XSS-Protection:
+SF:\x201;mode=block\r\nContent-Security-Policy:\x20script-src\x20'self'\x2
+SF:0'unsafe-inline'\x20'unsafe-eval'\r\nX-Content-Type-Options:\x20nosniff
+SF:\r\nCONTENT-TYPE:\x20text/html\r\n\r\n<!doctype\x20html><html\x20lang=\
+SF:"en\"><head><meta\x20charset=\"utf-8\"><meta\x20name=\"viewport\"\x20co
+SF:ntent=\"width=device-width,initial-scale=1,shrink-to-fit=no\"><meta\x20
+SF:name=\"theme-color\"\x20content=\"#000000\"><meta\x20http-equiv=\"X-UA-
+SF:Compatible\"\x20content=\"IE=edge\"/><meta\x20name=\"format-detection\"
+SF:\x20content=\"telephone=no\"><title>WEB</title></head><body><script>fun
+SF:ction\x20_clearTheme_\(\){for\(key\x20in\x20localStorage\)/color\.\(\.\
+SF:*\)less/gi\.test\(key\)&&localStorage\.re");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port443-TCP:V=7.92%T=SSL%I=9%D=12/4%Time=6B129EAF%P=x86_64-redhat-linux
+SF:-gnu%r(GetRequest,2797,"HTTP/1\.1\x20200\x20OK\r\nCONNECTION:\x20keep-a
+SF:live\r\nDate:\x20Fri,\x2004\x20Dec\x202026\x2012:06:56\x20GMT\r\nLast-M
+SF:odified:\x20Thu,\x2023\x20Jan\x202025\x2010:34:23\x20GMT\r\nEtag:\x20\"
+SF:1737628463:25bc\"\r\nCONTENT-LENGTH:\x209660\r\nCACHE-CONTROL:\x20max-a
+SF:ge=0\r\nP3P:\x20CP=CAO\x20PSA\x20OUR\r\nX-Frame-Options:\x20SAMEORIGIN\
+SF:r\nStrict-Transport-Security:\x20max-age=604800;\x20includeSubDomains\r
+SF:\nX-XSS-Protection:\x201;mode=block\r\nContent-Security-Policy:\x20scri
+SF:pt-src\x20'self'\x20'unsafe-inline'\x20'unsafe-eval'\r\nX-Content-Type-
+SF:Options:\x20nosniff\r\nCONTENT-TYPE:\x20text/html\r\n\r\n<!doctype\x20h
+SF:tml><html\x20lang=\"en\"><head><meta\x20charset=\"utf-8\"><meta\x20name
+SF:=\"viewport\"\x20content=\"width=device-width,initial-scale=1,shrink-to
+SF:-fit=no\"><meta\x20name=\"theme-color\"\x20content=\"#000000\"><meta\x2
+SF:0http-equiv=\"X-UA-Compatible\"\x20content=\"IE=edge\"/><meta\x20name=\
+SF:"format-detection\"\x20content=\"telephone=no\"><title>WEB</title></hea
+SF:d><body><script>function\x20_clearTheme_\(\){for\(key\x20in\x20localSto
+SF:rage\)/color\.\(\.\*\)less/gi\.test\(key\)&&localStorage\.re")%r(HTTPOp
+SF:tions,2797,"HTTP/1\.1\x20200\x20OK\r\nCONNECTION:\x20keep-alive\r\nDate
+SF::\x20Fri,\x2004\x20Dec\x202026\x2012:07:00\x20GMT\r\nLast-Modified:\x20
+SF:Thu,\x2023\x20Jan\x202025\x2010:34:23\x20GMT\r\nEtag:\x20\"1737628463:2
+SF:5bc\"\r\nCONTENT-LENGTH:\x209660\r\nCACHE-CONTROL:\x20max-age=0\r\nP3P:
+SF:\x20CP=CAO\x20PSA\x20OUR\r\nX-Frame-Options:\x20SAMEORIGIN\r\nStrict-Tr
+SF:ansport-Security:\x20max-age=604800;\x20includeSubDomains\r\nX-XSS-Prot
+SF:ection:\x201;mode=block\r\nContent-Security-Policy:\x20script-src\x20's
+SF:elf'\x20'unsafe-inline'\x20'unsafe-eval'\r\nX-Content-Type-Options:\x20
+SF:nosniff\r\nCONTENT-TYPE:\x20text/html\r\n\r\n<!doctype\x20html><html\x2
+SF:0lang=\"en\"><head><meta\x20charset=\"utf-8\"><meta\x20name=\"viewport\
+SF:"\x20content=\"width=device-width,initial-scale=1,shrink-to-fit=no\"><m
+SF:eta\x20name=\"theme-color\"\x20content=\"#000000\"><meta\x20http-equiv=
+SF:\"X-UA-Compatible\"\x20content=\"IE=edge\"/><meta\x20name=\"format-dete
+SF:ction\"\x20content=\"telephone=no\"><title>WEB</title></head><body><scr
+SF:ipt>function\x20_clearTheme_\(\){for\(key\x20in\x20localStorage\)/color
+SF:\.\(\.\*\)less/gi\.test\(key\)&&localStorage\.re");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port554-TCP:V=7.92%I=9%D=12/4%Time=6B129EAE%P=x86_64-redhat-linux-gnu%r
+SF:(RTSPRequest,9E,"RTSP/1\.0\x20200\x20OK\r\nCSeq:\x200\r\nServer:\x20Rts
+SF:p\x20Server/3\.0\r\nPublic:\x20OPTIONS,\x20DESCRIBE,\x20ANNOUNCE,\x20SE
+SF:TUP,\x20PLAY,\x20RECORD,\x20PAUSE,\x20TEARDOWN,\x20SET_PARAMETER,\x20GE
+SF:T_PARAMETER\r\n\r\n")%r(HTTPOptions,9E,"RTSP/1\.0\x20200\x20OK\r\nCSeq:
+SF:\x200\r\nServer:\x20Rtsp\x20Server/3\.0\r\nPublic:\x20OPTIONS,\x20DESCR
+SF:IBE,\x20ANNOUNCE,\x20SETUP,\x20PLAY,\x20RECORD,\x20PAUSE,\x20TEARDOWN,\
+SF:x20SET_PARAMETER,\x20GET_PARAMETER\r\n\r\n")%r(SIPOptions,9F,"RTSP/1\.0
+SF:\x20200\x20OK\r\nCSeq:\x2042\r\nServer:\x20Rtsp\x20Server/3\.0\r\nPubli
+SF:c:\x20OPTIONS,\x20DESCRIBE,\x20ANNOUNCE,\x20SETUP,\x20PLAY,\x20RECORD,\
+SF:x20PAUSE,\x20TEARDOWN,\x20SET_PARAMETER,\x20GET_PARAMETER\r\n\r\n");
+
+Nmap scan report for 172.16.2.205
+Host is up (0.019s latency).
+
+PORT      STATE  SERVICE         VERSION
+21/tcp    closed ftp
+22/tcp    open   tcpwrapped
+23/tcp    open   landesk-rc      LANDesk remote management
+80/tcp    open   http            Liaison Exchange Commerce Suite
+|_http-server-header: Web Switch
+| http-headers: 
+|   Server: Web Switch
+|   Connection: Keep-Alive
+|   Keep-Alive:
+|   Persist:
+|   Content-Type: text/html
+|   Content-Length: 2074
+|   Date: Wed, 30 Nov 2022 04:42:12 GMT
+|   Last-Modified: Wed, 30 Nov 2022 04:42:12 GMT
+|   
+|_  (Request type: GET)
+|_http-title: Loading...
+81/tcp    closed hosts2-ns
+82/tcp    closed xfer
+88/tcp    closed kerberos-sec
+443/tcp   open   ssl/http        Liaison Exchange Commerce Suite
+| http-headers: 
+|   Server: Web Switch
+|   Connection: close
+|   Content-Type: text/html
+|   Content-Length: 2074
+|   Date: Wed, 30 Nov 2022 04:42:12 GMT
+|   Last-Modified: Wed, 30 Nov 2022 04:42:12 GMT
+|   
+|_  (Request type: GET)
+|_http-server-header: Web Switch
+|_http-title: Loading...
+| ssl-cert: Subject: commonName=SMB/countryName=HK
+| Issuer: commonName=SMB/countryName=HK
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2019-01-01T08:01:13
+| Not valid after:  2038-12-27T08:01:13
+| MD5:   223c 300b 5129 5752 9cc6 d17b 60b7 436c
+|_SHA-1: 1f3e a88d 4682 af19 bc5e 9f63 6439 16c5 14d4 2f53
+554/tcp   closed rtsp
+5000/tcp  closed upnp
+5001/tcp  closed commplex-link
+8000/tcp  closed http-alt
+8001/tcp  closed vcom-tunnel
+8080/tcp  closed http-proxy
+8081/tcp  closed blackice-icecap
+8443/tcp  closed https-alt
+8554/tcp  closed rtsp-alt
+8888/tcp  closed sun-answerbook
+9000/tcp  closed cslistener
+34567/tcp closed dhanalakshmi
+37777/tcp closed unknown
+Service Info: Device: printer
+
+Nmap scan report for 172.16.2.212
+Host is up (0.086s latency).
+
+PORT      STATE    SERVICE         VERSION
+21/tcp    filtered ftp
+22/tcp    filtered ssh
+23/tcp    filtered telnet
+80/tcp    open     http            Apache httpd 2.4.58 ((Win64) OpenSSL/3.1.3 PHP/8.2.12)
+|_http-server-header: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+| http-headers: 
+|   Date: Fri, 04 Dec 2026 11:18:33 GMT
+|   Server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+|   Last-Modified: Sun, 19 Nov 2023 11:10:25 GMT
+|   ETag: "1443-60a7f6a8cca40"
+|   Accept-Ranges: bytes
+|   Content-Length: 5187
+|   Connection: close
+|   Content-Type: text/html
+|   
+|_  (Request type: HEAD)
+| http-title: Welcome to XAMPP
+|_Requested resource was http://172.16.2.212/dashboard/
+81/tcp    filtered hosts2-ns
+82/tcp    filtered xfer
+88/tcp    filtered kerberos-sec
+443/tcp   open     ssl/http        Apache httpd 2.4.58 ((Win64) OpenSSL/3.1.3 PHP/8.2.12)
+| ssl-cert: Subject: commonName=localhost
+| Issuer: commonName=localhost
+| Public Key type: rsa
+| Public Key bits: 1024
+| Signature Algorithm: sha1WithRSAEncryption
+| Not valid before: 2009-11-10T23:48:47
+| Not valid after:  2019-11-08T23:48:47
+| MD5:   a0a4 4cc9 9e84 b26f 9e63 9f9e d229 dee0
+|_SHA-1: b023 8c54 7a90 5bfa 119c 4e8b acca eacf 3649 1ff6
+|_http-server-header: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+| http-headers: 
+|   Date: Fri, 04 Dec 2026 11:18:33 GMT
+|   Server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+|   Last-Modified: Sun, 19 Nov 2023 11:10:25 GMT
+|   ETag: "1443-60a7f6a8cca40"
+|   Accept-Ranges: bytes
+|   Content-Length: 5187
+|   Connection: close
+|   Content-Type: text/html
+|   
+|_  (Request type: HEAD)
+| http-title: Welcome to XAMPP
+|_Requested resource was https://172.16.2.212/dashboard/
+554/tcp   filtered rtsp
+5000/tcp  filtered upnp
+5001/tcp  filtered commplex-link
+8000/tcp  filtered http-alt
+8001/tcp  filtered vcom-tunnel
+8080/tcp  filtered http-proxy
+8081/tcp  filtered blackice-icecap
+8443/tcp  filtered https-alt
+8554/tcp  filtered rtsp-alt
+8888/tcp  filtered sun-answerbook
+9000/tcp  filtered cslistener
+34567/tcp filtered dhanalakshmi
+37777/tcp filtered unknown
+
+Nmap scan report for 172.16.2.216
+Host is up (0.028s latency).
+
+PORT      STATE  SERVICE         VERSION
+21/tcp    closed ftp
+22/tcp    closed ssh
+23/tcp    closed telnet
+80/tcp    open   http            httpd/1.24.11.21
+|_http-server-header: httpd/1.24.11.21
+| http-headers: 
+|   Accept-Ranges: bytes
+|   Access-Control-Allow-Origin: *
+|   Connection: close
+|   Content-Length: 737
+|   Content-Type: text/html; charset=utf-8
+|   Date: Fri, 04 Dec 2026 11:18:32 GMT
+|   Etag: "673f0c16-2e1"
+|   Last-Modified: Thu, 21 Nov 2024 10:31:50 GMT
+|   Server: httpd/1.24.11.21
+|   
+|_  (Request type: HEAD)
+| fingerprint-strings: 
+|   FourOhFourRequest: 
+|     HTTP/1.1 404 Not Found
+|     Access-Control-Allow-Origin: *
+|     Connection: close
+|     Content-Length: 140
+|     Content-Type: text/html
+|     Date: Fri, 04 Dec 2026 11:08:50 GMT
+|     Server: httpd/1.24.11.21
+|     <!DOCTYPE html>
+|     <html>
+|     <head>
+|     <title>404 Not Found</title>
+|     </head>
+|     <body>
+|     <center><h1>404 Not Found</h1></center>
+|     <hr>
+|     </body>
+|     </html>
+|   GetRequest: 
+|     HTTP/1.1 200 OK
+|     Access-Control-Allow-Origin: *
+|     Connection: close
+|     Content-Length: 737
+|     Content-Type: text/html; charset=utf-8
+|     Date: Fri, 04 Dec 2026 11:08:49 GMT
+|     Etag: "673f0c16-2e1"
+|     Last-Modified: Thu, 21 Nov 2024 10:31:50 GMT
+|     Server: httpd/1.24.11.21
+|     <!DOCTYPE html><html lang=""><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="mylogo.png"><title>Creality</title><link href="static/js/chunk-2d0db81a.f53abaff.js" rel="prefetch"><link href="static/js/app.b05d1c1a.js" rel="preload" as="script"><link href="static/js/chunk-vendors.24d5716e.js" rel="preload" as="script"></head><body><noscript><strong>We're sorry but Creality doesn't work properly without JavaScript enabled. Please enable it to continue.</strong></noscript><div id="app"></div><script src="static/js/
+|   HTTPOptions: 
+|     HTTP/1.1 204 No Content
+|     Access-Control-Allow-Headers: Content-Type
+|     Access-Control-Allow-Methods: OPTIONS, HEAD, GET, POST, PUT, DELETE, PATCH
+|     Access-Control-Allow-Origin: *
+|     Connection: close
+|     Content-Length: 0
+|     Date: Fri, 04 Dec 2026 11:08:50 GMT
+|     Server: httpd/1.24.11.21
+|   OfficeScan: 
+|     HTTP/1.1 200 OK
+|     Access-Control-Allow-Origin: *
+|     Connection: keep-alive
+|     Content-Length: 737
+|     Content-Type: text/html; charset=utf-8
+|     Date: Fri, 04 Dec 2026 11:08:51 GMT
+|     Etag: "673f0c16-2e1"
+|     Last-Modified: Thu, 21 Nov 2024 10:31:50 GMT
+|     Server: httpd/1.24.11.21
+|_    <!DOCTYPE html><html lang=""><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="mylogo.png"><title>Creality</title><link href="static/js/chunk-2d0db81a.f53abaff.js" rel="prefetch"><link href="static/js/app.b05d1c1a.js" rel="preload" as="script"><link href="static/js/chunk-vendors.24d5716e.js" rel="preload" as="script"></head><body><noscript><strong>We're sorry but Creality doesn't work properly without JavaScript enabled. Please enable it to continue.</strong></noscript><div id="app"></div><script src="stati
+81/tcp    closed hosts2-ns
+82/tcp    closed xfer
+88/tcp    closed kerberos-sec
+443/tcp   closed https
+554/tcp   closed rtsp
+5000/tcp  closed upnp
+5001/tcp  closed commplex-link
+8000/tcp  closed http-alt
+8001/tcp  closed vcom-tunnel
+8080/tcp  closed http-proxy
+8081/tcp  closed blackice-icecap
+8443/tcp  closed https-alt
+8554/tcp  closed rtsp-alt
+8888/tcp  closed sun-answerbook
+9000/tcp  closed cslistener
+34567/tcp closed dhanalakshmi
+37777/tcp closed unknown
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port80-TCP:V=7.92%I=9%D=12/4%Time=6B129F43%P=x86_64-redhat-linux-gnu%r(
+SF:GetRequest,3E7,"HTTP/1\.1\x20200\x20OK\r\nAccess-Control-Allow-Origin:\
+SF:x20\*\r\nConnection:\x20close\r\nContent-Length:\x20737\r\nContent-Type
+SF::\x20text/html;\x20charset=utf-8\r\nDate:\x20Fri,\x2004\x20Dec\x202026\
+SF:x2011:08:49\x20GMT\r\nEtag:\x20\"673f0c16-2e1\"\r\nLast-Modified:\x20Th
+SF:u,\x2021\x20Nov\x202024\x2010:31:50\x20GMT\r\nServer:\x20httpd/1\.24\.1
+SF:1\.21\r\n\r\n<!DOCTYPE\x20html><html\x20lang=\"\"><head><meta\x20charse
+SF:t=\"utf-8\"><meta\x20http-equiv=\"X-UA-Compatible\"\x20content=\"IE=edg
+SF:e\"><meta\x20name=\"viewport\"\x20content=\"width=device-width,initial-
+SF:scale=1\"><link\x20rel=\"icon\"\x20href=\"mylogo\.png\"><title>Creality
+SF:</title><link\x20href=\"static/js/chunk-2d0db81a\.f53abaff\.js\"\x20rel
+SF:=\"prefetch\"><link\x20href=\"static/js/app\.b05d1c1a\.js\"\x20rel=\"pr
+SF:eload\"\x20as=\"script\"><link\x20href=\"static/js/chunk-vendors\.24d57
+SF:16e\.js\"\x20rel=\"preload\"\x20as=\"script\"></head><body><noscript><s
+SF:trong>We're\x20sorry\x20but\x20Creality\x20doesn't\x20work\x20properly\
+SF:x20without\x20JavaScript\x20enabled\.\x20Please\x20enable\x20it\x20to\x
+SF:20continue\.</strong></noscript><div\x20id=\"app\"></div><script\x20src
+SF:=\"static/js/")%r(HTTPOptions,118,"HTTP/1\.1\x20204\x20No\x20Content\r\
+SF:nAccess-Control-Allow-Headers:\x20Content-Type\r\nAccess-Control-Allow-
+SF:Methods:\x20OPTIONS,\x20HEAD,\x20GET,\x20POST,\x20PUT,\x20DELETE,\x20PA
+SF:TCH\r\nAccess-Control-Allow-Origin:\x20\*\r\nConnection:\x20close\r\nCo
+SF:ntent-Length:\x200\r\nDate:\x20Fri,\x2004\x20Dec\x202026\x2011:08:50\x2
+SF:0GMT\r\nServer:\x20httpd/1\.24\.11\.21\r\n\r\n")%r(FourOhFourRequest,14
+SF:6,"HTTP/1\.1\x20404\x20Not\x20Found\r\nAccess-Control-Allow-Origin:\x20
+SF:\*\r\nConnection:\x20close\r\nContent-Length:\x20140\r\nContent-Type:\x
+SF:20text/html\r\nDate:\x20Fri,\x2004\x20Dec\x202026\x2011:08:50\x20GMT\r\
+SF:nServer:\x20httpd/1\.24\.11\.21\r\n\r\n<!DOCTYPE\x20html>\n<html>\n<hea
+SF:d>\n\x20\x20<title>404\x20Not\x20Found</title>\n</head>\n<body>\n\x20\x
+SF:20<center><h1>404\x20Not\x20Found</h1></center>\n\x20\x20<hr>\n</body>\
+SF:n</html>")%r(OfficeScan,3EC,"HTTP/1\.1\x20200\x20OK\r\nAccess-Control-A
+SF:llow-Origin:\x20\*\r\nConnection:\x20keep-alive\r\nContent-Length:\x207
+SF:37\r\nContent-Type:\x20text/html;\x20charset=utf-8\r\nDate:\x20Fri,\x20
+SF:04\x20Dec\x202026\x2011:08:51\x20GMT\r\nEtag:\x20\"673f0c16-2e1\"\r\nLa
+SF:st-Modified:\x20Thu,\x2021\x20Nov\x202024\x2010:31:50\x20GMT\r\nServer:
+SF:\x20httpd/1\.24\.11\.21\r\n\r\n<!DOCTYPE\x20html><html\x20lang=\"\"><he
+SF:ad><meta\x20charset=\"utf-8\"><meta\x20http-equiv=\"X-UA-Compatible\"\x
+SF:20content=\"IE=edge\"><meta\x20name=\"viewport\"\x20content=\"width=dev
+SF:ice-width,initial-scale=1\"><link\x20rel=\"icon\"\x20href=\"mylogo\.png
+SF:\"><title>Creality</title><link\x20href=\"static/js/chunk-2d0db81a\.f53
+SF:abaff\.js\"\x20rel=\"prefetch\"><link\x20href=\"static/js/app\.b05d1c1a
+SF:\.js\"\x20rel=\"preload\"\x20as=\"script\"><link\x20href=\"static/js/ch
+SF:unk-vendors\.24d5716e\.js\"\x20rel=\"preload\"\x20as=\"script\"></head>
+SF:<body><noscript><strong>We're\x20sorry\x20but\x20Creality\x20doesn't\x2
+SF:0work\x20properly\x20without\x20JavaScript\x20enabled\.\x20Please\x20en
+SF:able\x20it\x20to\x20continue\.</strong></noscript><div\x20id=\"app\"></
+SF:div><script\x20src=\"stati");
+
+Nmap scan report for 172.16.3.44
+Host is up (0.025s latency).
+
+PORT      STATE  SERVICE         VERSION
+21/tcp    closed ftp
+22/tcp    closed ssh
+23/tcp    closed telnet
+80/tcp    open   http
+| fingerprint-strings: 
+|   FourOhFourRequest: 
+|     HTTP/1.0 404 Not Found
+|     Vary: Accept-Encoding
+|     X-Frame-Options: SAMEORIGIN
+|     Content-Type: text/html
+|     X-Content-Type-Options: nosniff
+|     Date: Fri, 04 Dec 2026 12:09:22 GMT
+|     Cache-Control: no-cache
+|     Content-Length: 223
+|     X-XSS-Protection: 1; mode=block
+|     Connection: close
+|     Accept-Ranges: bytes
+|     <!DOCTYPE html>
+|     <head>
+|     <title>Not Found</title>
+|     <link rel="shortcut icon" href="data:image/x-icon;," type="image/x-icon">
+|     </head>
+|     <body>
+|     <h2>Access Error: 404 -- Not Found</h2>
+|     <pre></pre>
+|     </body>
+|     </html>
+|   GetRequest: 
+|     HTTP/1.0 200 OK
+|     Vary: Accept-Encoding
+|     X-Frame-Options: SAMEORIGIN
+|     Content-Type: text/html
+|     X-Content-Type-Options: nosniff
+|     Date: Fri, 04 Dec 2026 12:09:17 GMT
+|     ETag: 1793294180
+|     Content-Length: 334
+|     X-XSS-Protection: 1; mode=block
+|     Last-Modified: Tue, 14 May 2024 12:30:13 GMT
+|     Connection: close
+|     Accept-Ranges: bytes
+|     <!doctype html><html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><meta http-equiv="pragma" content="no-cache"><meta http-equiv="cache-control" content="no-cache, must-revalidate"><meta http-equiv="expires" content="0"></head><body></body><script>document.location.href = "/doc/index.html";</script></html>
+|   HTTPOptions: 
+|     HTTP/1.0 405 Method Not Allowed
+|     Vary: Accept-Encoding
+|     X-Frame-Options: SAMEORIGIN
+|     Content-Type: text/html
+|     X-Content-Type-Options: nosniff
+|     Date: Fri, 04 Dec 2026 12:09:17 GMT
+|     Cache-Control: no-cache
+|     Content-Length: 241
+|     X-XSS-Protection: 1; mode=block
+|     Connection: close
+|     Accept-Ranges: bytes
+|     <!DOCTYPE html>
+|     <head>
+|     <title>Method Not Allowed</title>
+|     <link rel="shortcut icon" href="data:image/x-icon;," type="image/x-icon">
+|     </head>
+|     <body>
+|     <h2>Access Error: 405 -- Method Not Allowed</h2>
+|     <pre></pre>
+|     </body>
+|_    </html>
+| http-headers: 
+|   Vary: Accept-Encoding
+|   X-Frame-Options: SAMEORIGIN
+|   Content-Type: text/html
+|   X-Content-Type-Options: nosniff
+|   Date: Fri, 04 Dec 2026 12:18:39 GMT
+|   ETag: 1793294180
+|   Content-Length: 334
+|   X-XSS-Protection: 1; mode=block
+|   Last-Modified: Tue, 14 May 2024 12:30:13 GMT
+|   Connection: close
+|   Accept-Ranges: bytes
+|   
+|_  (Request type: HEAD)
+|_http-title: Site doesn't have a title (text/html).
+81/tcp    closed hosts2-ns
+82/tcp    closed xfer
+88/tcp    closed kerberos-sec
+443/tcp   open   ssl/https
+|_http-title: Site doesn't have a title (text/html).
+| http-headers: 
+|   Vary: Accept-Encoding
+|   X-Frame-Options: SAMEORIGIN
+|   Content-Type: text/html
+|   X-Content-Type-Options: nosniff
+|   Date: Fri, 04 Dec 2026 12:18:31 GMT
+|   ETag: 1793294180
+|   Content-Length: 334
+|   X-XSS-Protection: 1; mode=block
+|   Last-Modified: Tue, 14 May 2024 12:30:13 GMT
+|   Connection: close
+|   Accept-Ranges: bytes
+|   
+|_  (Request type: HEAD)
+| ssl-cert: Subject: commonName=9d620bc1c6c2d668bb3c97644abc28a6f237fed444f9c61c4e722df2/countryName=CN
+| Issuer: commonName=9d620bc1c6c2d668bb3c97644abc28a6f237fed444f9c61c4e722df2/countryName=CN
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2024-12-17T06:40:05
+| Not valid after:  2034-12-15T06:40:05
+| MD5:   d130 5f07 d3df 09da af1d 914d ea9d b797
+|_SHA-1: 777c 2dfe a71e a2d4 ba49 9577 f2c1 42f5 dcb3 7363
+| fingerprint-strings: 
+|   FourOhFourRequest: 
+|     HTTP/1.0 404 Not Found
+|     Vary: Accept-Encoding
+|     X-Frame-Options: SAMEORIGIN
+|     Content-Type: text/html
+|     X-Content-Type-Options: nosniff
+|     Date: Fri, 04 Dec 2026 12:10:31 GMT
+|     Cache-Control: no-cache
+|     Content-Length: 223
+|     X-XSS-Protection: 1; mode=block
+|     Connection: close
+|     Accept-Ranges: bytes
+|     <!DOCTYPE html>
+|     <head>
+|     <title>Not Found</title>
+|     <link rel="shortcut icon" href="data:image/x-icon;," type="image/x-icon">
+|     </head>
+|     <body>
+|     <h2>Access Error: 404 -- Not Found</h2>
+|     <pre></pre>
+|     </body>
+|     </html>
+|   GetRequest: 
+|     HTTP/1.0 200 OK
+|     Vary: Accept-Encoding
+|     X-Frame-Options: SAMEORIGIN
+|     Content-Type: text/html
+|     X-Content-Type-Options: nosniff
+|     Date: Fri, 04 Dec 2026 12:10:31 GMT
+|     ETag: 1793294180
+|     Content-Length: 334
+|     X-XSS-Protection: 1; mode=block
+|     Last-Modified: Tue, 14 May 2024 12:30:13 GMT
+|     Connection: close
+|     Accept-Ranges: bytes
+|     <!doctype html><html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><meta http-equiv="pragma" content="no-cache"><meta http-equiv="cache-control" content="no-cache, must-revalidate"><meta http-equiv="expires" content="0"></head><body></body><script>document.location.href = "/doc/index.html";</script></html>
+|   HTTPOptions: 
+|     HTTP/1.0 405 Method Not Allowed
+|     Vary: Accept-Encoding
+|     X-Frame-Options: SAMEORIGIN
+|     Content-Type: text/html
+|     X-Content-Type-Options: nosniff
+|     Date: Fri, 04 Dec 2026 12:10:31 GMT
+|     Cache-Control: no-cache
+|     Content-Length: 241
+|     X-XSS-Protection: 1; mode=block
+|     Connection: close
+|     Accept-Ranges: bytes
+|     <!DOCTYPE html>
+|     <head>
+|     <title>Method Not Allowed</title>
+|     <link rel="shortcut icon" href="data:image/x-icon;," type="image/x-icon">
+|     </head>
+|     <body>
+|     <h2>Access Error: 405 -- Method Not Allowed</h2>
+|     <pre></pre>
+|     </body>
+|_    </html>
+554/tcp   open   rtsp            Apple AirTunes rtspd
+|_rtsp-methods: ERROR: Script execution failed (use -d to debug)
+5000/tcp  closed upnp
+5001/tcp  closed commplex-link
+8000/tcp  open   ipcam           Hikvision IPCam control port
+8001/tcp  closed vcom-tunnel
+8080/tcp  closed http-proxy
+8081/tcp  closed blackice-icecap
+8443/tcp  open   ssl/ipcam       Hikvision IPCam control port
+| ssl-cert: Subject: commonName=9d620bc1c6c2d668bb3c97644abc28a6f237fed444f9c61c4e722df2/countryName=CN
+| Issuer: commonName=9d620bc1c6c2d668bb3c97644abc28a6f237fed444f9c61c4e722df2/countryName=CN
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2024-12-17T06:40:05
+| Not valid after:  2034-12-15T06:40:05
+| MD5:   d130 5f07 d3df 09da af1d 914d ea9d b797
+|_SHA-1: 777c 2dfe a71e a2d4 ba49 9577 f2c1 42f5 dcb3 7363
+8554/tcp  closed rtsp-alt
+8888/tcp  closed sun-answerbook
+9000/tcp  closed cslistener
+34567/tcp closed dhanalakshmi
+37777/tcp closed unknown
+2 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port80-TCP:V=7.92%I=9%D=12/4%Time=6B129F5D%P=x86_64-redhat-linux-gnu%r(
+SF:GetRequest,293,"HTTP/1\.0\x20200\x20OK\r\nVary:\x20Accept-Encoding\r\nX
+SF:-Frame-Options:\x20SAMEORIGIN\r\nContent-Type:\x20text/html\r\nX-Conten
+SF:t-Type-Options:\x20nosniff\r\nDate:\x20Fri,\x2004\x20Dec\x202026\x2012:
+SF:09:17\x20GMT\r\nETag:\x201793294180\r\nContent-Length:\x20334\r\nX-XSS-
+SF:Protection:\x201;\x20mode=block\r\nLast-Modified:\x20Tue,\x2014\x20May\
+SF:x202024\x2012:30:13\x20GMT\r\nConnection:\x20close\r\nAccept-Ranges:\x2
+SF:0bytes\r\n\r\n<!doctype\x20html><html><head><meta\x20http-equiv=\"Conte
+SF:nt-Type\"\x20content=\"text/html;\x20charset=utf-8\"><meta\x20http-equi
+SF:v=\"pragma\"\x20content=\"no-cache\"><meta\x20http-equiv=\"cache-contro
+SF:l\"\x20content=\"no-cache,\x20must-revalidate\"><meta\x20http-equiv=\"e
+SF:xpires\"\x20content=\"0\"></head><body></body><script>document\.locatio
+SF:n\.href\x20=\x20\"/doc/index\.html\";</script></html>")%r(HTTPOptions,2
+SF:1F,"HTTP/1\.0\x20405\x20Method\x20Not\x20Allowed\r\nVary:\x20Accept-Enc
+SF:oding\r\nX-Frame-Options:\x20SAMEORIGIN\r\nContent-Type:\x20text/html\r
+SF:\nX-Content-Type-Options:\x20nosniff\r\nDate:\x20Fri,\x2004\x20Dec\x202
+SF:026\x2012:09:17\x20GMT\r\nCache-Control:\x20no-cache\r\nContent-Length:
+SF:\x20241\r\nX-XSS-Protection:\x201;\x20mode=block\r\nConnection:\x20clos
+SF:e\r\nAccept-Ranges:\x20bytes\r\n\r\n<!DOCTYPE\x20html>\r\n<head>\r\n\x2
+SF:0\x20\x20\x20<title>Method\x20Not\x20Allowed</title>\r\n\x20\x20\x20\x2
+SF:0<link\x20rel=\"shortcut\x20icon\"\x20href=\"data:image/x-icon;,\"\x20t
+SF:ype=\"image/x-icon\">\r\n</head>\r\n<body>\r\n<h2>Access\x20Error:\x204
+SF:05\x20--\x20Method\x20Not\x20Allowed</h2>\r\n<pre></pre>\r\n</body>\r\n
+SF:</html>\r\n")%r(FourOhFourRequest,204,"HTTP/1\.0\x20404\x20Not\x20Found
+SF:\r\nVary:\x20Accept-Encoding\r\nX-Frame-Options:\x20SAMEORIGIN\r\nConte
+SF:nt-Type:\x20text/html\r\nX-Content-Type-Options:\x20nosniff\r\nDate:\x2
+SF:0Fri,\x2004\x20Dec\x202026\x2012:09:22\x20GMT\r\nCache-Control:\x20no-c
+SF:ache\r\nContent-Length:\x20223\r\nX-XSS-Protection:\x201;\x20mode=block
+SF:\r\nConnection:\x20close\r\nAccept-Ranges:\x20bytes\r\n\r\n<!DOCTYPE\x2
+SF:0html>\r\n<head>\r\n\x20\x20\x20\x20<title>Not\x20Found</title>\r\n\x20
+SF:\x20\x20\x20<link\x20rel=\"shortcut\x20icon\"\x20href=\"data:image/x-ic
+SF:on;,\"\x20type=\"image/x-icon\">\r\n</head>\r\n<body>\r\n<h2>Access\x20
+SF:Error:\x20404\x20--\x20Not\x20Found</h2>\r\n<pre></pre>\r\n</body>\r\n<
+SF:/html>\r\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port443-TCP:V=7.92%T=SSL%I=9%D=12/4%Time=6B129FA7%P=x86_64-redhat-linux
+SF:-gnu%r(GetRequest,293,"HTTP/1\.0\x20200\x20OK\r\nVary:\x20Accept-Encodi
+SF:ng\r\nX-Frame-Options:\x20SAMEORIGIN\r\nContent-Type:\x20text/html\r\nX
+SF:-Content-Type-Options:\x20nosniff\r\nDate:\x20Fri,\x2004\x20Dec\x202026
+SF:\x2012:10:31\x20GMT\r\nETag:\x201793294180\r\nContent-Length:\x20334\r\
+SF:nX-XSS-Protection:\x201;\x20mode=block\r\nLast-Modified:\x20Tue,\x2014\
+SF:x20May\x202024\x2012:30:13\x20GMT\r\nConnection:\x20close\r\nAccept-Ran
+SF:ges:\x20bytes\r\n\r\n<!doctype\x20html><html><head><meta\x20http-equiv=
+SF:\"Content-Type\"\x20content=\"text/html;\x20charset=utf-8\"><meta\x20ht
+SF:tp-equiv=\"pragma\"\x20content=\"no-cache\"><meta\x20http-equiv=\"cache
+SF:-control\"\x20content=\"no-cache,\x20must-revalidate\"><meta\x20http-eq
+SF:uiv=\"expires\"\x20content=\"0\"></head><body></body><script>document\.
+SF:location\.href\x20=\x20\"/doc/index\.html\";</script></html>")%r(HTTPOp
+SF:tions,21F,"HTTP/1\.0\x20405\x20Method\x20Not\x20Allowed\r\nVary:\x20Acc
+SF:ept-Encoding\r\nX-Frame-Options:\x20SAMEORIGIN\r\nContent-Type:\x20text
+SF:/html\r\nX-Content-Type-Options:\x20nosniff\r\nDate:\x20Fri,\x2004\x20D
+SF:ec\x202026\x2012:10:31\x20GMT\r\nCache-Control:\x20no-cache\r\nContent-
+SF:Length:\x20241\r\nX-XSS-Protection:\x201;\x20mode=block\r\nConnection:\
+SF:x20close\r\nAccept-Ranges:\x20bytes\r\n\r\n<!DOCTYPE\x20html>\r\n<head>
+SF:\r\n\x20\x20\x20\x20<title>Method\x20Not\x20Allowed</title>\r\n\x20\x20
+SF:\x20\x20<link\x20rel=\"shortcut\x20icon\"\x20href=\"data:image/x-icon;,
+SF:\"\x20type=\"image/x-icon\">\r\n</head>\r\n<body>\r\n<h2>Access\x20Erro
+SF:r:\x20405\x20--\x20Method\x20Not\x20Allowed</h2>\r\n<pre></pre>\r\n</bo
+SF:dy>\r\n</html>\r\n")%r(FourOhFourRequest,204,"HTTP/1\.0\x20404\x20Not\x
+SF:20Found\r\nVary:\x20Accept-Encoding\r\nX-Frame-Options:\x20SAMEORIGIN\r
+SF:\nContent-Type:\x20text/html\r\nX-Content-Type-Options:\x20nosniff\r\nD
+SF:ate:\x20Fri,\x2004\x20Dec\x202026\x2012:10:31\x20GMT\r\nCache-Control:\
+SF:x20no-cache\r\nContent-Length:\x20223\r\nX-XSS-Protection:\x201;\x20mod
+SF:e=block\r\nConnection:\x20close\r\nAccept-Ranges:\x20bytes\r\n\r\n<!DOC
+SF:TYPE\x20html>\r\n<head>\r\n\x20\x20\x20\x20<title>Not\x20Found</title>\
+SF:r\n\x20\x20\x20\x20<link\x20rel=\"shortcut\x20icon\"\x20href=\"data:ima
+SF:ge/x-icon;,\"\x20type=\"image/x-icon\">\r\n</head>\r\n<body>\r\n<h2>Acc
+SF:ess\x20Error:\x20404\x20--\x20Not\x20Found</h2>\r\n<pre></pre>\r\n</bod
+SF:y>\r\n</html>\r\n");
+Service Info: OS: Mac OS X; CPE: cpe:/o:apple:mac_os_x
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Fri Dec  4 11:19:36 2026 -- 33 IP addresses (33 hosts up) scanned in 876.11 seconds

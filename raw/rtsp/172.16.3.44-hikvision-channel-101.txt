@@ -1,0 +1,4 @@
+RTSP/1.0 401 Unauthorized
+CSeq: 1
+WWW-Authenticate: Digest realm="fd853e8aac950157c103b3b3", nonce="1758ea373", algorithm="MD5"
+

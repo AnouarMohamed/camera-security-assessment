@@ -1,0 +1,11 @@
+HTTP/1.1 200 OK
+Vary: Accept-Encoding
+X-Frame-Options: SAMEORIGIN
+Content-Type: application/xml; charset="UTF-8"
+X-Content-Type-Options: nosniff
+Date: Fri, 04 Dec 2026 12:08:21 GMT
+Content-Length: 1132
+X-XSS-Protection: 1; mode=block
+Connection: Keep-Alive
+Accept-Ranges: bytes
+

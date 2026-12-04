@@ -1,0 +1,309 @@
+{
+  "method": "SSDP M-SEARCH for ssdp:all",
+  "destination": "239.255.255.250:1900/udp",
+  "response_count": 13,
+  "devices": [
+    {
+      "source_ip": "172.16.3.44",
+      "source_port": 51848,
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": {
+        "CACHE-CONTROL": "max-age=3600",
+        "DATE": "Fri, 04 Dec 2026 12:03:53 GMT",
+        "EXT": "",
+        "LOCATION": "http://172.16.3.44:80/upnpdevicedesc.xml",
+        "OPT": "\"http://schemas.upnp.org/upnp/1/0/\"; ns=01",
+        "01-NLS": "b519cfa6-ee60-11f1-8517-e15c618097e7",
+        "SERVER": "Linux/4.19.148, UPnP/1.0, Portable SDK for UPnP devices/1.6.18",
+        "X-USER-AGENT": "redsonic",
+        "ST": "upnp:rootdevice",
+        "USN": "uuid:48464731-3337-3232-3139-DC07F851E481::upnp:rootdevice"
+      }
+    },
+    {
+      "source_ip": "172.16.3.44",
+      "source_port": 51848,
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": {
+        "CACHE-CONTROL": "max-age=3600",
+        "DATE": "Fri, 04 Dec 2026 12:03:53 GMT",
+        "EXT": "",
+        "LOCATION": "http://172.16.3.44:80/upnpdevicedesc.xml",
+        "OPT": "\"http://schemas.upnp.org/upnp/1/0/\"; ns=01",
+        "01-NLS": "b519cfa6-ee60-11f1-8517-e15c618097e7",
+        "SERVER": "Linux/4.19.148, UPnP/1.0, Portable SDK for UPnP devices/1.6.18",
+        "X-USER-AGENT": "redsonic",
+        "ST": "uuid:48464731-3337-3232-3139-DC07F851E481",
+        "USN": "uuid:48464731-3337-3232-3139-DC07F851E481"
+      }
+    },
+    {
+      "source_ip": "172.16.3.44",
+      "source_port": 51848,
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": {
+        "CACHE-CONTROL": "max-age=3600",
+        "DATE": "Fri, 04 Dec 2026 12:03:53 GMT",
+        "EXT": "",
+        "LOCATION": "http://172.16.3.44:80/upnpdevicedesc.xml",
+        "OPT": "\"http://schemas.upnp.org/upnp/1/0/\"; ns=01",
+        "01-NLS": "b519cfa6-ee60-11f1-8517-e15c618097e7",
+        "SERVER": "Linux/4.19.148, UPnP/1.0, Portable SDK for UPnP devices/1.6.18",
+        "X-USER-AGENT": "redsonic",
+        "ST": "urn:schemas-upnp-org:device:EmbeddedNetDevice:1",
+        "USN": "uuid:48464731-3337-3232-3139-DC07F851E481::urn:schemas-upnp-org:device:EmbeddedNetDevice:1"
+      }
+    },
+    {
+      "source_ip": "172.16.3.44",
+      "source_port": 36761,
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": {
+        "CACHE-CONTROL": "max-age=3600",
+        "DATE": "Fri, 04 Dec 2026 12:03:53 GMT",
+        "EXT": "",
+        "LOCATION": "http://172.16.3.44:80/upnpdevicedesc.xml",
+        "OPT": "\"http://schemas.upnp.org/upnp/1/0/\"; ns=01",
+        "01-NLS": "b519cfa6-ee60-11f1-8517-e15c618097e7",
+        "SERVER": "Linux/4.19.148, UPnP/1.0, Portable SDK for UPnP devices/1.6.18",
+        "X-USER-AGENT": "redsonic",
+        "ST": "urn:schemas-upnp-org:service:EmbeddedNetDeviceControl:1",
+        "USN": "uuid:48464731-3337-3232-3139-DC07F851E481::urn:schemas-upnp-org:service:EmbeddedNetDeviceControl:1"
+      }
+    },
+    {
+      "source_ip": "172.16.3.117",
+      "source_port": 56196,
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": {
+        "CACHE-CONTROL": "max-age=1800",
+        "DATE": "Fri, 04 Dec 2026 11:03:52 GMT",
+        "EXT": "",
+        "LOCATION": "http://172.16.3.117:8008/ssdp/device-desc.xml",
+        "OPT": "\"http://schemas.upnp.org/upnp/1/0/\"; ns=01",
+        "01-NLS": "cf597a00-1dd1-11b2-b7b2-debd88e12933",
+        "SERVER": "Linux/5.15.180-android14-11-g33712552e259-dirty, UPnP/1.0, Chromecast/1.6.18",
+        "X-USER-AGENT": "redsonic",
+        "ST": "upnp:rootdevice",
+        "USN": "uuid:f7a1a237-c52b-6e35-f36a-c7f7a5f47e15::upnp:rootdevice",
+        "BOOTID.UPNP.ORG": "0",
+        "CONFIGID.UPNP.ORG": "2"
+      }
+    },
+    {
+      "source_ip": "172.16.3.117",
+      "source_port": 56196,
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": {
+        "CACHE-CONTROL": "max-age=1800",
+        "DATE": "Fri, 04 Dec 2026 11:03:52 GMT",
+        "EXT": "",
+        "LOCATION": "http://172.16.3.117:8008/ssdp/device-desc.xml",
+        "OPT": "\"http://schemas.upnp.org/upnp/1/0/\"; ns=01",
+        "01-NLS": "cf597a00-1dd1-11b2-b7b2-debd88e12933",
+        "SERVER": "Linux/5.15.180-android14-11-g33712552e259-dirty, UPnP/1.0, Chromecast/1.6.18",
+        "X-USER-AGENT": "redsonic",
+        "ST": "uuid:f7a1a237-c52b-6e35-f36a-c7f7a5f47e15",
+        "USN": "uuid:f7a1a237-c52b-6e35-f36a-c7f7a5f47e15",
+        "BOOTID.UPNP.ORG": "0",
+        "CONFIGID.UPNP.ORG": "2"
+      }
+    },
+    {
+      "source_ip": "172.16.3.117",
+      "source_port": 56196,
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": {
+        "CACHE-CONTROL": "max-age=1800",
+        "DATE": "Fri, 04 Dec 2026 11:03:52 GMT",
+        "EXT": "",
+        "LOCATION": "http://172.16.3.117:8008/ssdp/device-desc.xml",
+        "OPT": "\"http://schemas.upnp.org/upnp/1/0/\"; ns=01",
+        "01-NLS": "cf597a00-1dd1-11b2-b7b2-debd88e12933",
+        "SERVER": "Linux/5.15.180-android14-11-g33712552e259-dirty, UPnP/1.0, Chromecast/1.6.18",
+        "X-USER-AGENT": "redsonic",
+        "ST": "urn:dial-multiscreen-org:device:dial:1",
+        "USN": "uuid:f7a1a237-c52b-6e35-f36a-c7f7a5f47e15::urn:dial-multiscreen-org:device:dial:1",
+        "BOOTID.UPNP.ORG": "0",
+        "CONFIGID.UPNP.ORG": "2"
+      }
+    },
+    {
+      "source_ip": "172.16.3.117",
+      "source_port": 60429,
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": {
+        "CACHE-CONTROL": "max-age=1800",
+        "DATE": "Fri, 04 Dec 2026 11:03:52 GMT",
+        "EXT": "",
+        "LOCATION": "http://172.16.3.117:8008/ssdp/device-desc.xml",
+        "OPT": "\"http://schemas.upnp.org/upnp/1/0/\"; ns=01",
+        "01-NLS": "cf597a00-1dd1-11b2-b7b2-debd88e12933",
+        "SERVER": "Linux/5.15.180-android14-11-g33712552e259-dirty, UPnP/1.0, Chromecast/1.6.18",
+        "X-USER-AGENT": "redsonic",
+        "ST": "urn:dial-multiscreen-org:service:dial:1",
+        "USN": "uuid:f7a1a237-c52b-6e35-f36a-c7f7a5f47e15::urn:dial-multiscreen-org:service:dial:1",
+        "BOOTID.UPNP.ORG": "0",
+        "CONFIGID.UPNP.ORG": "2"
+      }
+    },
+    {
+      "source_ip": "172.16.2.97",
+      "source_port": 46345,
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": {
+        "CACHE-CONTROL": "max-age=1800",
+        "DATE": "Fri, 04 Dec 2026 11:03:54 GMT",
+        "EXT": "",
+        "LOCATION": "http://172.16.2.97:8008/ssdp/device-desc.xml",
+        "OPT": "\"http://schemas.upnp.org/upnp/1/0/\"; ns=01",
+        "01-NLS": "51d7d6fc-1dd2-11b2-846c-a007daa97b25",
+        "SERVER": "Linux/5.15.180-android14-11-g33712552e259-dirty, UPnP/1.0, Chromecast/1.6.18",
+        "X-USER-AGENT": "redsonic",
+        "ST": "upnp:rootdevice",
+        "USN": "uuid:ca4aa345-51db-8fce-d1ad-76bd8c61b9cd::upnp:rootdevice",
+        "BOOTID.UPNP.ORG": "0",
+        "CONFIGID.UPNP.ORG": "2"
+      }
+    },
+    {
+      "source_ip": "172.16.2.97",
+      "source_port": 46345,
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": {
+        "CACHE-CONTROL": "max-age=1800",
+        "DATE": "Fri, 04 Dec 2026 11:03:54 GMT",
+        "EXT": "",
+        "LOCATION": "http://172.16.2.97:8008/ssdp/device-desc.xml",
+        "OPT": "\"http://schemas.upnp.org/upnp/1/0/\"; ns=01",
+        "01-NLS": "51d7d6fc-1dd2-11b2-846c-a007daa97b25",
+        "SERVER": "Linux/5.15.180-android14-11-g33712552e259-dirty, UPnP/1.0, Chromecast/1.6.18",
+        "X-USER-AGENT": "redsonic",
+        "ST": "uuid:ca4aa345-51db-8fce-d1ad-76bd8c61b9cd",
+        "USN": "uuid:ca4aa345-51db-8fce-d1ad-76bd8c61b9cd",
+        "BOOTID.UPNP.ORG": "0",
+        "CONFIGID.UPNP.ORG": "2"
+      }
+    },
+    {
+      "source_ip": "172.16.2.97",
+      "source_port": 46345,
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": {
+        "CACHE-CONTROL": "max-age=1800",
+        "DATE": "Fri, 04 Dec 2026 11:03:54 GMT",
+        "EXT": "",
+        "LOCATION": "http://172.16.2.97:8008/ssdp/device-desc.xml",
+        "OPT": "\"http://schemas.upnp.org/upnp/1/0/\"; ns=01",
+        "01-NLS": "51d7d6fc-1dd2-11b2-846c-a007daa97b25",
+        "SERVER": "Linux/5.15.180-android14-11-g33712552e259-dirty, UPnP/1.0, Chromecast/1.6.18",
+        "X-USER-AGENT": "redsonic",
+        "ST": "urn:dial-multiscreen-org:device:dial:1",
+        "USN": "uuid:ca4aa345-51db-8fce-d1ad-76bd8c61b9cd::urn:dial-multiscreen-org:device:dial:1",
+        "BOOTID.UPNP.ORG": "0",
+        "CONFIGID.UPNP.ORG": "2"
+      }
+    },
+    {
+      "source_ip": "172.16.2.97",
+      "source_port": 60203,
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": {
+        "CACHE-CONTROL": "max-age=1800",
+        "DATE": "Fri, 04 Dec 2026 11:03:54 GMT",
+        "EXT": "",
+        "LOCATION": "http://172.16.2.97:8008/ssdp/device-desc.xml",
+        "OPT": "\"http://schemas.upnp.org/upnp/1/0/\"; ns=01",
+        "01-NLS": "51d7d6fc-1dd2-11b2-846c-a007daa97b25",
+        "SERVER": "Linux/5.15.180-android14-11-g33712552e259-dirty, UPnP/1.0, Chromecast/1.6.18",
+        "X-USER-AGENT": "redsonic",
+        "ST": "urn:dial-multiscreen-org:service:dial:1",
+        "USN": "uuid:ca4aa345-51db-8fce-d1ad-76bd8c61b9cd::urn:dial-multiscreen-org:service:dial:1",
+        "BOOTID.UPNP.ORG": "0",
+        "CONFIGID.UPNP.ORG": "2"
+      }
+    },
+    {
+      "source_ip": "172.16.1.180",
+      "source_port": 1900,
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": {
+        "CACHE-CONTROL": "max-age = 1200",
+        "EXT": "",
+        "LOCATION": "http://172.16.1.180:60182",
+        "SERVER": "Windows/10.0.26300 UPnP/1.1 uTorrent(client)(native)/360",
+        "ST": "ut:client:service:pairing",
+        "USN": "uuid:0b44159a-1ab0-ee11-b682-bcf4d4d61938",
+        "FRIENDLYNAME": "DESKTOP-013K5UF",
+        "HH": "a-uatSvC2JRjb2h5"
+      }
+    }
+  ],
+  "raw_responses": [
+    {
+      "source_ip": "172.16.3.44",
+      "source_port": 51848,
+      "text": "HTTP/1.1 200 OK\r\nCACHE-CONTROL: max-age=3600\r\nDATE: Fri, 04 Dec 2026 12:03:53 GMT\r\nEXT:\r\nLOCATION: http://172.16.3.44:80/upnpdevicedesc.xml\r\nOPT: \"http://schemas.upnp.org/upnp/1/0/\"; ns=01\r\n01-NLS: b519cfa6-ee60-11f1-8517-e15c618097e7\r\nSERVER: Linux/4.19.148, UPnP/1.0, Portable SDK for UPnP devices/1.6.18\r\nX-User-Agent: redsonic\r\nST: upnp:rootdevice\r\nUSN: uuid:48464731-3337-3232-3139-DC07F851E481::upnp:rootdevice\r\n\r\n"
+    },
+    {
+      "source_ip": "172.16.3.44",
+      "source_port": 51848,
+      "text": "HTTP/1.1 200 OK\r\nCACHE-CONTROL: max-age=3600\r\nDATE: Fri, 04 Dec 2026 12:03:53 GMT\r\nEXT:\r\nLOCATION: http://172.16.3.44:80/upnpdevicedesc.xml\r\nOPT: \"http://schemas.upnp.org/upnp/1/0/\"; ns=01\r\n01-NLS: b519cfa6-ee60-11f1-8517-e15c618097e7\r\nSERVER: Linux/4.19.148, UPnP/1.0, Portable SDK for UPnP devices/1.6.18\r\nX-User-Agent: redsonic\r\nST: uuid:48464731-3337-3232-3139-DC07F851E481\r\nUSN: uuid:48464731-3337-3232-3139-DC07F851E481\r\n\r\n"
+    },
+    {
+      "source_ip": "172.16.3.44",
+      "source_port": 51848,
+      "text": "HTTP/1.1 200 OK\r\nCACHE-CONTROL: max-age=3600\r\nDATE: Fri, 04 Dec 2026 12:03:53 GMT\r\nEXT:\r\nLOCATION: http://172.16.3.44:80/upnpdevicedesc.xml\r\nOPT: \"http://schemas.upnp.org/upnp/1/0/\"; ns=01\r\n01-NLS: b519cfa6-ee60-11f1-8517-e15c618097e7\r\nSERVER: Linux/4.19.148, UPnP/1.0, Portable SDK for UPnP devices/1.6.18\r\nX-User-Agent: redsonic\r\nST: urn:schemas-upnp-org:device:EmbeddedNetDevice:1\r\nUSN: uuid:48464731-3337-3232-3139-DC07F851E481::urn:schemas-upnp-org:device:EmbeddedNetDevice:1\r\n\r\n"
+    },
+    {
+      "source_ip": "172.16.3.44",
+      "source_port": 36761,
+      "text": "HTTP/1.1 200 OK\r\nCACHE-CONTROL: max-age=3600\r\nDATE: Fri, 04 Dec 2026 12:03:53 GMT\r\nEXT:\r\nLOCATION: http://172.16.3.44:80/upnpdevicedesc.xml\r\nOPT: \"http://schemas.upnp.org/upnp/1/0/\"; ns=01\r\n01-NLS: b519cfa6-ee60-11f1-8517-e15c618097e7\r\nSERVER: Linux/4.19.148, UPnP/1.0, Portable SDK for UPnP devices/1.6.18\r\nX-User-Agent: redsonic\r\nST: urn:schemas-upnp-org:service:EmbeddedNetDeviceControl:1\r\nUSN: uuid:48464731-3337-3232-3139-DC07F851E481::urn:schemas-upnp-org:service:EmbeddedNetDeviceControl:1\r\n\r\n"
+    },
+    {
+      "source_ip": "172.16.3.117",
+      "source_port": 56196,
+      "text": "HTTP/1.1 200 OK\r\nCACHE-CONTROL: max-age=1800\r\nDATE: Fri, 04 Dec 2026 11:03:52 GMT\r\nEXT:\r\nLOCATION: http://172.16.3.117:8008/ssdp/device-desc.xml\r\nOPT: \"http://schemas.upnp.org/upnp/1/0/\"; ns=01\r\n01-NLS: cf597a00-1dd1-11b2-b7b2-debd88e12933\r\nSERVER: Linux/5.15.180-android14-11-g33712552e259-dirty, UPnP/1.0, Chromecast/1.6.18\r\nX-User-Agent: redsonic\r\nST: upnp:rootdevice\r\nUSN: uuid:f7a1a237-c52b-6e35-f36a-c7f7a5f47e15::upnp:rootdevice\r\nBOOTID.UPNP.ORG: 0\r\nCONFIGID.UPNP.ORG: 2\r\n\r\n"
+    },
+    {
+      "source_ip": "172.16.3.117",
+      "source_port": 56196,
+      "text": "HTTP/1.1 200 OK\r\nCACHE-CONTROL: max-age=1800\r\nDATE: Fri, 04 Dec 2026 11:03:52 GMT\r\nEXT:\r\nLOCATION: http://172.16.3.117:8008/ssdp/device-desc.xml\r\nOPT: \"http://schemas.upnp.org/upnp/1/0/\"; ns=01\r\n01-NLS: cf597a00-1dd1-11b2-b7b2-debd88e12933\r\nSERVER: Linux/5.15.180-android14-11-g33712552e259-dirty, UPnP/1.0, Chromecast/1.6.18\r\nX-User-Agent: redsonic\r\nST: uuid:f7a1a237-c52b-6e35-f36a-c7f7a5f47e15\r\nUSN: uuid:f7a1a237-c52b-6e35-f36a-c7f7a5f47e15\r\nBOOTID.UPNP.ORG: 0\r\nCONFIGID.UPNP.ORG: 2\r\n\r\n"
+    },
+    {
+      "source_ip": "172.16.3.117",
+      "source_port": 56196,
+      "text": "HTTP/1.1 200 OK\r\nCACHE-CONTROL: max-age=1800\r\nDATE: Fri, 04 Dec 2026 11:03:52 GMT\r\nEXT:\r\nLOCATION: http://172.16.3.117:8008/ssdp/device-desc.xml\r\nOPT: \"http://schemas.upnp.org/upnp/1/0/\"; ns=01\r\n01-NLS: cf597a00-1dd1-11b2-b7b2-debd88e12933\r\nSERVER: Linux/5.15.180-android14-11-g33712552e259-dirty, UPnP/1.0, Chromecast/1.6.18\r\nX-User-Agent: redsonic\r\nST: urn:dial-multiscreen-org:device:dial:1\r\nUSN: uuid:f7a1a237-c52b-6e35-f36a-c7f7a5f47e15::urn:dial-multiscreen-org:device:dial:1\r\nBOOTID.UPNP.ORG: 0\r\nCONFIGID.UPNP.ORG: 2\r\n\r\n"
+    },
+    {
+      "source_ip": "172.16.3.117",
+      "source_port": 60429,
+      "text": "HTTP/1.1 200 OK\r\nCACHE-CONTROL: max-age=1800\r\nDATE: Fri, 04 Dec 2026 11:03:52 GMT\r\nEXT:\r\nLOCATION: http://172.16.3.117:8008/ssdp/device-desc.xml\r\nOPT: \"http://schemas.upnp.org/upnp/1/0/\"; ns=01\r\n01-NLS: cf597a00-1dd1-11b2-b7b2-debd88e12933\r\nSERVER: Linux/5.15.180-android14-11-g33712552e259-dirty, UPnP/1.0, Chromecast/1.6.18\r\nX-User-Agent: redsonic\r\nST: urn:dial-multiscreen-org:service:dial:1\r\nUSN: uuid:f7a1a237-c52b-6e35-f36a-c7f7a5f47e15::urn:dial-multiscreen-org:service:dial:1\r\nBOOTID.UPNP.ORG: 0\r\nCONFIGID.UPNP.ORG: 2\r\n\r\n"
+    },
+    {
+      "source_ip": "172.16.2.97",
+      "source_port": 46345,
+      "text": "HTTP/1.1 200 OK\r\nCACHE-CONTROL: max-age=1800\r\nDATE: Fri, 04 Dec 2026 11:03:54 GMT\r\nEXT:\r\nLOCATION: http://172.16.2.97:8008/ssdp/device-desc.xml\r\nOPT: \"http://schemas.upnp.org/upnp/1/0/\"; ns=01\r\n01-NLS: 51d7d6fc-1dd2-11b2-846c-a007daa97b25\r\nSERVER: Linux/5.15.180-android14-11-g33712552e259-dirty, UPnP/1.0, Chromecast/1.6.18\r\nX-User-Agent: redsonic\r\nST: upnp:rootdevice\r\nUSN: uuid:ca4aa345-51db-8fce-d1ad-76bd8c61b9cd::upnp:rootdevice\r\nBOOTID.UPNP.ORG: 0\r\nCONFIGID.UPNP.ORG: 2\r\n\r\n"
+    },
+    {
+      "source_ip": "172.16.2.97",
+      "source_port": 46345,
+      "text": "HTTP/1.1 200 OK\r\nCACHE-CONTROL: max-age=1800\r\nDATE: Fri, 04 Dec 2026 11:03:54 GMT\r\nEXT:\r\nLOCATION: http://172.16.2.97:8008/ssdp/device-desc.xml\r\nOPT: \"http://schemas.upnp.org/upnp/1/0/\"; ns=01\r\n01-NLS: 51d7d6fc-1dd2-11b2-846c-a007daa97b25\r\nSERVER: Linux/5.15.180-android14-11-g33712552e259-dirty, UPnP/1.0, Chromecast/1.6.18\r\nX-User-Agent: redsonic\r\nST: uuid:ca4aa345-51db-8fce-d1ad-76bd8c61b9cd\r\nUSN: uuid:ca4aa345-51db-8fce-d1ad-76bd8c61b9cd\r\nBOOTID.UPNP.ORG: 0\r\nCONFIGID.UPNP.ORG: 2\r\n\r\n"
+    },
+    {
+      "source_ip": "172.16.2.97",
+      "source_port": 46345,
+      "text": "HTTP/1.1 200 OK\r\nCACHE-CONTROL: max-age=1800\r\nDATE: Fri, 04 Dec 2026 11:03:54 GMT\r\nEXT:\r\nLOCATION: http://172.16.2.97:8008/ssdp/device-desc.xml\r\nOPT: \"http://schemas.upnp.org/upnp/1/0/\"; ns=01\r\n01-NLS: 51d7d6fc-1dd2-11b2-846c-a007daa97b25\r\nSERVER: Linux/5.15.180-android14-11-g33712552e259-dirty, UPnP/1.0, Chromecast/1.6.18\r\nX-User-Agent: redsonic\r\nST: urn:dial-multiscreen-org:device:dial:1\r\nUSN: uuid:ca4aa345-51db-8fce-d1ad-76bd8c61b9cd::urn:dial-multiscreen-org:device:dial:1\r\nBOOTID.UPNP.ORG: 0\r\nCONFIGID.UPNP.ORG: 2\r\n\r\n"
+    },
+    {
+      "source_ip": "172.16.2.97",
+      "source_port": 60203,
+      "text": "HTTP/1.1 200 OK\r\nCACHE-CONTROL: max-age=1800\r\nDATE: Fri, 04 Dec 2026 11:03:54 GMT\r\nEXT:\r\nLOCATION: http://172.16.2.97:8008/ssdp/device-desc.xml\r\nOPT: \"http://schemas.upnp.org/upnp/1/0/\"; ns=01\r\n01-NLS: 51d7d6fc-1dd2-11b2-846c-a007daa97b25\r\nSERVER: Linux/5.15.180-android14-11-g33712552e259-dirty, UPnP/1.0, Chromecast/1.6.18\r\nX-User-Agent: redsonic\r\nST: urn:dial-multiscreen-org:service:dial:1\r\nUSN: uuid:ca4aa345-51db-8fce-d1ad-76bd8c61b9cd::urn:dial-multiscreen-org:service:dial:1\r\nBOOTID.UPNP.ORG: 0\r\nCONFIGID.UPNP.ORG: 2\r\n\r\n"
+    },
+    {
+      "source_ip": "172.16.1.180",
+      "source_port": 1900,
+      "text": "HTTP/1.1 200 OK\r\nCACHE-CONTROL: max-age = 1200\r\nEXT:\r\nLOCATION:http://172.16.1.180:60182\r\nSERVER: Windows/10.0.26300 UPnP/1.1 uTorrent(client)(native)/360\r\nST:ut:client:service:pairing\r\nUSN:uuid:0b44159a-1ab0-ee11-b682-bcf4d4d61938\r\nFRIENDLYNAME:DESKTOP-013K5UF\r\nHH:a-uatSvC2JRjb2h5\r\n\r\n"
+    }
+  ]
+}

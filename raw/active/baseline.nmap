@@ -1,0 +1,340 @@
+# Nmap 7.92 scan initiated Fri Dec  4 12:27:05 2026 as: nmap -Pn -n -sT -sV --version-light -T4 --max-retries 2 -p 80,443,554,8000,8443,37777 -oA camera-security-briefing/raw/active/baseline 172.16.0.55 172.16.2.0 172.16.2.49 172.16.2.199 172.16.3.44
+Nmap scan report for 172.16.0.55
+Host is up (0.021s latency).
+
+PORT      STATE  SERVICE        VERSION
+80/tcp    open   http?
+443/tcp   open   ssl/https?
+554/tcp   open   rtsp           Apple AirTunes rtspd
+8000/tcp  open   http-alt?
+8443/tcp  open   ssl/https-alt?
+37777/tcp closed unknown
+2 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port80-TCP:V=7.92%I=2%D=12/4%Time=6B12B1A1%P=x86_64-redhat-linux-gnu%r(
+SF:GetRequest,293,"HTTP/1\.0\x20200\x20OK\r\nVary:\x20Accept-Encoding\r\nX
+SF:-Frame-Options:\x20SAMEORIGIN\r\nContent-Type:\x20text/html\r\nX-Conten
+SF:t-Type-Options:\x20nosniff\r\nDate:\x20Fri,\x2004\x20Dec\x202026\x2017:
+SF:35:15\x20GMT\r\nETag:\x201778768532\r\nContent-Length:\x20334\r\nX-XSS-
+SF:Protection:\x201;\x20mode=block\r\nLast-Modified:\x20Tue,\x2014\x20May\
+SF:x202024\x2012:30:13\x20GMT\r\nConnection:\x20close\r\nAccept-Ranges:\x2
+SF:0bytes\r\n\r\n<!doctype\x20html><html><head><meta\x20http-equiv=\"Conte
+SF:nt-Type\"\x20content=\"text/html;\x20charset=utf-8\"><meta\x20http-equi
+SF:v=\"pragma\"\x20content=\"no-cache\"><meta\x20http-equiv=\"cache-contro
+SF:l\"\x20content=\"no-cache,\x20must-revalidate\"><meta\x20http-equiv=\"e
+SF:xpires\"\x20content=\"0\"></head><body></body><script>document\.locatio
+SF:n\.href\x20=\x20\"/doc/index\.html\";</script></html>")%r(HTTPOptions,2
+SF:1F,"HTTP/1\.0\x20405\x20Method\x20Not\x20Allowed\r\nVary:\x20Accept-Enc
+SF:oding\r\nX-Frame-Options:\x20SAMEORIGIN\r\nContent-Type:\x20text/html\r
+SF:\nX-Content-Type-Options:\x20nosniff\r\nDate:\x20Fri,\x2004\x20Dec\x202
+SF:026\x2017:35:16\x20GMT\r\nCache-Control:\x20no-cache\r\nContent-Length:
+SF:\x20241\r\nX-XSS-Protection:\x201;\x20mode=block\r\nConnection:\x20clos
+SF:e\r\nAccept-Ranges:\x20bytes\r\n\r\n<!DOCTYPE\x20html>\r\n<head>\r\n\x2
+SF:0\x20\x20\x20<title>Method\x20Not\x20Allowed</title>\r\n\x20\x20\x20\x2
+SF:0<link\x20rel=\"shortcut\x20icon\"\x20href=\"data:image/x-icon;,\"\x20t
+SF:ype=\"image/x-icon\">\r\n</head>\r\n<body>\r\n<h2>Access\x20Error:\x204
+SF:05\x20--\x20Method\x20Not\x20Allowed</h2>\r\n<pre></pre>\r\n</body>\r\n
+SF:</html>\r\n")%r(FourOhFourRequest,204,"HTTP/1\.0\x20404\x20Not\x20Found
+SF:\r\nVary:\x20Accept-Encoding\r\nX-Frame-Options:\x20SAMEORIGIN\r\nConte
+SF:nt-Type:\x20text/html\r\nX-Content-Type-Options:\x20nosniff\r\nDate:\x2
+SF:0Fri,\x2004\x20Dec\x202026\x2017:35:21\x20GMT\r\nCache-Control:\x20no-c
+SF:ache\r\nContent-Length:\x20223\r\nX-XSS-Protection:\x201;\x20mode=block
+SF:\r\nConnection:\x20close\r\nAccept-Ranges:\x20bytes\r\n\r\n<!DOCTYPE\x2
+SF:0html>\r\n<head>\r\n\x20\x20\x20\x20<title>Not\x20Found</title>\r\n\x20
+SF:\x20\x20\x20<link\x20rel=\"shortcut\x20icon\"\x20href=\"data:image/x-ic
+SF:on;,\"\x20type=\"image/x-icon\">\r\n</head>\r\n<body>\r\n<h2>Access\x20
+SF:Error:\x20404\x20--\x20Not\x20Found</h2>\r\n<pre></pre>\r\n</body>\r\n<
+SF:/html>\r\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port443-TCP:V=7.92%T=SSL%I=2%D=12/4%Time=6B12B1A7%P=x86_64-redhat-linux
+SF:-gnu%r(GetRequest,293,"HTTP/1\.0\x20200\x20OK\r\nVary:\x20Accept-Encodi
+SF:ng\r\nX-Frame-Options:\x20SAMEORIGIN\r\nContent-Type:\x20text/html\r\nX
+SF:-Content-Type-Options:\x20nosniff\r\nDate:\x20Fri,\x2004\x20Dec\x202026
+SF:\x2017:35:22\x20GMT\r\nETag:\x201778768532\r\nContent-Length:\x20334\r\
+SF:nX-XSS-Protection:\x201;\x20mode=block\r\nLast-Modified:\x20Tue,\x2014\
+SF:x20May\x202024\x2012:30:13\x20GMT\r\nConnection:\x20close\r\nAccept-Ran
+SF:ges:\x20bytes\r\n\r\n<!doctype\x20html><html><head><meta\x20http-equiv=
+SF:\"Content-Type\"\x20content=\"text/html;\x20charset=utf-8\"><meta\x20ht
+SF:tp-equiv=\"pragma\"\x20content=\"no-cache\"><meta\x20http-equiv=\"cache
+SF:-control\"\x20content=\"no-cache,\x20must-revalidate\"><meta\x20http-eq
+SF:uiv=\"expires\"\x20content=\"0\"></head><body></body><script>document\.
+SF:location\.href\x20=\x20\"/doc/index\.html\";</script></html>")%r(HTTPOp
+SF:tions,21F,"HTTP/1\.0\x20405\x20Method\x20Not\x20Allowed\r\nVary:\x20Acc
+SF:ept-Encoding\r\nX-Frame-Options:\x20SAMEORIGIN\r\nContent-Type:\x20text
+SF:/html\r\nX-Content-Type-Options:\x20nosniff\r\nDate:\x20Fri,\x2004\x20D
+SF:ec\x202026\x2017:35:22\x20GMT\r\nCache-Control:\x20no-cache\r\nContent-
+SF:Length:\x20241\r\nX-XSS-Protection:\x201;\x20mode=block\r\nConnection:\
+SF:x20close\r\nAccept-Ranges:\x20bytes\r\n\r\n<!DOCTYPE\x20html>\r\n<head>
+SF:\r\n\x20\x20\x20\x20<title>Method\x20Not\x20Allowed</title>\r\n\x20\x20
+SF:\x20\x20<link\x20rel=\"shortcut\x20icon\"\x20href=\"data:image/x-icon;,
+SF:\"\x20type=\"image/x-icon\">\r\n</head>\r\n<body>\r\n<h2>Access\x20Erro
+SF:r:\x20405\x20--\x20Method\x20Not\x20Allowed</h2>\r\n<pre></pre>\r\n</bo
+SF:dy>\r\n</html>\r\n")%r(FourOhFourRequest,204,"HTTP/1\.0\x20404\x20Not\x
+SF:20Found\r\nVary:\x20Accept-Encoding\r\nX-Frame-Options:\x20SAMEORIGIN\r
+SF:\nContent-Type:\x20text/html\r\nX-Content-Type-Options:\x20nosniff\r\nD
+SF:ate:\x20Fri,\x2004\x20Dec\x202026\x2017:35:22\x20GMT\r\nCache-Control:\
+SF:x20no-cache\r\nContent-Length:\x20223\r\nX-XSS-Protection:\x201;\x20mod
+SF:e=block\r\nConnection:\x20close\r\nAccept-Ranges:\x20bytes\r\n\r\n<!DOC
+SF:TYPE\x20html>\r\n<head>\r\n\x20\x20\x20\x20<title>Not\x20Found</title>\
+SF:r\n\x20\x20\x20\x20<link\x20rel=\"shortcut\x20icon\"\x20href=\"data:ima
+SF:ge/x-icon;,\"\x20type=\"image/x-icon\">\r\n</head>\r\n<body>\r\n<h2>Acc
+SF:ess\x20Error:\x20404\x20--\x20Not\x20Found</h2>\r\n<pre></pre>\r\n</bod
+SF:y>\r\n</html>\r\n");
+Service Info: OS: Mac OS X; CPE: cpe:/o:apple:mac_os_x
+
+Nmap scan report for 172.16.2.0
+Host is up (0.021s latency).
+
+PORT      STATE  SERVICE    VERSION
+80/tcp    open   http?
+443/tcp   open   ssl/https?
+554/tcp   open   rtsp
+8000/tcp  closed http-alt
+8443/tcp  closed https-alt
+37777/tcp open   unknown
+2 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port80-TCP:V=7.92%I=2%D=12/4%Time=6B12B1A4%P=x86_64-redhat-linux-gnu%r(
+SF:GetRequest,16A0,"HTTP/1\.1\x20200\x20OK\r\nCONNECTION:\x20keep-alive\r\
+SF:nDate:\x20Fri,\x2004\x20Dec\x202026\x2013:28:00\x20GMT\r\nLast-Modified
+SF::\x20Thu,\x2023\x20Jan\x202025\x2010:34:23\x20GMT\r\nEtag:\x20\"1737628
+SF:463:25bc\"\r\nCONTENT-LENGTH:\x209660\r\nCACHE-CONTROL:\x20max-age=0\r\
+SF:nP3P:\x20CP=CAO\x20PSA\x20OUR\r\nX-Frame-Options:\x20SAMEORIGIN\r\nStri
+SF:ct-Transport-Security:\x20max-age=604800;\x20includeSubDomains\r\nX-XSS
+SF:-Protection:\x201;mode=block\r\nContent-Security-Policy:\x20script-src\
+SF:x20'self'\x20'unsafe-inline'\x20'unsafe-eval'\r\nX-Content-Type-Options
+SF::\x20nosniff\r\nCONTENT-TYPE:\x20text/html\r\n\r\n<!doctype\x20html><ht
+SF:ml\x20lang=\"en\"><head><meta\x20charset=\"utf-8\"><meta\x20name=\"view
+SF:port\"\x20content=\"width=device-width,initial-scale=1,shrink-to-fit=no
+SF:\"><meta\x20name=\"theme-color\"\x20content=\"#000000\"><meta\x20http-e
+SF:quiv=\"X-UA-Compatible\"\x20content=\"IE=edge\"/><meta\x20name=\"format
+SF:-detection\"\x20content=\"telephone=no\"><title>WEB</title></head><body
+SF:><script>function\x20_clearTheme_\(\){for\(key\x20in\x20localStorage\)/
+SF:color\.\(\.\*\)less/gi\.test\(key\)&&localStorage\.re")%r(HTTPOptions,2
+SF:797,"HTTP/1\.1\x20200\x20OK\r\nCONNECTION:\x20keep-alive\r\nDate:\x20Fr
+SF:i,\x2004\x20Dec\x202026\x2013:28:03\x20GMT\r\nLast-Modified:\x20Thu,\x2
+SF:023\x20Jan\x202025\x2010:34:23\x20GMT\r\nEtag:\x20\"1737628463:25bc\"\r
+SF:\nCONTENT-LENGTH:\x209660\r\nCACHE-CONTROL:\x20max-age=0\r\nP3P:\x20CP=
+SF:CAO\x20PSA\x20OUR\r\nX-Frame-Options:\x20SAMEORIGIN\r\nStrict-Transport
+SF:-Security:\x20max-age=604800;\x20includeSubDomains\r\nX-XSS-Protection:
+SF:\x201;mode=block\r\nContent-Security-Policy:\x20script-src\x20'self'\x2
+SF:0'unsafe-inline'\x20'unsafe-eval'\r\nX-Content-Type-Options:\x20nosniff
+SF:\r\nCONTENT-TYPE:\x20text/html\r\n\r\n<!doctype\x20html><html\x20lang=\
+SF:"en\"><head><meta\x20charset=\"utf-8\"><meta\x20name=\"viewport\"\x20co
+SF:ntent=\"width=device-width,initial-scale=1,shrink-to-fit=no\"><meta\x20
+SF:name=\"theme-color\"\x20content=\"#000000\"><meta\x20http-equiv=\"X-UA-
+SF:Compatible\"\x20content=\"IE=edge\"/><meta\x20name=\"format-detection\"
+SF:\x20content=\"telephone=no\"><title>WEB</title></head><body><script>fun
+SF:ction\x20_clearTheme_\(\){for\(key\x20in\x20localStorage\)/color\.\(\.\
+SF:*\)less/gi\.test\(key\)&&localStorage\.re");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port443-TCP:V=7.92%T=SSL%I=2%D=12/4%Time=6B12B1AA%P=x86_64-redhat-linux
+SF:-gnu%r(GetRequest,2797,"HTTP/1\.1\x20200\x20OK\r\nCONNECTION:\x20keep-a
+SF:live\r\nDate:\x20Fri,\x2004\x20Dec\x202026\x2013:28:06\x20GMT\r\nLast-M
+SF:odified:\x20Thu,\x2023\x20Jan\x202025\x2010:34:23\x20GMT\r\nEtag:\x20\"
+SF:1737628463:25bc\"\r\nCONTENT-LENGTH:\x209660\r\nCACHE-CONTROL:\x20max-a
+SF:ge=0\r\nP3P:\x20CP=CAO\x20PSA\x20OUR\r\nX-Frame-Options:\x20SAMEORIGIN\
+SF:r\nStrict-Transport-Security:\x20max-age=604800;\x20includeSubDomains\r
+SF:\nX-XSS-Protection:\x201;mode=block\r\nContent-Security-Policy:\x20scri
+SF:pt-src\x20'self'\x20'unsafe-inline'\x20'unsafe-eval'\r\nX-Content-Type-
+SF:Options:\x20nosniff\r\nCONTENT-TYPE:\x20text/html\r\n\r\n<!doctype\x20h
+SF:tml><html\x20lang=\"en\"><head><meta\x20charset=\"utf-8\"><meta\x20name
+SF:=\"viewport\"\x20content=\"width=device-width,initial-scale=1,shrink-to
+SF:-fit=no\"><meta\x20name=\"theme-color\"\x20content=\"#000000\"><meta\x2
+SF:0http-equiv=\"X-UA-Compatible\"\x20content=\"IE=edge\"/><meta\x20name=\
+SF:"format-detection\"\x20content=\"telephone=no\"><title>WEB</title></hea
+SF:d><body><script>function\x20_clearTheme_\(\){for\(key\x20in\x20localSto
+SF:rage\)/color\.\(\.\*\)less/gi\.test\(key\)&&localStorage\.re")%r(HTTPOp
+SF:tions,2797,"HTTP/1\.1\x20200\x20OK\r\nCONNECTION:\x20keep-alive\r\nDate
+SF::\x20Fri,\x2004\x20Dec\x202026\x2013:28:10\x20GMT\r\nLast-Modified:\x20
+SF:Thu,\x2023\x20Jan\x202025\x2010:34:23\x20GMT\r\nEtag:\x20\"1737628463:2
+SF:5bc\"\r\nCONTENT-LENGTH:\x209660\r\nCACHE-CONTROL:\x20max-age=0\r\nP3P:
+SF:\x20CP=CAO\x20PSA\x20OUR\r\nX-Frame-Options:\x20SAMEORIGIN\r\nStrict-Tr
+SF:ansport-Security:\x20max-age=604800;\x20includeSubDomains\r\nX-XSS-Prot
+SF:ection:\x201;mode=block\r\nContent-Security-Policy:\x20script-src\x20's
+SF:elf'\x20'unsafe-inline'\x20'unsafe-eval'\r\nX-Content-Type-Options:\x20
+SF:nosniff\r\nCONTENT-TYPE:\x20text/html\r\n\r\n<!doctype\x20html><html\x2
+SF:0lang=\"en\"><head><meta\x20charset=\"utf-8\"><meta\x20name=\"viewport\
+SF:"\x20content=\"width=device-width,initial-scale=1,shrink-to-fit=no\"><m
+SF:eta\x20name=\"theme-color\"\x20content=\"#000000\"><meta\x20http-equiv=
+SF:\"X-UA-Compatible\"\x20content=\"IE=edge\"/><meta\x20name=\"format-dete
+SF:ction\"\x20content=\"telephone=no\"><title>WEB</title></head><body><scr
+SF:ipt>function\x20_clearTheme_\(\){for\(key\x20in\x20localStorage\)/color
+SF:\.\(\.\*\)less/gi\.test\(key\)&&localStorage\.re");
+
+Nmap scan report for 172.16.2.49
+Host is up (0.41s latency).
+
+PORT      STATE  SERVICE   VERSION
+80/tcp    closed http
+443/tcp   open   https?
+554/tcp   open   rtsp?
+8000/tcp  closed http-alt
+8443/tcp  closed https-alt
+37777/tcp closed unknown
+
+Nmap scan report for 172.16.2.199
+Host is up (0.020s latency).
+
+PORT      STATE  SERVICE    VERSION
+80/tcp    open   http?
+443/tcp   open   ssl/https?
+554/tcp   open   rtsp
+8000/tcp  closed http-alt
+8443/tcp  closed https-alt
+37777/tcp open   unknown
+2 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port80-TCP:V=7.92%I=2%D=12/4%Time=6B12B1A4%P=x86_64-redhat-linux-gnu%r(
+SF:GetRequest,2797,"HTTP/1\.1\x20200\x20OK\r\nCONNECTION:\x20keep-alive\r\
+SF:nDate:\x20Fri,\x2004\x20Dec\x202026\x2013:27:50\x20GMT\r\nLast-Modified
+SF::\x20Thu,\x2023\x20Jan\x202025\x2010:34:23\x20GMT\r\nEtag:\x20\"1737628
+SF:463:25bc\"\r\nCONTENT-LENGTH:\x209660\r\nCACHE-CONTROL:\x20max-age=0\r\
+SF:nP3P:\x20CP=CAO\x20PSA\x20OUR\r\nX-Frame-Options:\x20SAMEORIGIN\r\nStri
+SF:ct-Transport-Security:\x20max-age=604800;\x20includeSubDomains\r\nX-XSS
+SF:-Protection:\x201;mode=block\r\nContent-Security-Policy:\x20script-src\
+SF:x20'self'\x20'unsafe-inline'\x20'unsafe-eval'\r\nX-Content-Type-Options
+SF::\x20nosniff\r\nCONTENT-TYPE:\x20text/html\r\n\r\n<!doctype\x20html><ht
+SF:ml\x20lang=\"en\"><head><meta\x20charset=\"utf-8\"><meta\x20name=\"view
+SF:port\"\x20content=\"width=device-width,initial-scale=1,shrink-to-fit=no
+SF:\"><meta\x20name=\"theme-color\"\x20content=\"#000000\"><meta\x20http-e
+SF:quiv=\"X-UA-Compatible\"\x20content=\"IE=edge\"/><meta\x20name=\"format
+SF:-detection\"\x20content=\"telephone=no\"><title>WEB</title></head><body
+SF:><script>function\x20_clearTheme_\(\){for\(key\x20in\x20localStorage\)/
+SF:color\.\(\.\*\)less/gi\.test\(key\)&&localStorage\.re")%r(HTTPOptions,2
+SF:797,"HTTP/1\.1\x20200\x20OK\r\nCONNECTION:\x20keep-alive\r\nDate:\x20Fr
+SF:i,\x2004\x20Dec\x202026\x2013:27:53\x20GMT\r\nLast-Modified:\x20Thu,\x2
+SF:023\x20Jan\x202025\x2010:34:23\x20GMT\r\nEtag:\x20\"1737628463:25bc\"\r
+SF:\nCONTENT-LENGTH:\x209660\r\nCACHE-CONTROL:\x20max-age=0\r\nP3P:\x20CP=
+SF:CAO\x20PSA\x20OUR\r\nX-Frame-Options:\x20SAMEORIGIN\r\nStrict-Transport
+SF:-Security:\x20max-age=604800;\x20includeSubDomains\r\nX-XSS-Protection:
+SF:\x201;mode=block\r\nContent-Security-Policy:\x20script-src\x20'self'\x2
+SF:0'unsafe-inline'\x20'unsafe-eval'\r\nX-Content-Type-Options:\x20nosniff
+SF:\r\nCONTENT-TYPE:\x20text/html\r\n\r\n<!doctype\x20html><html\x20lang=\
+SF:"en\"><head><meta\x20charset=\"utf-8\"><meta\x20name=\"viewport\"\x20co
+SF:ntent=\"width=device-width,initial-scale=1,shrink-to-fit=no\"><meta\x20
+SF:name=\"theme-color\"\x20content=\"#000000\"><meta\x20http-equiv=\"X-UA-
+SF:Compatible\"\x20content=\"IE=edge\"/><meta\x20name=\"format-detection\"
+SF:\x20content=\"telephone=no\"><title>WEB</title></head><body><script>fun
+SF:ction\x20_clearTheme_\(\){for\(key\x20in\x20localStorage\)/color\.\(\.\
+SF:*\)less/gi\.test\(key\)&&localStorage\.re");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port443-TCP:V=7.92%T=SSL%I=2%D=12/4%Time=6B12B1AA%P=x86_64-redhat-linux
+SF:-gnu%r(GetRequest,2797,"HTTP/1\.1\x20200\x20OK\r\nCONNECTION:\x20keep-a
+SF:live\r\nDate:\x20Fri,\x2004\x20Dec\x202026\x2013:27:56\x20GMT\r\nLast-M
+SF:odified:\x20Thu,\x2023\x20Jan\x202025\x2010:34:23\x20GMT\r\nEtag:\x20\"
+SF:1737628463:25bc\"\r\nCONTENT-LENGTH:\x209660\r\nCACHE-CONTROL:\x20max-a
+SF:ge=0\r\nP3P:\x20CP=CAO\x20PSA\x20OUR\r\nX-Frame-Options:\x20SAMEORIGIN\
+SF:r\nStrict-Transport-Security:\x20max-age=604800;\x20includeSubDomains\r
+SF:\nX-XSS-Protection:\x201;mode=block\r\nContent-Security-Policy:\x20scri
+SF:pt-src\x20'self'\x20'unsafe-inline'\x20'unsafe-eval'\r\nX-Content-Type-
+SF:Options:\x20nosniff\r\nCONTENT-TYPE:\x20text/html\r\n\r\n<!doctype\x20h
+SF:tml><html\x20lang=\"en\"><head><meta\x20charset=\"utf-8\"><meta\x20name
+SF:=\"viewport\"\x20content=\"width=device-width,initial-scale=1,shrink-to
+SF:-fit=no\"><meta\x20name=\"theme-color\"\x20content=\"#000000\"><meta\x2
+SF:0http-equiv=\"X-UA-Compatible\"\x20content=\"IE=edge\"/><meta\x20name=\
+SF:"format-detection\"\x20content=\"telephone=no\"><title>WEB</title></hea
+SF:d><body><script>function\x20_clearTheme_\(\){for\(key\x20in\x20localSto
+SF:rage\)/color\.\(\.\*\)less/gi\.test\(key\)&&localStorage\.re")%r(HTTPOp
+SF:tions,2797,"HTTP/1\.1\x20200\x20OK\r\nCONNECTION:\x20keep-alive\r\nDate
+SF::\x20Fri,\x2004\x20Dec\x202026\x2013:27:59\x20GMT\r\nLast-Modified:\x20
+SF:Thu,\x2023\x20Jan\x202025\x2010:34:23\x20GMT\r\nEtag:\x20\"1737628463:2
+SF:5bc\"\r\nCONTENT-LENGTH:\x209660\r\nCACHE-CONTROL:\x20max-age=0\r\nP3P:
+SF:\x20CP=CAO\x20PSA\x20OUR\r\nX-Frame-Options:\x20SAMEORIGIN\r\nStrict-Tr
+SF:ansport-Security:\x20max-age=604800;\x20includeSubDomains\r\nX-XSS-Prot
+SF:ection:\x201;mode=block\r\nContent-Security-Policy:\x20script-src\x20's
+SF:elf'\x20'unsafe-inline'\x20'unsafe-eval'\r\nX-Content-Type-Options:\x20
+SF:nosniff\r\nCONTENT-TYPE:\x20text/html\r\n\r\n<!doctype\x20html><html\x2
+SF:0lang=\"en\"><head><meta\x20charset=\"utf-8\"><meta\x20name=\"viewport\
+SF:"\x20content=\"width=device-width,initial-scale=1,shrink-to-fit=no\"><m
+SF:eta\x20name=\"theme-color\"\x20content=\"#000000\"><meta\x20http-equiv=
+SF:\"X-UA-Compatible\"\x20content=\"IE=edge\"/><meta\x20name=\"format-dete
+SF:ction\"\x20content=\"telephone=no\"><title>WEB</title></head><body><scr
+SF:ipt>function\x20_clearTheme_\(\){for\(key\x20in\x20localStorage\)/color
+SF:\.\(\.\*\)less/gi\.test\(key\)&&localStorage\.re");
+
+Nmap scan report for 172.16.3.44
+Host is up (0.020s latency).
+
+PORT      STATE  SERVICE        VERSION
+80/tcp    open   http?
+443/tcp   open   ssl/https?
+554/tcp   open   rtsp           Apple AirTunes rtspd
+8000/tcp  open   http-alt?
+8443/tcp  open   ssl/https-alt?
+37777/tcp closed unknown
+2 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port80-TCP:V=7.92%I=2%D=12/4%Time=6B12B1A1%P=x86_64-redhat-linux-gnu%r(
+SF:GetRequest,293,"HTTP/1\.0\x20200\x20OK\r\nVary:\x20Accept-Encoding\r\nX
+SF:-Frame-Options:\x20SAMEORIGIN\r\nContent-Type:\x20text/html\r\nX-Conten
+SF:t-Type-Options:\x20nosniff\r\nDate:\x20Fri,\x2004\x20Dec\x202026\x2013:
+SF:27:13\x20GMT\r\nETag:\x201793294180\r\nContent-Length:\x20334\r\nX-XSS-
+SF:Protection:\x201;\x20mode=block\r\nLast-Modified:\x20Tue,\x2014\x20May\
+SF:x202024\x2012:30:13\x20GMT\r\nConnection:\x20close\r\nAccept-Ranges:\x2
+SF:0bytes\r\n\r\n<!doctype\x20html><html><head><meta\x20http-equiv=\"Conte
+SF:nt-Type\"\x20content=\"text/html;\x20charset=utf-8\"><meta\x20http-equi
+SF:v=\"pragma\"\x20content=\"no-cache\"><meta\x20http-equiv=\"cache-contro
+SF:l\"\x20content=\"no-cache,\x20must-revalidate\"><meta\x20http-equiv=\"e
+SF:xpires\"\x20content=\"0\"></head><body></body><script>document\.locatio
+SF:n\.href\x20=\x20\"/doc/index\.html\";</script></html>")%r(HTTPOptions,2
+SF:1F,"HTTP/1\.0\x20405\x20Method\x20Not\x20Allowed\r\nVary:\x20Accept-Enc
+SF:oding\r\nX-Frame-Options:\x20SAMEORIGIN\r\nContent-Type:\x20text/html\r
+SF:\nX-Content-Type-Options:\x20nosniff\r\nDate:\x20Fri,\x2004\x20Dec\x202
+SF:026\x2013:27:14\x20GMT\r\nCache-Control:\x20no-cache\r\nContent-Length:
+SF:\x20241\r\nX-XSS-Protection:\x201;\x20mode=block\r\nConnection:\x20clos
+SF:e\r\nAccept-Ranges:\x20bytes\r\n\r\n<!DOCTYPE\x20html>\r\n<head>\r\n\x2
+SF:0\x20\x20\x20<title>Method\x20Not\x20Allowed</title>\r\n\x20\x20\x20\x2
+SF:0<link\x20rel=\"shortcut\x20icon\"\x20href=\"data:image/x-icon;,\"\x20t
+SF:ype=\"image/x-icon\">\r\n</head>\r\n<body>\r\n<h2>Access\x20Error:\x204
+SF:05\x20--\x20Method\x20Not\x20Allowed</h2>\r\n<pre></pre>\r\n</body>\r\n
+SF:</html>\r\n")%r(FourOhFourRequest,204,"HTTP/1\.0\x20404\x20Not\x20Found
+SF:\r\nVary:\x20Accept-Encoding\r\nX-Frame-Options:\x20SAMEORIGIN\r\nConte
+SF:nt-Type:\x20text/html\r\nX-Content-Type-Options:\x20nosniff\r\nDate:\x2
+SF:0Fri,\x2004\x20Dec\x202026\x2013:27:19\x20GMT\r\nCache-Control:\x20no-c
+SF:ache\r\nContent-Length:\x20223\r\nX-XSS-Protection:\x201;\x20mode=block
+SF:\r\nConnection:\x20close\r\nAccept-Ranges:\x20bytes\r\n\r\n<!DOCTYPE\x2
+SF:0html>\r\n<head>\r\n\x20\x20\x20\x20<title>Not\x20Found</title>\r\n\x20
+SF:\x20\x20\x20<link\x20rel=\"shortcut\x20icon\"\x20href=\"data:image/x-ic
+SF:on;,\"\x20type=\"image/x-icon\">\r\n</head>\r\n<body>\r\n<h2>Access\x20
+SF:Error:\x20404\x20--\x20Not\x20Found</h2>\r\n<pre></pre>\r\n</body>\r\n<
+SF:/html>\r\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port443-TCP:V=7.92%T=SSL%I=2%D=12/4%Time=6B12B1A7%P=x86_64-redhat-linux
+SF:-gnu%r(GetRequest,293,"HTTP/1\.0\x20200\x20OK\r\nVary:\x20Accept-Encodi
+SF:ng\r\nX-Frame-Options:\x20SAMEORIGIN\r\nContent-Type:\x20text/html\r\nX
+SF:-Content-Type-Options:\x20nosniff\r\nDate:\x20Fri,\x2004\x20Dec\x202026
+SF:\x2013:27:19\x20GMT\r\nETag:\x201793294180\r\nContent-Length:\x20334\r\
+SF:nX-XSS-Protection:\x201;\x20mode=block\r\nLast-Modified:\x20Tue,\x2014\
+SF:x20May\x202024\x2012:30:13\x20GMT\r\nConnection:\x20close\r\nAccept-Ran
+SF:ges:\x20bytes\r\n\r\n<!doctype\x20html><html><head><meta\x20http-equiv=
+SF:\"Content-Type\"\x20content=\"text/html;\x20charset=utf-8\"><meta\x20ht
+SF:tp-equiv=\"pragma\"\x20content=\"no-cache\"><meta\x20http-equiv=\"cache
+SF:-control\"\x20content=\"no-cache,\x20must-revalidate\"><meta\x20http-eq
+SF:uiv=\"expires\"\x20content=\"0\"></head><body></body><script>document\.
+SF:location\.href\x20=\x20\"/doc/index\.html\";</script></html>")%r(HTTPOp
+SF:tions,21F,"HTTP/1\.0\x20405\x20Method\x20Not\x20Allowed\r\nVary:\x20Acc
+SF:ept-Encoding\r\nX-Frame-Options:\x20SAMEORIGIN\r\nContent-Type:\x20text
+SF:/html\r\nX-Content-Type-Options:\x20nosniff\r\nDate:\x20Fri,\x2004\x20D
+SF:ec\x202026\x2013:27:20\x20GMT\r\nCache-Control:\x20no-cache\r\nContent-
+SF:Length:\x20241\r\nX-XSS-Protection:\x201;\x20mode=block\r\nConnection:\
+SF:x20close\r\nAccept-Ranges:\x20bytes\r\n\r\n<!DOCTYPE\x20html>\r\n<head>
+SF:\r\n\x20\x20\x20\x20<title>Method\x20Not\x20Allowed</title>\r\n\x20\x20
+SF:\x20\x20<link\x20rel=\"shortcut\x20icon\"\x20href=\"data:image/x-icon;,
+SF:\"\x20type=\"image/x-icon\">\r\n</head>\r\n<body>\r\n<h2>Access\x20Erro
+SF:r:\x20405\x20--\x20Method\x20Not\x20Allowed</h2>\r\n<pre></pre>\r\n</bo
+SF:dy>\r\n</html>\r\n")%r(FourOhFourRequest,204,"HTTP/1\.0\x20404\x20Not\x
+SF:20Found\r\nVary:\x20Accept-Encoding\r\nX-Frame-Options:\x20SAMEORIGIN\r
+SF:\nContent-Type:\x20text/html\r\nX-Content-Type-Options:\x20nosniff\r\nD
+SF:ate:\x20Fri,\x2004\x20Dec\x202026\x2013:27:20\x20GMT\r\nCache-Control:\
+SF:x20no-cache\r\nContent-Length:\x20223\r\nX-XSS-Protection:\x201;\x20mod
+SF:e=block\r\nConnection:\x20close\r\nAccept-Ranges:\x20bytes\r\n\r\n<!DOC
+SF:TYPE\x20html>\r\n<head>\r\n\x20\x20\x20\x20<title>Not\x20Found</title>\
+SF:r\n\x20\x20\x20\x20<link\x20rel=\"shortcut\x20icon\"\x20href=\"data:ima
+SF:ge/x-icon;,\"\x20type=\"image/x-icon\">\r\n</head>\r\n<body>\r\n<h2>Acc
+SF:ess\x20Error:\x20404\x20--\x20Not\x20Found</h2>\r\n<pre></pre>\r\n</bod
+SF:y>\r\n</html>\r\n");
+Service Info: OS: Mac OS X; CPE: cpe:/o:apple:mac_os_x
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Fri Dec  4 12:27:51 2026 -- 5 IP addresses (5 hosts up) scanned in 45.41 seconds

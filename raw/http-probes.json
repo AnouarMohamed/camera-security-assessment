@@ -1,0 +1,354 @@
+[
+  {
+    "label": "172.16.0.55-http-root",
+    "url": "http://172.16.0.55/",
+    "method": "GET",
+    "status": 200,
+    "reason": "OK",
+    "headers": {
+      "Vary": "Accept-Encoding",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Type": "text/html",
+      "X-Content-Type-Options": "nosniff",
+      "Date": "Fri, 04 Dec 2026 16:20:15 GMT",
+      "ETag": "1778768532",
+      "Content-Length": "334",
+      "X-XSS-Protection": "1; mode=block",
+      "Last-Modified": "Tue, 14 May 2024 12:30:13 GMT",
+      "Connection": "close",
+      "Accept-Ranges": "bytes"
+    },
+    "body_file": "raw/http/172-16-0-55-http-root.body",
+    "body_bytes": 334
+  },
+  {
+    "label": "172.16.0.55-https-root",
+    "url": "https://172.16.0.55/",
+    "method": "GET",
+    "status": 200,
+    "reason": "OK",
+    "headers": {
+      "Vary": "Accept-Encoding",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Type": "text/html",
+      "X-Content-Type-Options": "nosniff",
+      "Date": "Fri, 04 Dec 2026 16:20:15 GMT",
+      "ETag": "1778768532",
+      "Content-Length": "334",
+      "X-XSS-Protection": "1; mode=block",
+      "Last-Modified": "Tue, 14 May 2024 12:30:13 GMT",
+      "Connection": "close",
+      "Accept-Ranges": "bytes"
+    },
+    "body_file": "raw/http/172-16-0-55-https-root.body",
+    "body_bytes": 334
+  },
+  {
+    "label": "172.16.0.55-onvif-device-info",
+    "url": "http://172.16.0.55/onvif/device_service",
+    "method": "POST",
+    "status": 404,
+    "reason": "Not Found",
+    "headers": {
+      "Vary": "Accept-Encoding",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Type": "text/html",
+      "X-Content-Type-Options": "nosniff",
+      "Date": "Fri, 04 Dec 2026 16:20:15 GMT",
+      "Cache-Control": "no-cache",
+      "Content-Length": "223",
+      "X-XSS-Protection": "1; mode=block",
+      "Connection": "close",
+      "Accept-Ranges": "bytes"
+    },
+    "body_file": "raw/http/172-16-0-55-onvif-device-info.body",
+    "body_bytes": 223
+  },
+  {
+    "label": "172.16.2.0-http-root",
+    "url": "http://172.16.2.0/",
+    "method": "GET",
+    "status": 200,
+    "reason": "OK",
+    "headers": {
+      "CONNECTION": "keep-alive",
+      "Date": "Fri, 04 Dec 2026 12:12:55 GMT",
+      "Last-Modified": "Thu, 23 Jan 2025 10:34:23 GMT",
+      "Etag": "\"1737628463:25bc\"",
+      "CONTENT-LENGTH": "9660",
+      "CACHE-CONTROL": "max-age=0",
+      "P3P": "CP=CAO PSA OUR",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Strict-Transport-Security": "max-age=604800; includeSubDomains",
+      "X-XSS-Protection": "1;mode=block",
+      "Content-Security-Policy": "script-src 'self' 'unsafe-inline' 'unsafe-eval'",
+      "X-Content-Type-Options": "nosniff",
+      "CONTENT-TYPE": "text/html"
+    },
+    "body_file": "raw/http/172-16-2-0-http-root.body",
+    "body_bytes": 9660
+  },
+  {
+    "label": "172.16.2.0-https-root",
+    "url": "https://172.16.2.0/",
+    "method": "GET",
+    "status": 200,
+    "reason": "OK",
+    "headers": {
+      "CONNECTION": "keep-alive",
+      "Date": "Fri, 04 Dec 2026 12:12:55 GMT",
+      "Last-Modified": "Thu, 23 Jan 2025 10:34:23 GMT",
+      "Etag": "\"1737628463:25bc\"",
+      "CONTENT-LENGTH": "9660",
+      "CACHE-CONTROL": "max-age=0",
+      "P3P": "CP=CAO PSA OUR",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Strict-Transport-Security": "max-age=604800; includeSubDomains",
+      "X-XSS-Protection": "1;mode=block",
+      "Content-Security-Policy": "script-src 'self' 'unsafe-inline' 'unsafe-eval'",
+      "X-Content-Type-Options": "nosniff",
+      "CONTENT-TYPE": "text/html"
+    },
+    "body_file": "raw/http/172-16-2-0-https-root.body",
+    "body_bytes": 9660
+  },
+  {
+    "label": "172.16.2.0-onvif-device-info",
+    "url": "http://172.16.2.0/onvif/device_service",
+    "method": "POST",
+    "status": 401,
+    "reason": "Unauthorized",
+    "headers": {
+      "Content-Type": "application/soap+xml; charset=utf-8",
+      "Connection": "close",
+      "WWW-Authenticate": "Digest realm=\"Login to 288c8649176cdf15e5f5f390ce0ca8cf\",qop=\"auth\", algorithm=\"MD5\", nonce=\"b252aWYtZGlnZXN0OjMxNzM2MjU2MzM=\", opaque=\"\", stale=\"false\"",
+      "Content-Length": "0"
+    },
+    "body_file": "raw/http/172-16-2-0-onvif-device-info.body",
+    "body_bytes": 0
+  },
+  {
+    "label": "172.16.2.49-http-root",
+    "url": "http://172.16.2.49/",
+    "method": "GET",
+    "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+  },
+  {
+    "label": "172.16.2.49-https-root",
+    "url": "https://172.16.2.49/",
+    "method": "GET",
+    "error": "URLError: <urlopen error _ssl.c:1067: The handshake operation timed out>"
+  },
+  {
+    "label": "172.16.2.49-onvif-device-info",
+    "url": "http://172.16.2.49/onvif/device_service",
+    "method": "POST",
+    "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+  },
+  {
+    "label": "172.16.2.199-http-root",
+    "url": "http://172.16.2.199/",
+    "method": "GET",
+    "status": 200,
+    "reason": "OK",
+    "headers": {
+      "CONNECTION": "keep-alive",
+      "Date": "Fri, 04 Dec 2026 12:12:45 GMT",
+      "Last-Modified": "Thu, 23 Jan 2025 10:34:23 GMT",
+      "Etag": "\"1737628463:25bc\"",
+      "CONTENT-LENGTH": "9660",
+      "CACHE-CONTROL": "max-age=0",
+      "P3P": "CP=CAO PSA OUR",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Strict-Transport-Security": "max-age=604800; includeSubDomains",
+      "X-XSS-Protection": "1;mode=block",
+      "Content-Security-Policy": "script-src 'self' 'unsafe-inline' 'unsafe-eval'",
+      "X-Content-Type-Options": "nosniff",
+      "CONTENT-TYPE": "text/html"
+    },
+    "body_file": "raw/http/172-16-2-199-http-root.body",
+    "body_bytes": 9660
+  },
+  {
+    "label": "172.16.2.199-https-root",
+    "url": "https://172.16.2.199/",
+    "method": "GET",
+    "status": 200,
+    "reason": "OK",
+    "headers": {
+      "CONNECTION": "keep-alive",
+      "Date": "Fri, 04 Dec 2026 12:12:45 GMT",
+      "Last-Modified": "Thu, 23 Jan 2025 10:34:23 GMT",
+      "Etag": "\"1737628463:25bc\"",
+      "CONTENT-LENGTH": "9660",
+      "CACHE-CONTROL": "max-age=0",
+      "P3P": "CP=CAO PSA OUR",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Strict-Transport-Security": "max-age=604800; includeSubDomains",
+      "X-XSS-Protection": "1;mode=block",
+      "Content-Security-Policy": "script-src 'self' 'unsafe-inline' 'unsafe-eval'",
+      "X-Content-Type-Options": "nosniff",
+      "CONTENT-TYPE": "text/html"
+    },
+    "body_file": "raw/http/172-16-2-199-https-root.body",
+    "body_bytes": 9660
+  },
+  {
+    "label": "172.16.2.199-onvif-device-info",
+    "url": "http://172.16.2.199/onvif/device_service",
+    "method": "POST",
+    "status": 401,
+    "reason": "Unauthorized",
+    "headers": {
+      "Content-Type": "application/soap+xml; charset=utf-8",
+      "Connection": "close",
+      "WWW-Authenticate": "Digest realm=\"Login to 57431c2092084927274e0215ace138cd\",qop=\"auth\", algorithm=\"MD5\", nonce=\"b252aWYtZGlnZXN0OjMxNzM2Mjk2MzU=\", opaque=\"\", stale=\"false\"",
+      "Content-Length": "0"
+    },
+    "body_file": "raw/http/172-16-2-199-onvif-device-info.body",
+    "body_bytes": 0
+  },
+  {
+    "label": "172.16.3.44-http-root",
+    "url": "http://172.16.3.44/",
+    "method": "GET",
+    "status": 200,
+    "reason": "OK",
+    "headers": {
+      "Vary": "Accept-Encoding",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Type": "text/html",
+      "X-Content-Type-Options": "nosniff",
+      "Date": "Fri, 04 Dec 2026 12:12:11 GMT",
+      "ETag": "1793294180",
+      "Content-Length": "334",
+      "X-XSS-Protection": "1; mode=block",
+      "Last-Modified": "Tue, 14 May 2024 12:30:13 GMT",
+      "Connection": "close",
+      "Accept-Ranges": "bytes"
+    },
+    "body_file": "raw/http/172-16-3-44-http-root.body",
+    "body_bytes": 334
+  },
+  {
+    "label": "172.16.3.44-https-root",
+    "url": "https://172.16.3.44/",
+    "method": "GET",
+    "status": 200,
+    "reason": "OK",
+    "headers": {
+      "Vary": "Accept-Encoding",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Type": "text/html",
+      "X-Content-Type-Options": "nosniff",
+      "Date": "Fri, 04 Dec 2026 12:12:12 GMT",
+      "ETag": "1793294180",
+      "Content-Length": "334",
+      "X-XSS-Protection": "1; mode=block",
+      "Last-Modified": "Tue, 14 May 2024 12:30:13 GMT",
+      "Connection": "close",
+      "Accept-Ranges": "bytes"
+    },
+    "body_file": "raw/http/172-16-3-44-https-root.body",
+    "body_bytes": 334
+  },
+  {
+    "label": "172.16.3.44-onvif-device-info",
+    "url": "http://172.16.3.44/onvif/device_service",
+    "method": "POST",
+    "status": 404,
+    "reason": "Not Found",
+    "headers": {
+      "Vary": "Accept-Encoding",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Type": "text/html",
+      "X-Content-Type-Options": "nosniff",
+      "Date": "Fri, 04 Dec 2026 12:12:11 GMT",
+      "Cache-Control": "no-cache",
+      "Content-Length": "223",
+      "X-XSS-Protection": "1; mode=block",
+      "Connection": "close",
+      "Accept-Ranges": "bytes"
+    },
+    "body_file": "raw/http/172-16-3-44-onvif-device-info.body",
+    "body_bytes": 223
+  },
+  {
+    "label": "172.16.0.55-hikvision-device-info",
+    "url": "http://172.16.0.55/ISAPI/System/deviceInfo",
+    "method": "GET",
+    "status": 401,
+    "reason": "Unauthorized",
+    "headers": {
+      "Vary": "Accept-Encoding",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Type": "text/html",
+      "X-Content-Type-Options": "nosniff",
+      "Date": "Fri, 04 Dec 2026 16:20:15 GMT",
+      "Cache-Control": "no-cache",
+      "Content-Length": "229",
+      "X-XSS-Protection": "1; mode=block",
+      "Connection": "close",
+      "WWW-Authenticate": "Digest realm=\"4e01cf61fb8a1a462f4113d3\", domain=\"/\", qop=\"auth\", nonce=\"9bebea09d2c3b5a8:4e01cf61fb8a1a462f4113d3:1a241db3827:13\", opaque=\"799d5\", algorithm=\"MD5\", stale=\"FALSE\"",
+      "Accept-Ranges": "bytes"
+    },
+    "body_file": "raw/http/172-16-0-55-hikvision-device-info.body",
+    "body_bytes": 229
+  },
+  {
+    "label": "172.16.3.44-hikvision-device-info",
+    "url": "http://172.16.3.44/ISAPI/System/deviceInfo",
+    "method": "GET",
+    "status": 401,
+    "reason": "Unauthorized",
+    "headers": {
+      "Vary": "Accept-Encoding",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Type": "text/html",
+      "X-Content-Type-Options": "nosniff",
+      "Date": "Fri, 04 Dec 2026 12:12:12 GMT",
+      "Cache-Control": "no-cache",
+      "Content-Length": "229",
+      "X-XSS-Protection": "1; mode=block",
+      "Connection": "close",
+      "WWW-Authenticate": "Digest realm=\"fd853e8aac950157c103b3b3\", domain=\"/\", qop=\"auth\", nonce=\"a468f87bbe44afc8:fd853e8aac950157c103b3b3:1a240f81d68:16\", opaque=\"799d5\", algorithm=\"MD5\", stale=\"FALSE\"",
+      "Accept-Ranges": "bytes"
+    },
+    "body_file": "raw/http/172-16-3-44-hikvision-device-info.body",
+    "body_bytes": 229
+  },
+  {
+    "label": "172.16.2.0-dahua-system-info",
+    "url": "http://172.16.2.0/cgi-bin/magicBox.cgi?action=getSystemInfo",
+    "method": "GET",
+    "status": 401,
+    "reason": "Unauthorized",
+    "headers": {
+      "WWW-Authenticate": "Digest realm=\"Login to 4a7a3fac98eb503927c8ec1c87d4cdff\", qop=\"auth\", nonce=\"9921190427\", opaque=\"\", algorithm=MD5",
+      "Connection": "close",
+      "CONTENT-LENGTH": "0"
+    },
+    "body_file": "raw/http/172-16-2-0-dahua-system-info.body",
+    "body_bytes": 0
+  },
+  {
+    "label": "172.16.2.199-dahua-system-info",
+    "url": "http://172.16.2.199/cgi-bin/magicBox.cgi?action=getSystemInfo",
+    "method": "GET",
+    "status": 401,
+    "reason": "Unauthorized",
+    "headers": {
+      "WWW-Authenticate": "Digest realm=\"Login to 16bc66557074cc3472c07d142431ea75\", qop=\"auth\", nonce=\"1305714453\", opaque=\"\", algorithm=MD5",
+      "Connection": "close",
+      "CONTENT-LENGTH": "0"
+    },
+    "body_file": "raw/http/172-16-2-199-dahua-system-info.body",
+    "body_bytes": 0
+  },
+  {
+    "label": "172.16.0.51-port-8000-http",
+    "url": "http://172.16.0.51:8000/",
+    "method": "GET",
+    "error": "RemoteDisconnected: Remote end closed connection without response"
+  }
+]
